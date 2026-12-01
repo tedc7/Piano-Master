@@ -1,10 +1,10 @@
-# Curriculum song (Prep A, prep-a.quarter-note). Original music and words for this app.
+# Curriculum song (Level 0, prep-a.quarter-note). Original music and words for this app.
 # The left hand's words changed at the parent's request (Oct 4): four "stomp"s in a row made the vocal stutter; now a big bear marches.
 # v0.40: the left hand alone, at 84 (it took turns with the right hand before).
 title: "Steady Steps"
 composer: Piano-Master
 genre: studies
-level: Prep A
+level: Level 0
 hands: L
 source:
   site: Piano-Master

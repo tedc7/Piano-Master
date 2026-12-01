@@ -6,6 +6,7 @@ What changed in each version of [architecture.md](architecture.md), newest first
 
 | Version | Date | Summary |
 | --- | --- | --- |
+| v0.57 | Nov 27, 2026 | From the parent: the first level is Level 0, our own name for it (it was Prep A); the practice streak forgives one missed day in any 7; the Songs page's filters stay at the top while the songs scroll |
 | v0.56 | Nov 23, 2026 | From the parent: new skills slow down while a student is catching up, with 3 or more skills passed a week or more ago and still not mastered; Today's Practice gives that time to polishing them, and one new skill still starts every 4th such session |
 | v0.55 | Nov 23, 2026 | From family practice: a dragged staff stays where it's let go until the student presses Play; the Songs page opens at the student's frontier, with the first locked row at the bottom of the screen; and from the parent's listen, a vocal joined from two takes for O Come, O Come, Emmanuel |
 | v0.54 | Nov 17, 2026 | From family practice: the trophy case's bars fill from nothing to the next medal, as their words count, so a bar no longer looks empty just after a medal |
@@ -51,6 +52,14 @@ What changed in each version of [architecture.md](architecture.md), newest first
 | v0.14 | Sep 23, 2026 | Skill API for the dev box and parent work requests; tempo presets; smooth automatic rewind as the main practice mode; wait mode optional |
 | v0.13 | Sep 23, 2026 | Review changes: server database and home-network model, evaluator spec, practice-aid factor, map-point unlocking, media and video skills with single approval, parent mode, security, backup, logging, testing, later-phase milestones, future enhancements |
 | v0.12 | Sep 20, 2026 | Baseline reviewed in "Architecture v0.12 — Review Findings" |
+
+## v0.57 (Nov 27, 2026)
+
+From the parent: "rename the initial level of the Journey map from 'Prep A' to 'Level 0'. We do not want to reuse that name from other sources"; "the practice streak expects perfection - no days missed at all … 1 day grace for the past 7 days"; and "the filter section at the top [of the Songs page] is not sticky".
+
+- **Level 0 (6, and wherever the first level is named):** the skill map, the 117 songs in `content/pieces/`, the curriculum's copy in `content/library/`, the import skill and this document call the first level Level 0. Migration 020 renames it on a running server: the library's and the review area's songs (their rows, `piece.json` files and index, and the level in their notes) and the level and unit medals already earned, whose ids and titles carry the level's name. Level 0 keeps the first level's timing windows and finger numbers shown by default (7.1, 3); the code read the level's name for both. Skill ids (`prep-a.*`) and the map's file name are unchanged: they are stored with each child's progress and never shown. Prep B keeps its name for now.
+- **The streak (8.6, 3 "Rewards"):** one missed day in any 7 days in a row no longer ends it. The missed day doesn't count toward the streak; a second within 7 ends it. Today isn't missed until it's over. The streak medals count the streak's practice days.
+- **The Songs page (3):** All songs, Favorites, the search and the genre choice stay at the top while the songs scroll. The bar covers the gap below the status strip, so its buttons stay below the full-screen dead zone (v0.16). `tools/check_app.py` checks it.
 
 ## v0.56 (Nov 23, 2026)
 

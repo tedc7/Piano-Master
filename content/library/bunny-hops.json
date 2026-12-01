@@ -56,14 +56,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Hop, bunny, hop! Stop. Hop along to D. Hop along to E. Hop back home to C.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.hand-shift). Original music and words for this app. The hand hops to a new place: the finger number on the first note there says which finger lands."
+   "Curriculum song (Level 0, prep-a.hand-shift). Original music and words for this app. The hand hops to a new place: the finger number on the first note there says which finger lands."
   ],
   "source": {
    "site": "Piano-Master",
@@ -73,7 +73,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 300,
  "media": {
   "bpm": 96.0,

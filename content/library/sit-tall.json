@@ -55,14 +55,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Sit up tall and sit up straight, yes! Shoulders loose and feet are resting.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.sitting). Original music and words for this app. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
+   "Curriculum song (Level 0, prep-a.sitting). Original music and words for this app. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -72,7 +72,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 10,
  "media": {
   "bpm": 76.0,

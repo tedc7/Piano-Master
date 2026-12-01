@@ -52,14 +52,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Thumb on its side, down! Stepping back up, home! Back to Middle C!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.c-b-a-g-f). Warm-up in our own music and words (words added at the parent's request). The left thumb on Middle C, stepping down to F and back: the thumb plays on its side tip."
+   "Curriculum song (Level 0, prep-a.c-b-a-g-f). Warm-up in our own music and words (words added at the parent's request). The left thumb on Middle C, stepping down to F and back: the thumb plays on its side tip."
   ],
   "source": {
    "site": "Piano-Master",
@@ -69,7 +69,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 180,
  "media": {
   "bpm": 88.0,

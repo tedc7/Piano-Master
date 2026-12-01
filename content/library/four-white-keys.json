@@ -51,14 +51,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. F, G, A, B, B, A, G, Left hand plays the F and G, F, G, A, B, A, G, F. low F, low G, F.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.f-g-a-b). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.f-g-a-b). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -68,7 +68,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 140,
  "media": {
   "bpm": 96.0,

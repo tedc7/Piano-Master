@@ -54,14 +54,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Gallop, gallop, over hills, up the valley, down the road, trotting, trotting, slowing down, into the barn, home.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.bass-c-scale). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.bass-c-scale). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -71,7 +71,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 420,
  "media": {
   "bpm": 108.0,

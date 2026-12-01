@@ -54,14 +54,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Two little girls, up and down, one up high, then down!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.treble-g). Original music and words for this app. The words are two girls on a seesaw (at the parent's request, Oct 7, 2026: the seesaw words came out garbled). The third bar's four Gs keep words that stay up (\"see-saw, see-saw\" there was sung up and down like a seesaw in 24 takes)."
+   "Curriculum song (Level 0, prep-a.treble-g). Original music and words for this app. The words are two girls on a seesaw (at the parent's request, Oct 7, 2026: the seesaw words came out garbled). The third bar's four Gs keep words that stay up (\"see-saw, see-saw\" there was sung up and down like a seesaw in 24 takes)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -71,7 +71,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 230,
  "media": {
   "bpm": 96.0,

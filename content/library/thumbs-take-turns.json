@@ -44,14 +44,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Henny, Penny, pecking golden, grain and barley, scratch and peck!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.middle-c). Original music and words for this app. Middle C with the right thumb, then the left thumb: the thumbs take turns. The words are two hens pecking grain, one in each hand (at the parent's request, Oct 6, 2026), for the vocal."
+   "Curriculum song (Level 0, prep-a.middle-c). Original music and words for this app. Middle C with the right thumb, then the left thumb: the thumbs take turns. The words are two hens pecking grain, one in each hand (at the parent's request, Oct 6, 2026), for the vocal."
   ],
   "source": {
    "site": "Piano-Master",
@@ -61,7 +61,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 220,
  "media": {
   "bpm": 96.0,

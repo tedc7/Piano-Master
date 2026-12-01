@@ -54,14 +54,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Bells ring out, ring and ring again. Big bells hum, hum and hum again.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.whole-note). Original music and words for this app. v0.40: at 84 (was 88), like the rest of Unit 2."
+   "Curriculum song (Level 0, prep-a.whole-note). Original music and words for this app. v0.40: at 84 (was 88), like the rest of Unit 2."
   ],
   "source": {
    "site": "Piano-Master",
@@ -71,7 +71,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 100,
  "media": {
   "bpm": 84.0,

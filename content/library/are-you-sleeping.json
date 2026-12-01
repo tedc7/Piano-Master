@@ -86,14 +86,14 @@
    "no `tempoSource`: say where the 100% tempo came from (a metronome mark or recordings)"
   ],
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "public-domain",
    "edition": "original (our own arrangement)"
   },
   "lyrics": "1. Are you sleeping, are you sleeping, Brother John, Brother John? Morning bells are ringing, ringing, Still in, bed, won't get up!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.allegro). Frère Jacques, French traditional; public domain. Our own arrangement (the bells simplified to quarter notes). The bells' \"ding, dang, dong\" is now the brother still in bed (at the parent's request, Oct 7, 2026: the vocal garbled the ding-dongs)."
+   "Curriculum song (Level 0, prep-a.allegro). Frère Jacques, French traditional; public domain. Our own arrangement (the bells simplified to quarter notes). The bells' \"ding, dang, dong\" is now the brother still in bed (at the parent's request, Oct 7, 2026: the vocal garbled the ding-dongs)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -103,7 +103,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 370,
  "media": {
   "bpm": 100.0,

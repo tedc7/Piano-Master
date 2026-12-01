@@ -4,13 +4,13 @@ Every skill's constraints list what a piece may contain once that skill is learn
 hand (`range`, and `pitches` for keys that aren't next to each other, such as black-key groups),
 note lengths (`durations`), time and key signatures, which hands (`hands`), and whether the hands
 play at once (`handsTogether`: `held` when one hand holds a note of 2 beats or more under the
-other, `true` for any). Since the real Prep A map (v0.24) a skill can also allow melodic
+other, `true` for any). Since the real Level 0 map (v0.24) a skill can also allow melodic
 `intervals` (1 a repeat, 2 a step, 3 a skip...), `chords` (two or more notes at once in one hand:
 `true` for any, or the sizes allowed, `[5]` for C and G together, measured bottom note to top),
 `ties`, `rests` (a silence inside the piece) and `turns` (v0.40: the hands taking turns, one
 piece using both hands, which is otherwise allowed by any skill naming both hands); these are only
 read when some skill in the map names them, so an older map analyses as before. A skill with `letters: true` is a pre-staff skill
-(Prep A Units 1 to 3): its pitches count only in letter-named pieces (`letters` in the notation
+(Level 0 Units 1 to 3): its pitches count only in letter-named pieces (`letters` in the notation
 header), whose notes are read by their letter names, not from the staff. Each thing an arrangement uses is credited to
 the earliest skill (lowest sequence) whose constraints allow it; those skills are its **required
 skills**. Anything no skill allows is **beyond the map**: the arrangement can't unlock until the

@@ -54,14 +54,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Round and round go, wheels on the road, flowing along, never stopping.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.three-four). Warm-up in our own music and words (words added at the parent's request). Three beats in a bar, flowing over the bar line without a pause."
+   "Curriculum song (Level 0, prep-a.three-four). Warm-up in our own music and words (words added at the parent's request). Three beats in a bar, flowing over the bar line without a pause."
   ],
   "source": {
    "site": "Piano-Master",
@@ -71,7 +71,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 320,
  "media": {
   "bpm": 104.0,

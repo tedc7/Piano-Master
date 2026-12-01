@@ -60,6 +60,8 @@ def on_time_ms(level: str | None) -> float:
         return ON_TIME_MS["prep"]
     digits = [int(c) for c in t if c.isdigit()]
     n = digits[0] if digits else 1
+    if n == 0:                         # Level 0, the first level (v0.57)
+        return ON_TIME_MS["prep"]
     return ON_TIME_MS["1-2"] if n <= 2 else ON_TIME_MS["3-4"] if n <= 4 else ON_TIME_MS["5+"]
 
 

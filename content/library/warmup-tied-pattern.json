@@ -26,7 +26,7 @@
  "id": "warmup-tied-pattern",
  "info": {
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
@@ -39,7 +39,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 450,
  "media": null,
  "notation": {

@@ -53,14 +53,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Bass F, Middle C, back and forth we go to F.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.bass-f). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.bass-f). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -70,7 +70,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 240,
  "media": {
   "bpm": 96.0,

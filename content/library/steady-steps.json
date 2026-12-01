@@ -48,14 +48,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Walk, walk, walk, walk, step, step, step, step. Big bear marches, stomping feet, boom!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.quarter-note). Original music and words for this app. The left hand's words changed at the parent's request (Oct 4): four \"stomp\"s in a row made the vocal stutter; now a big bear marches. v0.40: the left hand alone, at 84 (it took turns with the right hand before)."
+   "Curriculum song (Level 0, prep-a.quarter-note). Original music and words for this app. The left hand's words changed at the parent's request (Oct 4): four \"stomp\"s in a row made the vocal stutter; now a big bear marches. v0.40: the left hand alone, at 84 (it took turns with the right hand before)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -65,7 +65,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 70,
  "media": {
   "bpm": 84.0,

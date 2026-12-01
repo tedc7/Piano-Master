@@ -53,14 +53,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. My turn, my turn, I play first, Your turn, your turn, you play next. hold the long note, then you wait. Left hand hops in, right on time!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.hands-take-turns). Original music and words for this app (v0.40): the first song for both hands. They take turns on the two black keys, each hand ready on its own keys; every switch comes after a held half note."
+   "Curriculum song (Level 0, prep-a.hands-take-turns). Original music and words for this app (v0.40): the first song for both hands. They take turns on the two black keys, each hand ready on its own keys; every switch comes after a held half note."
   ],
   "source": {
    "site": "Piano-Master",
@@ -70,7 +70,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 85,
  "media": {
   "bpm": 84.0,

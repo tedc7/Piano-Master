@@ -59,14 +59,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Short pig wants a pie, way up on the shelf, standing on tiptoes, reaching, got it, yum!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.middle-c-position). Warm-up in our own music. A 1-2-3-2-1 pattern, the left thumb walking down one key each time. The words are a short pig reaching for a pie (at the parent's request, Oct 6, 2026); the last phrase climbs as it reaches."
+   "Curriculum song (Level 0, prep-a.middle-c-position). Warm-up in our own music. A 1-2-3-2-1 pattern, the left thumb walking down one key each time. The words are a short pig reaching for a pie (at the parent's request, Oct 6, 2026); the last phrase climbs as it reaches."
   ],
   "source": {
    "site": "Piano-Master",
@@ -76,7 +76,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 350,
  "media": {
   "bpm": 88.0,

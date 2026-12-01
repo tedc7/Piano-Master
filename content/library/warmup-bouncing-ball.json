@@ -54,14 +54,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Bounce it, bounce it, up the staircase, to the top, then bouncing back down, home! Left hand bounces up the staircase, to the top, then bouncing back down, home!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.c-five-finger). Warm-up in our own music and words (words added at the parent's request). Two bounces on each key of the C 5-finger scale: arm weight, firm fingertips."
+   "Curriculum song (Level 0, prep-a.c-five-finger). Warm-up in our own music and words (words added at the parent's request). Two bounces on each key of the C 5-finger scale: arm weight, firm fingertips."
   ],
   "source": {
    "site": "Piano-Master",
@@ -71,7 +71,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 150,
  "media": {
   "bpm": 88.0,

@@ -50,14 +50,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Green aliens hopping, bouncing, off to planet Zorg!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.more-skips). Original music and words for this app. The words are green aliens hopping off to another planet (at the parent's request, Oct 6, 2026: the earlier words were the letter names)."
+   "Curriculum song (Level 0, prep-a.more-skips). Original music and words for this app. The words are green aliens hopping off to another planet (at the parent's request, Oct 6, 2026: the earlier words were the letter names)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -67,7 +67,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 380,
  "media": {
   "bpm": 96.0,

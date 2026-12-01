@@ -21,7 +21,7 @@
  "id": "warmup-quick-fist",
  "info": {
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
@@ -34,7 +34,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 460,
  "media": null,
  "notation": {

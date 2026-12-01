@@ -1,4 +1,4 @@
-# The Prep A skill map (arch §6.2, §6.3): the order of concepts for a first year at the piano, in
+# The Level 0 skill map (arch §6.2, §6.3): the order of concepts for a first year at the piano, in
 # the order beginners are commonly taught. The lessons are in our own words and the pieces are our
 # own music or our own arrangements of public-domain tunes (§6.2). A piano teacher checks the map
 # before it is final (§6.3 step 6).
@@ -31,7 +31,7 @@
 # with its references is in private notes outside the repository (content/private/, §6.2).
 
 map: basic
-level: Prep A
+level: Level 0
 skills:
   - id: prep-a.sitting
     name: Sitting at the piano

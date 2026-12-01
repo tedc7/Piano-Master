@@ -7,7 +7,7 @@
 
 export interface Windows { onTimeMs: number; earlyLateMs: number; matchMs: number }
 
-/** Prep A to Prep B (arch §7.1). Later level bands are narrower. */
+/** Level 0 to Prep B (arch §7.1). Later level bands are narrower. */
 export const PREP_WINDOWS: Windows = { onTimeMs: 150, earlyLateMs: 300, matchMs: 450 };
 
 export const BRUSH_VELOCITY = 15;     // softer than this is a brush, not a wrong note

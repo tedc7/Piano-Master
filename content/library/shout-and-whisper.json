@@ -58,14 +58,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Shout it out, loud and clear! Whisper back, soft and low. Here's my voice, strong and loud! Softly now, quiet, shh.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.forte-piano). Original music and words for this app. v0.40: at 84 (was 96), like the rest of Unit 2."
+   "Curriculum song (Level 0, prep-a.forte-piano). Original music and words for this app. v0.40: at 84 (was 96), like the rest of Unit 2."
   ],
   "source": {
    "site": "Piano-Master",
@@ -75,7 +75,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 90,
  "media": {
   "bpm": 84.0,

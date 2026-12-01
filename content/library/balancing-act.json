@@ -55,14 +55,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. One step, two steps, three steps, balance! Wobble, wobble, don't fall down now! High up in the circus, higher, higher, look down, safe on the ground!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.three-black-keys). Original music and words for this app. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
+   "Curriculum song (Level 0, prep-a.three-black-keys). Original music and words for this app. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -72,7 +72,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 60,
  "media": {
   "bpm": 76.0,

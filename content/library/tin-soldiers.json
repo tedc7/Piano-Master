@@ -54,14 +54,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Left, right, left, right, soldiers marching down the little road. Turn around and march back home again, left, right, left, halt!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.four-four). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.four-four). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -71,7 +71,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 290,
  "media": {
   "bpm": 104.0,

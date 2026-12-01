@@ -48,7 +48,7 @@ export interface Notation {
     pickupBeats: number;
     range: [number, number];
     staves: ("treble" | "bass")[];
-    letters?: boolean;   // a pre-staff piece (Prep A Units 1 to 3): each note shows its letter name under the head
+    letters?: boolean;   // a pre-staff piece (Level 0 Units 1 to 3): each note shows its letter name under the head
   };
   measures: Measure[];
   notes: Note[];

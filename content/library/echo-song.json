@@ -56,14 +56,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. I sing high, I sing low, up so high, deep and low, now I'm coming humming softly down to C. down to C.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.question-answer). Original music and words for this app. The right hand sings a phrase and the left hand echoes it an octave lower. The echo has its own words (at the parent's request, Oct 7, 2026), and the vocal sings the hands as written, the echo an octave below (`vocal_line: as-written`)."
+   "Curriculum song (Level 0, prep-a.question-answer). Original music and words for this app. The right hand sings a phrase and the left hand echoes it an octave lower. The echo has its own words (at the parent's request, Oct 7, 2026), and the vocal sings the hands as written, the echo an octave below (`vocal_line: as-written`)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -73,7 +73,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 440,
  "media": {
   "bpm": 90.0,

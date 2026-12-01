@@ -53,14 +53,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Two keys, two keys, three keys, three keys, two keys, three keys, all black keys play! Two keys, two keys, three keys, three keys, two keys, three keys, all black keys play!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.three-black-keys). Original music and words for this app. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
+   "Curriculum song (Level 0, prep-a.three-black-keys). Original music and words for this app. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -70,7 +70,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 60,
  "media": {
   "bpm": 76.0,

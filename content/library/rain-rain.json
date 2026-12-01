@@ -87,14 +87,14 @@
    "no `tempoSource`: say where the 100% tempo came from (a metronome mark or recordings)"
   ],
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "public-domain",
    "edition": "original (our own arrangement)"
   },
   "lyrics": "1. Rain, rain, go away, come again another day, little children want to play.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.quarter-rest). Traditional nursery rhyme; public domain. Our own arrangement. Chord symbols (C, Am, G7) for a backing (at the parent's request, Oct 7, 2026: a popular song should have one)."
+   "Curriculum song (Level 0, prep-a.quarter-rest). Traditional nursery rhyme; public domain. Our own arrangement. Chord symbols (C, Am, G7) for a backing (at the parent's request, Oct 7, 2026: a popular song should have one)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -104,7 +104,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 460,
  "media": {
   "bpm": 108.0,

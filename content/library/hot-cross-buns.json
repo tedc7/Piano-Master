@@ -23,7 +23,7 @@
  "id": "hot-cross-buns",
  "info": {
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "public-domain",
    "edition": "original (our own arrangement)"
@@ -38,7 +38,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 130,
  "media": null,
  "notation": {

@@ -342,6 +342,20 @@ def test_end_of_content_keeps_the_session_full(con, content):
     assert engine.runway(con, content, "s1", states(con, content), d)["remaining"] == 0
 
 
+def test_streak_forgives_one_missed_day_in_seven(con, content):
+    # practiced on days 0 to 20 except days 3 and 10 (7 apart) and day 15 (5 after day 10)
+    for k in range(21):
+        if k not in (3, 10, 15):
+            engine.add_practice(con, "s1", D0 + timedelta(days=k), 600, True)
+    assert engine.streak(con, "s1", D0 + timedelta(days=14)) == 13        # days 0-14 but 3 and 10 (7 apart)
+    assert engine.streak(con, "s1", D0 + timedelta(days=15)) == 13        # before today's practice
+    assert engine.streak(con, "s1", D0 + timedelta(days=20)) == 9         # day 15 is too soon after day 10: from day 11
+    assert engine.streak(con, "s1", D0 + timedelta(days=21)) == 9         # today not over yet
+    assert engine.streak(con, "s1", D0 + timedelta(days=22)) == 5         # yesterday off, 6 days after day 15: from day 16
+    assert engine.streak(con, "s1", D0 + timedelta(days=23)) == 0         # two days off in a row
+    assert engine.streak(con, "s1", D0) == 1
+
+
 def test_skip_moves_an_item_to_the_end(con, content):
     s = engine.get_session(con, content, "s1", D0)
     first = s["items"][0]["id"]
@@ -356,7 +370,8 @@ def test_practice_days_streak_and_target_length(con, content):
     assert engine.streak(con, "s1", D0 + timedelta(days=5)) == 5          # before today's practice
     engine.add_practice(con, "s1", D0 + timedelta(days=5), 200, False)    # under 5 minutes of Free Play: not a practice day
     assert engine.streak(con, "s1", D0 + timedelta(days=5)) == 5
-    assert engine.streak(con, "s1", D0 + timedelta(days=6)) == 0
+    assert engine.streak(con, "s1", D0 + timedelta(days=6)) == 5          # one day off is forgiven (v0.57)
+    assert engine.streak(con, "s1", D0 + timedelta(days=7)) == 0          # two in a row are not
     # 7 days missed after the last practice day: 2 steps down (2.5 each)
     t = engine.adjust_target(con, content, "s1", D0 + timedelta(days=12))
     assert t == 10.0

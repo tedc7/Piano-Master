@@ -73,6 +73,6 @@ describe("timing details (§7.4)", () => {
   });
 
   it("maps levels to timing-window bands", () => {
-    expect(["Prep A", "Prep B", "Level 1", "Level 4", "Level 8", undefined].map(levelBand)).toEqual(["prep", "prep", "1-2", "3-4", "5+", "prep"]);
+    expect(["Level 0", "Prep B", "Level 1", "Level 4", "Level 8", undefined].map(levelBand)).toEqual(["prep", "prep", "1-2", "3-4", "5+", "prep"]);
   });
 });

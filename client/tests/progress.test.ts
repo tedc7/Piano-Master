@@ -3,7 +3,7 @@ import { libraryState, type Progress, type SkillProgress, type SkillStatus } fro
 import type { PieceSummary, Skill, SkillMap } from "../src/lib/types";
 
 const skill = (id: string, sequence: number, prerequisites: string[] = []): Skill =>
-  ({ id, name: id, sequence, track: "reading", staff: "treble", prerequisites, map: "basic", level: "Prep A", placeholder: false });
+  ({ id, name: id, sequence, track: "reading", staff: "treble", prerequisites, map: "basic", level: "Level 0", placeholder: false });
 const map: SkillMap = { placeholder: false, maps: [], skills: [skill("a", 10), skill("b", 20, ["a"]), skill("c", 30, ["b"])] };
 const piece = (requiredSkills: string[]): PieceSummary => ({ id: "p", title: "P", kind: "song", hands: "R", requiredSkills } as PieceSummary);
 const progress = (states: Record<string, SkillStatus>): Progress =>

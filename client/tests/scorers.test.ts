@@ -13,12 +13,12 @@ function perfect(tl: ReturnType<typeof buildTimeline>, held = 0.9, velocity = (_
 }
 
 describe("which scorers a play runs", () => {
-  it("runs none of them at Prep A, with the microphone, or for a skill that doesn't ask", () => {
-    expect(scorersFor("Prep A", "midi", true)).toEqual([]);
+  it("runs none of them at Level 0, with the microphone, or for a skill that doesn't ask", () => {
+    expect(scorersFor("Level 0", "midi", true)).toEqual([]);
     expect(scorersFor("Level 3", "mic", true)).toEqual([]);
     expect(scorersFor("Level 3", "midi", true)).toEqual(["held", "dynamics"]);
     expect(scorersFor("Level 3", "midi", false)).toEqual(["held"]);           // keys without touch: no dynamics
-    expect(scorersFor("Prep A", "midi", null, ["dynamics"])).toEqual(["dynamics"]);
+    expect(scorersFor("Level 0", "midi", null, ["dynamics"])).toEqual(["dynamics"]);
   });
   it("takes the margin a change must show from the keyboard's measured range", () => {
     expect(dynamicsMargin(null, null)).toBe(12);
@@ -46,7 +46,7 @@ describe("held notes (§7.2)", () => {
   });
   it("changes nothing below Level 3 (the scorer isn't run)", () => {
     const notes = perfect(tl, 0.2);
-    const r = replay(tl, TEMPO, { ...opts, level: "Prep A" }, [notes]).result;
+    const r = replay(tl, TEMPO, { ...opts, level: "Level 0" }, [notes]).result;
     expect(r.evaluation.rawAccuracy).toBe(1);
     expect(r.evaluation.scorers.map((s) => s.id)).toEqual(["notes", "timing"]);
   });

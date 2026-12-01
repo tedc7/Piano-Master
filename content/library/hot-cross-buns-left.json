@@ -52,14 +52,14 @@
    "no `tempoSource`: say where the 100% tempo came from (a metronome mark or recordings)"
   ],
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "public-domain",
    "edition": "original (our own arrangement)"
   },
   "lyrics": "1. Hot cross buns, hot cross buns, one a penny, two a penny, hot cross buns!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.musical-alphabet). Traditional; public domain. Our own arrangement."
+   "Curriculum song (Level 0, prep-a.musical-alphabet). Traditional; public domain. Our own arrangement."
   ],
   "songTitle": "Hot Cross Buns",
   "source": {
@@ -71,7 +71,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 120,
  "media": {
   "bpm": 100.0,

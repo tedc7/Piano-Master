@@ -59,14 +59,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Tick, tock, tick, tock, one beat, one beat, tock, tick, tock, tick, quarter notes, go! Keep a steady beat like a clock. Every quarter note gets one beat.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.quarter-note). Original music and words for this app. v0.40: the right hand alone, at 84 (it took turns with the left hand before: too much for a first song)."
+   "Curriculum song (Level 0, prep-a.quarter-note). Original music and words for this app. v0.40: the right hand alone, at 84 (it took turns with the left hand before: too much for a first song)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -76,7 +76,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 70,
  "media": {
   "bpm": 84.0,
