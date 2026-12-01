@@ -10,7 +10,7 @@ import import_song as imp
 ROOT = Path(__file__).resolve().parents[2]
 
 GOOD = {
-    "title": "Test Tune", "composer": "Trad.", "kind": "library", "genre": "folk", "level": "Prep A", "hands": "R",
+    "title": "Test Tune", "composer": "Trad.", "kind": "library", "genre": "folk", "level": "Level 0", "hands": "R",
     "source": {"site": "test", "url": "https://example.org/tune"}, "license": {"composition": "public-domain", "edition": "public-domain"},
     "abc": "X:1\nM:4/4\nL:1/4\nQ:1/4=90\nK:C\nC D E C | E F G2 | G F E D | E C D2 |\nC E D F | E G F D | E D C D | C4 |]\n",
 }

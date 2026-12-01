@@ -124,7 +124,7 @@ def wait_api(page, js: str, timeout: float = 15000) -> None:
 
 def plant_rushed_quarters() -> str:
     """A student whose last two days of Hot Cross Buns rushed every quarter note by 140 ms, written
-    straight into the check's throwaway database (the MIDI keyboard's data, in advance). Prep A has
+    straight into the check's throwaway database (the MIDI keyboard's data, in advance). Level 0 has
     no eighth notes, so the quarter notes are the rushed figure."""
     import sqlite3
     from datetime import date, datetime, timedelta
@@ -748,6 +748,17 @@ def main():
         check(played.count() == 1 and played.locator('[aria-label="Best: 5 of 5 stars"]').count() == 1,
               f"rewards: the song played shows its best stars ({played.count()} with stars)")
         page.screenshot(path=str(OUT / "nav-songs.png"))
+        # the filters stay at the top while the songs scroll (v0.57), below the full-screen dead zone
+        top0 = search.bounding_box()["y"]
+        page.evaluate("document.querySelector('main.body').scrollTop = 1500")
+        page.wait_for_timeout(200)
+        scrolled = page.evaluate("document.querySelector('main.body').scrollTop")
+        dead = page.evaluate("parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--deadzone'))")
+        y = search.bounding_box()["y"]
+        check(scrolled > 0 and abs(y - top0) < 2 and y >= dead,
+              f"songs: the filters stay put while the songs scroll (search at {y:.0f} px, was {top0:.0f}; dead zone {dead:.0f})")
+        page.screenshot(path=str(OUT / "nav-songs-scrolled.png"))
+        page.evaluate("document.querySelector('main.body').scrollTop = 0")
         search.fill(word)
         page.locator(".song .card:not([disabled])").first.click()
         page.wait_for_function("window.__pm && window.__pm.layout")
@@ -807,7 +818,7 @@ def main():
               "rewards: the trophy case shows the collection and the new medal")
         units = page.locator(".trophy .group:not(.level)").count()
         check(units == 9 and "1 of 6 passed" in page.locator(".trophy .group", has_text="Getting Started").inner_text(),
-              f"rewards: each Prep A unit shows how far through it the student is ({units} units)")
+              f"rewards: each Level 0 unit shows how far through it the student is ({units} units)")
         page.wait_for_timeout(300)
         check(page.locator(".tab .new").count() == 0, "rewards: opening My Progress marks the new medals seen")
         page.screenshot(path=str(OUT / "nav-progress.png"))

@@ -117,7 +117,6 @@
   </Status>
 
   <main class="body" bind:this={bodyEl}>
-    {#if error}<p class="notice error">{error}</p>{/if}
     <div class="filters">
       <button class="quiet" class:sel={filter === "all" && !narrowed} onclick={showAll}>All songs</button>
       <button class="quiet" class:sel={filter === "favorites"} onclick={() => { filter = "favorites"; }}>♥ Favorites</button>
@@ -130,6 +129,7 @@
       {/if}
       {#if app.parentMode}<span class="muted">Parent mode: every song opens.</span>{/if}
     </div>
+    {#if error}<p class="notice error">{error}</p>{/if}
     {#each levels as lv (lv)}
       <section class="panel">
         <h2>{lv}</h2>
@@ -178,7 +178,15 @@
 </div>
 
 <style>
-  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+  /* the filters stay at the top while the songs scroll (v0.57). The bar's own padding covers the gap
+     the body leaves below the status strip, so its buttons stay below the full-screen dead zone */
+  .filters {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    position: sticky; top: calc(var(--status-h) - var(--deadzone)); z-index: 2; background: var(--bg);
+    margin: calc(var(--status-h) - var(--deadzone)) -24px 14px;
+    padding: calc(var(--deadzone) - var(--status-h)) 24px 10px;
+    border-bottom: 1px solid var(--line);
+  }
   .filters input, .filters select { font: inherit; min-height: 44px; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
   .filters input { flex: 0 1 280px; min-width: 0; }
   .sel { background: var(--accent) !important; color: var(--accent-fg) !important; }

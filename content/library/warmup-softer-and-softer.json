@@ -52,14 +52,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Loud and proud now, big sound, fill the whole room, BOOM! Now so softly, whisper like a little mouse.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.dotted-half). Warm-up in our own music and words (words added at the parent's request). One pattern played loud, then moved up an octave and played soft."
+   "Curriculum song (Level 0, prep-a.dotted-half). Warm-up in our own music and words (words added at the parent's request). One pattern played loud, then moved up an octave and played soft."
   ],
   "source": {
    "site": "Piano-Master",
@@ -69,7 +69,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 190,
  "media": {
   "bpm": 92.0,

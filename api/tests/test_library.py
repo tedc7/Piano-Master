@@ -442,6 +442,43 @@ def test_the_holiday_genre_becomes_christmas(client, parent, skill, tmp_path):
     assert client.get(f"/api/students/{kid}/rules").json()["genres"] == {"christmas": True}
 
 
+def test_the_first_level_becomes_level_0(client, parent, skill, tmp_path):
+    """Migration 020 (v0.57): Prep A is now Level 0 in approved and waiting songs, their files and
+    index, and the level and unit medals already earned (their ids and titles)."""
+    import json
+    from app import db
+    old = lambda it: {**it, "piece": {**it["piece"], "level": "Prep A"}, "info": {**it["info"], "level": "Prep A",
+                                                                              "notes": "Curriculum song (Prep A, prep-a.skips). Ours."}}
+    approve_all(client, parent, skill, old(item("carol", "Carol")))
+    stage(client, skill, old(item("noel", "Noel", pitches=[67, 65, 64, 62, 60, 62, 64, 65, 67, 69, 71, 72, 71, 69, 67, 65])))
+    kid = client.post("/api/students", json={"name": "Cleo", "avatar": "🦊"}, headers=parent).json()["id"]
+    con = db.connect()
+    try:
+        for aid, kind, title in (("level:Prep A:complete", "level", "Prep A"), ("unit:Prep A|Unit 1 · Start:complete", "unit", "Unit 1 · Start"),
+                                 ("streak:3", "streak", "Practice streak")):
+            con.execute("INSERT INTO awards (student_id, id, kind, tier, title, detail, earned_date) VALUES (?, ?, ?, 'bronze', ?, 'x', '2026-11-01')",
+                        (kid, aid, kind, title))
+        con.execute("PRAGMA user_version = 19")
+    finally:
+        con.close()
+    assert db.migrate() >= 20
+    con = db.connect()
+    try:
+        lib = con.execute("SELECT entry, info FROM library WHERE piece_id = 'carol'").fetchone()
+        assert json.loads(lib["entry"])["level"] == "Level 0" and json.loads(lib["info"])["level"] == "Level 0"
+        assert json.loads(lib["info"])["notes"] == "Curriculum song (Level 0, prep-a.skips). Ours."
+        assert all("Prep A" not in r["info"] for r in con.execute("SELECT info FROM staged_items"))
+        assert {(r["id"], r["title"]) for r in con.execute("SELECT id, title FROM awards WHERE student_id = ?", (kid,))} == {
+            ("level:Level 0:complete", "Level 0"), ("unit:Level 0|Unit 1 · Start:complete", "Unit 1 · Start"), ("streak:3", "Practice streak")}
+    finally:
+        con.close()
+    pieces = [json.loads(f.read_text()) for f in [*tmp_path.glob("library/*/piece.json"), *tmp_path.glob("staging/*/*/piece.json")]]
+    assert {p["id"]: p["level"] for p in pieces if p["id"] in ("carol", "noel")} == {"carol": "Level 0", "noel": "Level 0"}
+    index = json.loads((tmp_path / "library" / "index.json").read_text())["pieces"]
+    assert next(e for e in index if e["id"] == "carol")["level"] == "Level 0"
+    assert db.migrate() >= 20                                   # a second run changes nothing
+
+
 def test_each_song_lists_its_words_for_the_library_search(client, parent, skill):
     """The index entry carries the song's words (v0.35), and migration 012 adds them to songs already in."""
     import json

@@ -17,7 +17,7 @@ def skill(sid, seq, prereq=(), pieces=("p1", "p2", "p3"), placeholder=True):
 
 
 def validate(skills, placeholder=True, pieces=("p1", "p2", "p3")):
-    maps = [{"map": "basic", "level": "Prep A", "placeholder": placeholder, "skills": skills}]
+    maps = [{"map": "basic", "level": "Level 0", "placeholder": placeholder, "skills": skills}]
     return bc.validate_skill_maps(maps, set(pieces))
 
 

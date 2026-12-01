@@ -53,14 +53,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Ping, it bounces over here, Pong, it bounces back down there. ping and pong, now back and forth, Two hands taking turns to play.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.hands-take-turns). Original music and words for this app (v0.40): the hands take turns on the three black keys, like a ball going back and forth; every switch comes after a held half note."
+   "Curriculum song (Level 0, prep-a.hands-take-turns). Original music and words for this app (v0.40): the hands take turns on the three black keys, like a ball going back and forth; every switch comes after a held half note."
   ],
   "source": {
    "site": "Piano-Master",
@@ -70,7 +70,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 85,
  "media": {
   "bpm": 84.0,

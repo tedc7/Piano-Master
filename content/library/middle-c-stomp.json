@@ -47,14 +47,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Big dinosaurs stomping, Shaking all the ground, boom! tails swing high, roar! Big and so strong!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.middle-c). Original music and words for this app. The words are big dinosaurs stomping (at the parent's request, Oct 7, 2026: some of the Middle C words didn't come through in the vocal); no word repeats on the repeated Cs. The last line was \"Big feet stomp home!\": three takes garbled it (four short closed words on one note), so it's \"Big and so strong!\" (Oct 20, 2026)."
+   "Curriculum song (Level 0, prep-a.middle-c). Original music and words for this app. The words are big dinosaurs stomping (at the parent's request, Oct 7, 2026: some of the Middle C words didn't come through in the vocal); no word repeats on the repeated Cs. The last line was \"Big feet stomp home!\": three takes garbled it (four short closed words on one note), so it's \"Big and so strong!\" (Oct 20, 2026)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -64,7 +64,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 220,
  "media": {
   "bpm": 96.0,

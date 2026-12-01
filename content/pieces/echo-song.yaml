@@ -1,11 +1,11 @@
-# Curriculum song (Prep A, prep-a.question-answer). Original music and words for this app.
+# Curriculum song (Level 0, prep-a.question-answer). Original music and words for this app.
 # The right hand sings a phrase and the left hand echoes it an octave lower. The echo has its own words
 # (at the parent's request, Oct 7, 2026), and the vocal sings the hands as written, the echo an octave
 # below (`vocal_line: as-written`).
 title: Echo Song
 composer: Piano-Master
 genre: studies
-level: Prep A
+level: Level 0
 hands: RL
 source:
   site: Piano-Master

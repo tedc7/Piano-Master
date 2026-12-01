@@ -55,14 +55,14 @@
    "no `tempoSource`: say where the 100% tempo came from (a metronome mark or recordings)"
   ],
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "public-domain",
    "edition": "original (our own arrangement)"
   },
   "lyrics": "1. Joyful, joyful, we adore Thee, God of glory, Lord of love; hearts unfold like flow'rs before Thee, op'ning to the sun above.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.mezzo-forte). Ode to Joy, Ludwig van Beethoven (1824); words Henry van Dyke (1907); public domain. Our own arrangement."
+   "Curriculum song (Level 0, prep-a.mezzo-forte). Ode to Joy, Ludwig van Beethoven (1824); words Henry van Dyke (1907); public domain. Our own arrangement."
   ],
   "songTitle": "Joyful, Joyful",
   "source": {
@@ -74,7 +74,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 170,
  "media": {
   "bpm": 100.0,

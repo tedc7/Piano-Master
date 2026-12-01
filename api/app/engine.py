@@ -504,15 +504,26 @@ def practice_days(con: sqlite3.Connection, student_id: str, since: date, until: 
         "SELECT * FROM practice_days WHERE student_id = ? AND date >= ? AND date <= ?", (student_id, iso(since), iso(until)))}
 
 
+STREAK_GRACE_DAYS = 7     # one missed day in any 7 keeps the streak going (v0.57)
+
+
 def streak(con: sqlite3.Connection, student_id: str, today: date) -> int:
-    """Consecutive calendar days with a practice day, up to today (or yesterday, before today's
-    practice)."""
-    rows = practice_days(con, student_id, today - timedelta(days=400), today)
+    """The practice days in the current streak, up to today (8.6). A missed day doesn't end the
+    streak as long as it is the only one in any 7 days in a row (v0.57): a day off or a sick day
+    is forgiven, but doesn't count. Today isn't missed before it's over, so before today's
+    practice the streak runs to yesterday, and yesterday can be the day off."""
+    rows = practice_days(con, student_id, today - timedelta(days=800), today)
     done = {d for d, r in rows.items() if practiced(r["guided_sec"], r["free_sec"])}
     d = today if iso(today) in done else today - timedelta(days=1)
-    n = 0
-    while iso(d) in done:
-        n += 1
+    first = min(done, default=None)
+    n, missed = 0, None
+    while first is not None and iso(d) >= first:
+        if iso(d) in done:
+            n += 1
+        elif missed is not None and (missed - d).days < STREAK_GRACE_DAYS:
+            break                                     # a second missed day within 7: the streak ends
+        else:
+            missed = d
         d -= timedelta(days=1)
     return n
 

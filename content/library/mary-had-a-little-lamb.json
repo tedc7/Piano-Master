@@ -86,14 +86,14 @@
    "no `tempoSource`: say where the 100% tempo came from (a metronome mark or recordings)"
   ],
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "public-domain",
    "edition": "original (our own arrangement)"
   },
   "lyrics": "1. Mary had a little lamb, little lamb, little lamb, Mary had a little lamb, its fleece was white as snow.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.skips). Words Sarah Josepha Hale (1830), traditional tune; public domain."
+   "Curriculum song (Level 0, prep-a.skips). Words Sarah Josepha Hale (1830), traditional tune; public domain."
   ],
   "source": {
    "site": "Piano-Master",
@@ -103,7 +103,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 360,
  "media": {
   "bpm": 100.0,

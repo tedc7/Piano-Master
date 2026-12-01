@@ -15,7 +15,7 @@ Piano App with Parental Controls. Design: [docs/architecture.md](docs/architectu
 | `skills/` | Backup of the `generate-music` Claude skill (YuE2) |
 | `client/public/audio/piano/` | The app's piano samples (Salamander Grand Piano, CC BY 3.0) |
 
-The skill map in `content/skillmap/` is the **Prep A map** (arch §6.2): 46 skills in 9 units,
+The skill map in `content/skillmap/` is the **Level 0 map** (arch §6.2): 46 skills in 9 units,
 one concept each (one Journey bubble), each labelled Notes, Rhythm, Technique, Theory or Musicianship. Its
 concept lessons are in `content/lessons/` (one YAML file per skill, one Explain card,
 then show/hear/try/check/echo/watch). Every song's source is in `content/pieces/`: each skill's `pieces` list is

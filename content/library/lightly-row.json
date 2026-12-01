@@ -91,7 +91,7 @@
   },
   "engine": "YuE2 vocal + FluidSynth backing (kids, MuseScore General)",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "public-domain",
    "edition": "original (our own arrangement)",
@@ -99,7 +99,7 @@
   },
   "lyrics": "1. Lightly row, lightly row, o'er the glassy waves we go; Smoothly glide, smoothly glide, on the silent tide. Let the winds and waters be mingled with our melody; Sing and float, sing and float, in our little boat.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.allegro). \"Lightly Row\": the German folk tune of \"Hänschen klein\" (credited to Franz Wiedemann, 1821-1882) with anonymous English words, printed in Lowell Mason and George Webb's \"The Song-book of the School-room\" (1854) and in many school songbooks since (Hollis Dann's \"First Year Music\", 1914; \"The Golden Book of Favorite Songs\", 1915); public domain. Our own arrangement, in C position for the right hand. It replaces When the Saints Go Marching In, deleted from the library (Oct 20, 2026): a quick, bright song made of skips (G-E, F-D) for Unit 7's Allegro."
+   "Curriculum song (Level 0, prep-a.allegro). \"Lightly Row\": the German folk tune of \"Hänschen klein\" (credited to Franz Wiedemann, 1821-1882) with anonymous English words, printed in Lowell Mason and George Webb's \"The Song-book of the School-room\" (1854) and in many school songbooks since (Hollis Dann's \"First Year Music\", 1914; \"The Golden Book of Favorite Songs\", 1915); public domain. Our own arrangement, in C position for the right hand. It replaces When the Saints Go Marching In, deleted from the library (Oct 20, 2026): a quick, bright song made of skips (G-E, F-D) for Unit 7's Allegro."
   ],
   "source": {
    "site": "Piano-Master",
@@ -110,7 +110,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 370,
  "media": {
   "bpm": 116.0,

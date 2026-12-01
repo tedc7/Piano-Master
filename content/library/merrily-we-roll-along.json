@@ -55,14 +55,14 @@
    "no `tempoSource`: say where the 100% tempo came from (a metronome mark or recordings)"
   ],
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "public-domain",
    "edition": "original (our own arrangement)"
   },
   "lyrics": "1. Merrily we roll along, roll along, roll along, Merrily we roll along, o'er the deep blue sea.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.steps). Merrily We Roll Along (the tune of Mary Had a Little Lamb), traditional; public domain. Our own arrangement."
+   "Curriculum song (Level 0, prep-a.steps). Merrily We Roll Along (the tune of Mary Had a Little Lamb), traditional; public domain. Our own arrangement."
   ],
   "source": {
    "site": "Piano-Master",
@@ -72,7 +72,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 130,
  "media": {
   "bpm": 100.0,

@@ -59,14 +59,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Line, space, line, space, line! Space, line, space, line, space. Up we climb the staff, then back down again to",
   "notes": [
-   "Curriculum song (Prep A, prep-a.the-staff). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.the-staff). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -76,7 +76,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 200,
  "media": {
   "bpm": 96.0,

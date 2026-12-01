@@ -53,14 +53,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Three black keys up, three black keys down. Three low keys down, three low keys up. Three black keys up, three black keys down. Three deep keys down, three deep keys up.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.three-black-keys). Original music and words for this app. v0.40: the left hand alone, at 76 (it took turns with the right hand before)."
+   "Curriculum song (Level 0, prep-a.three-black-keys). Original music and words for this app. v0.40: the left hand alone, at 76 (it took turns with the right hand before)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -70,7 +70,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 60,
  "media": {
   "bpm": 76.0,

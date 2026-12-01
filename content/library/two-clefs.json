@@ -58,14 +58,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Treble clef, up high, I sing, Bass clef, down below, I hum, right hand on the upper staff. left hand, lower staff.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.the-clefs). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.the-clefs). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -75,7 +75,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 210,
  "media": {
   "bpm": 96.0,

@@ -74,7 +74,7 @@ the written tempo down for beginners.
 
 Run `check`: its **map point** and **featured skills** come from the skill map's constraints (song
 analysis, §6.8), and they decide when the piece unlocks. Your `level:` is the description people
-see. Use the app's levels (Prep A, Prep B, Level 1 … Level 10). Never name a method book or syllabus in a
+see. Use the app's levels (Level 0, Prep B, Level 1 … Level 10; Level 0 is our own name for the first level). Never name a method book or syllabus in a
 piece, its notes or the review. If the analysis says **beyond the map**, the piece waits for the map to grow. That's fine
 for a library batch, but say so in the review.
 
@@ -82,16 +82,16 @@ Rough guide at the early levels:
 
 | Level | Typical |
 | --- | --- |
-| Prep A–B | One hand at a time, then hands taking turns; five-finger positions; quarter, half, whole notes; C and G positions |
+| Level 0, Prep B | One hand at a time, then hands taking turns; five-finger positions; quarter, half, whole notes; C and G positions |
 | Level 1 | Simple hands together (a held note or a fifth under a melody); eighth notes; a hand shift |
 | Level 2 | Hands together throughout; one sharp or flat; 3/4 and 4/4; dotted quarters |
 | Level 3–4 | Scales in the pieces, broken chords, two-voice textures, a few accidentals |
 
-**The real Prep A map (`content/skillmap/prep-a.yaml`) is strict.** A song fits Prep A
+**The real Level 0 map (`content/skillmap/prep-a.yaml`) is strict.** A song fits Level 0
 only with quarter, half, dotted half and whole notes (no eighths); the right hand in C to G and the
 left hand in C to G or F to Middle C; steps and skips (a 4th or a wider leap is beyond the map,
 except the jumps between Middle C, Treble G and Bass F); hands together only over a held note; and
-rests, ties and 3/4 each unlock a unit later. Most kids' songs therefore need an **easy Prep A
+rests, ties and 3/4 each unlock a unit later. Most kids' songs therefore need an **easy Level 0
 arrangement** beside the full one (same `song:`, `version: Easy`). Beginner books' trick is to pass
 the tune between the hands in Middle C position: put the words under both hands (`w:` after each
 voice) and the left hand's turn is sung and shown as melody. Its Twinkle is in G with the low

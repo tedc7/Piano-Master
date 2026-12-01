@@ -55,14 +55,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Here comes D and E and F, marching in the band, stepping up and stepping down, then march back to C.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.d-e-f). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.d-e-f). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -72,7 +72,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 270,
  "media": {
   "bpm": 100.0,

@@ -56,14 +56,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Eagle spreads its wings wide, soaring to the sky high! Gopher digs a deep hole, digging down below ground!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.musical-alphabet). Warm-up in our own music and words: an eagle up, a gopher down (the parent's idea, Oct 4; the earlier letter-name words didn't line up with the sung letters). The letter names stay under the note heads. A pattern moved to the next C D E: up for the right hand, down for the left."
+   "Curriculum song (Level 0, prep-a.musical-alphabet). Warm-up in our own music and words: an eagle up, a gopher down (the parent's idea, Oct 4; the earlier letter-name words didn't line up with the sung letters). The letter names stay under the note heads. A pattern moved to the next C D E: up for the right hand, down for the left."
   ],
   "source": {
    "site": "Piano-Master",
@@ -73,7 +73,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 120,
  "media": {
   "bpm": 88.0,

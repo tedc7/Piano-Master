@@ -176,7 +176,7 @@ def build_piece(pid, meta, media_root=None):
         if meta.get("verses"):
             nt.limit_verses(nota, int(meta["verses"]), phrase_bars)
         if meta.get("letters"):
-            # a pre-staff piece (Prep A Units 1 to 3): every note head carries its letter name, and
+            # a pre-staff piece (Level 0 Units 1 to 3): every note head carries its letter name, and
             # the analysis credits its notes to the pre-staff skills (analysis.py)
             nota["header"]["letters"] = True
         if meta.get("dynamics"):

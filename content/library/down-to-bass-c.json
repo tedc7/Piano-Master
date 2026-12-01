@@ -50,14 +50,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Walking down the valley, climbing up the big green hill.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.bass-c). Original music and words for this app. The words go down to the valley and up to the hill with the notes (at the parent's request, Oct 7, 2026), for the vocal."
+   "Curriculum song (Level 0, prep-a.bass-c). Original music and words for this app. The words go down to the valley and up to the hill with the notes (at the parent's request, Oct 7, 2026), for the vocal."
   ],
   "source": {
    "site": "Piano-Master",
@@ -67,7 +67,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 410,
  "media": {
   "bpm": 96.0,

@@ -59,14 +59,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Little mouse sees the cat! Running out the door, hiding in a hole, safe in my home!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.octave). Warm-up in our own music. Middle C to Bass C, 8 notes apart, with fingers 1 and 5: leap, don't stretch. Then skips in C position. The words are a little mouse who sees the cat, runs and hides, safe at home (at the parent's request, Oct 7, 2026), for the vocal."
+   "Curriculum song (Level 0, prep-a.octave). Warm-up in our own music. Middle C to Bass C, 8 notes apart, with fingers 1 and 5: leap, don't stretch. Then skips in C position. The words are a little mouse who sees the cat, runs and hides, safe at home (at the parent's request, Oct 7, 2026), for the vocal."
   ],
   "source": {
    "site": "Piano-Master",
@@ -76,7 +76,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 430,
  "media": {
   "bpm": 84.0,

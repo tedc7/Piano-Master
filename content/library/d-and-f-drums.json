@@ -57,14 +57,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Boom, boom, bap, bap, boom, bap, boom. Snare drum plays a tune. Bap, bap, boom, boom, bap, boom, boom. Snare drum plays and stops.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.bass-d). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.bass-d). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -74,7 +74,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 400,
  "media": {
   "bpm": 96.0,

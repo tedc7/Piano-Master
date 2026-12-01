@@ -54,14 +54,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. One, two, three, dance with me, round and round, go. Twirl around, light as air, now we bow, done.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.three-four). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.three-four). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -71,7 +71,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 320,
  "media": {
   "bpm": 120.0,

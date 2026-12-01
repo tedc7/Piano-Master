@@ -57,14 +57,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Up, up, up high, two black keys sing. Up, up, higher, two black keys ring. Now the middle, two black keys, too. Low and high, the two black keys play.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.low-and-high). Original music and words for this app. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
+   "Curriculum song (Level 0, prep-a.low-and-high). Original music and words for this app. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -74,7 +74,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 40,
  "media": {
   "bpm": 76.0,

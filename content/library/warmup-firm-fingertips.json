@@ -50,14 +50,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Firm fingertips, tap, tap, standing up tall, tap, tap! Strong fingertips, tap, tap, standing up tall, tap, tap!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.half-note). Warm-up in our own music and words (words added at the parent's request). Repeated notes on the three black keys, one firm finger at a time. v0.40: the right hand alone, at 84 (it took turns with the left hand before: too much for a first song)."
+   "Curriculum song (Level 0, prep-a.half-note). Warm-up in our own music and words (words added at the parent's request). Repeated notes on the three black keys, one firm finger at a time. v0.40: the right hand alone, at 84 (it took turns with the left hand before: too much for a first song)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -67,7 +67,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 80,
  "media": {
   "bpm": 84.0,

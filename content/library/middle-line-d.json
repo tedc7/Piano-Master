@@ -49,14 +49,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Fluttering wings, high, low, butterfly finds flow'rs!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.bass-d). Original music and words for this app. The words are a butterfly finding pretty flowers (at the parent's request, Oct 7, 2026), for the vocal. \"But-ter-fly\" first came out garbled in nearly every take (\"brother fly\", \"bold up life\"), so it moved to the second phrase (Oct 20, 2026). It ends on \"flow'rs\", one beat: \"blooms\" was sung \"blues\" in most takes."
+   "Curriculum song (Level 0, prep-a.bass-d). Original music and words for this app. The words are a butterfly finding pretty flowers (at the parent's request, Oct 7, 2026), for the vocal. \"But-ter-fly\" first came out garbled in nearly every take (\"brother fly\", \"bold up life\"), so it moved to the second phrase (Oct 20, 2026). It ends on \"flow'rs\", one beat: \"blooms\" was sung \"blues\" in most takes."
   ],
   "source": {
    "site": "Piano-Master",
@@ -66,7 +66,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 400,
  "media": {
   "bpm": 96.0,

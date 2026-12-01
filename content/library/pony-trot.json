@@ -57,14 +57,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Clippety clop! Galloping, whoa! Pony goes down, then back up home.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.bass-a). Original music and words for this app. The right hand's words were \"Trot, trot, trot, go! Trot, trot, trot, whoa!\"; the vocal (Oct 7, 2026) couldn't keep three of one word apart in 12 takes, so they're a pony's hooves instead: \"Clip-pe-ty clop! Gal-lop-ing, whoa!\"."
+   "Curriculum song (Level 0, prep-a.bass-a). Original music and words for this app. The right hand's words were \"Trot, trot, trot, go! Trot, trot, trot, whoa!\"; the vocal (Oct 7, 2026) couldn't keep three of one word apart in 12 takes, so they're a pony's hooves instead: \"Clip-pe-ty clop! Gal-lop-ing, whoa!\"."
   ],
   "source": {
    "site": "Piano-Master",
@@ -74,7 +74,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 330,
  "media": {
   "bpm": 108.0,

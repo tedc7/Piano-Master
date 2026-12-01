@@ -53,14 +53,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Hush now, sleep tight dream of stars bright, sleep till dawn light.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.tie). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.tie). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -70,7 +70,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 450,
  "media": {
   "bpm": 100.0,

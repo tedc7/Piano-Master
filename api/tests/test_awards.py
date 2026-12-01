@@ -74,7 +74,7 @@ def test_unit_and_level_medals(client, parent, tmp_path):
     """Bronze when every skill of a unit (or level) is passed, silver when every one is mastered,
     gold when every one is mastered with 5 stars."""
     units = {"t.a": "Unit 1 · Start", "t.b": "Unit 1 · Start", "t.c": "Unit 2 · More", "t.d": "Unit 2 · More", "t.e": "Unit 2 · More"}
-    skills = [{**s, "level": "Prep A", "unit": units[s["id"]]} for s in SKILLS]
+    skills = [{**s, "level": "Level 0", "unit": units[s["id"]]} for s in SKILLS]
     (tmp_path / "content" / "skillmap.json").write_text(json.dumps({"contentVersion": "test2", "skills": skills}))
     sid = kid(client, parent)
     for skill, piece in (("t.a", "pa1"), ("t.b", "pb1")):
@@ -82,10 +82,10 @@ def test_unit_and_level_medals(client, parent, tmp_path):
         fx = play(client, sid, piece, 3.0, skillId=skill)
         assert fx["passed"] == [skill]
     assert [(a["id"], a["tier"], a["title"], a["detail"]) for a in fx["awards"]] == [
-        ("unit:Prep A|Unit 1 · Start:complete", "bronze", "Unit 1 · Start", "Complete")]
+        ("unit:Level 0|Unit 1 · Start:complete", "bronze", "Unit 1 · Start", "Complete")]
     r = client.get(f"/api/students/{sid}/awards").json()
     (lv,) = r["levels"]
-    assert (lv["level"], lv["skills"], lv["passed"]) == ("Prep A", 5, 2)
+    assert (lv["level"], lv["skills"], lv["passed"]) == ("Level 0", 5, 2)
     u1, u2 = lv["units"]
     assert (u1["unit"], u1["skills"], u1["passed"], u1["fivestar"]) == ("Unit 1 · Start", 2, 2, 0)
     assert [m["earned"] is not None for m in u1["medals"]] == [True, False, False]

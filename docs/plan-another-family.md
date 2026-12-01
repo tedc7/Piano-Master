@@ -177,7 +177,7 @@ This was recorded, but in the wrong place for me to find. The changelog for v0.3
 §2.1 still says "whether MIDIWeb Browser offers it is not yet checked", and §4's last paragraph
 says "not yet on the iPad with the JK-825". Both are stale (change 4.9).
 
-**For them:** the curriculum's songs span C2 to D♯6, so Prep A works by microphone. The few notes
+**For them:** the curriculum's songs span C2 to D♯6, so Level 0 works by microphone. The few notes
 above B5 are mostly heard. The guide should say the microphone is a stand-in with limits, and
 that dynamics, pedal and held-note scoring from Level 3 need MIDI.
 
@@ -268,7 +268,7 @@ in charge and needs no Claude step, so I recommend it.
    Nothing stops a determined local edit, but a `git pull` conflict would show it quickly.
 3. **Fixes take as long as our pipeline:** our GPU, our parent's approval, a PR, their pull, and
    then their parent's review.
-4. **A moving target.** The app is pre-1.0 and Prep A only. Following tags, not `main`, softens it.
+4. **A moving target.** The app is pre-1.0 and Level 0 only. Following tags, not `main`, softens it.
 5. **Decisions for you:**
    - the bulk import in the Review list, or their Claude submitting with a token (section 3);
    - "Waiting for a song" as the behaviour for a skill with no approved songs;

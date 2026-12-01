@@ -53,14 +53,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Bass C, Bass D, F, D, C. Now the right hand sings!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.bass-c). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.bass-c). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -70,7 +70,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 410,
  "media": {
   "bpm": 96.0,

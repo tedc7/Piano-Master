@@ -83,7 +83,7 @@ def test_bad_constraints_are_reported():
         analysis.Constraints({"id": "x", "constraints": {"range": {"Q": ["C4", "G4"]}}})
 
 
-# the real Prep A map's kinds of constraint (v0.24): letter-named notes, intervals, chords, held
+# the real Level 0 map's kinds of constraint (v0.24): letter-named notes, intervals, chords, held
 # notes under the other hand, ties and rests
 PREP_A = [
     {"id": "black", "sequence": 10, "constraints": {"letters": True, "hands": ["R", "L"], "durations": [1, 2, 4],

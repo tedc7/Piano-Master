@@ -119,8 +119,8 @@ interface MeasureDraw {
 export interface Helpers { fingers: boolean; letters: boolean; blackKeys?: boolean }
 
 /** A song's helpers (v0.29): the parent's choice for the song (Song and settings, for every child),
- *  or by default finger numbers in Prep A songs and drills, and letter names where the song's file
- *  asks for them (the pre-staff songs, Prep A Units 1 to 3). By default black keys have no letter
+ *  or by default finger numbers in Level 0 songs and drills, and letter names where the song's file
+ *  asks for them (the pre-staff songs, Level 0 Units 1 to 3). By default black keys have no letter
  *  (the early units teach them by their groups, and their names come with sharps and flats); when
  *  the parent switches letter names on for a song, its black keys are named too, so the switch
  *  always shows something, even on a song played only on black keys. Such a song starts with letter
@@ -128,7 +128,7 @@ export interface Helpers { fingers: boolean; letters: boolean; blackKeys?: boole
 export function helpersFor(p: Piece): Helpers {
   const whiteKeys = p.notation.notes.some((n) => !n.spelled.alter);
   return {
-    fingers: p.display?.fingers ?? (!p.level || p.level === "Prep A"),
+    fingers: p.display?.fingers ?? (!p.level || p.level === "Level 0"),
     letters: p.display?.letters ?? (!!p.notation.header.letters && whiteKeys),
     blackKeys: p.display?.letters === true,
   };

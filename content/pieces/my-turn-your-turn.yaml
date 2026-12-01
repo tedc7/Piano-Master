@@ -1,10 +1,10 @@
-# Curriculum song (Prep A, prep-a.hands-take-turns). Original music and words for this app (v0.40):
+# Curriculum song (Level 0, prep-a.hands-take-turns). Original music and words for this app (v0.40):
 # the first song for both hands. They take turns on the two black keys, each hand ready on its own
 # keys; every switch comes after a held half note.
 title: "My Turn, Your Turn"
 composer: Piano-Master
 genre: studies
-level: Prep A
+level: Level 0
 hands: RL
 source:
   site: Piano-Master

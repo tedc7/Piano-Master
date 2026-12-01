@@ -54,14 +54,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "L",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Climbing up the hilltop, valleys far below. Peaceful meadow views around, resting on the hill.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.bass-c-scale). Original music and words for this app. The words climb a hill to peaceful meadow views and the valleys below (at the parent's request, Oct 20, 2026)."
+   "Curriculum song (Level 0, prep-a.bass-c-scale). Original music and words for this app. The words climb a hill to peaceful meadow views and the valleys below (at the parent's request, Oct 20, 2026)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -71,7 +71,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 420,
  "media": {
   "bpm": 90.0,

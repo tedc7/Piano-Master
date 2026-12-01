@@ -57,14 +57,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "RL",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Hello, Treble G, you're on the second line! Left thumb keeps the beat on Middle C too.",
   "notes": [
-   "Curriculum song (Prep A, prep-a.treble-g). Original music and words for this app."
+   "Curriculum song (Level 0, prep-a.treble-g). Original music and words for this app."
   ],
   "source": {
    "site": "Piano-Master",
@@ -74,7 +74,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 230,
  "media": {
   "bpm": 96.0,

@@ -116,7 +116,7 @@ def notation(events: dict[str, list[tuple[float, float, int, int | None]]], *, t
     }
 
 
-def piece(drill_id: str, title: str, nota: dict, drill: dict[str, Any], level: str = "Prep A") -> dict[str, Any]:
+def piece(drill_id: str, title: str, nota: dict, drill: dict[str, Any], level: str = "Level 0") -> dict[str, Any]:
     hands = {n["hand"] for n in nota["notes"]}
     return {"id": drill_id, "title": title, "kind": "drill", "level": level, "hands": "RL" if len(hands) > 1 else hands.pop(),
             "skillId": None, "notation": nota, "media": None, "drill": drill}

@@ -56,14 +56,14 @@
   },
   "engine": "YuE2 vocal",
   "hands": "R",
-  "level": "Prep A",
+  "level": "Level 0",
   "license": {
    "composition": "original",
    "edition": "original"
   },
   "lyrics": "1. Bunny, bunny, in the garden, nibbling on a crunchy carrot, two long ears go up to listen, hopping home in time for dinner!",
   "notes": [
-   "Curriculum song (Prep A, prep-a.finger-numbers). Original music and words for this app. The words are a rabbit's day (at the parent's request: the earlier finger-number words were hard to sing and dull); the finger numbers stay on the staff. Pointer and middle held up together make the bunny's ears. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
+   "Curriculum song (Level 0, prep-a.finger-numbers). Original music and words for this app. The words are a rabbit's day (at the parent's request: the earlier finger-number words were hard to sing and dull); the finger numbers stay on the staff. Pointer and middle held up together make the bunny's ears. v0.40: the right hand alone, at 76 (it took turns with the left hand before: too much for a first song)."
   ],
   "source": {
    "site": "Piano-Master",
@@ -73,7 +73,7 @@
  },
  "keyboardSize": 61,
  "kind": "song",
- "level": "Prep A",
+ "level": "Level 0",
  "mapPoint": 30,
  "media": {
   "bpm": 76.0,
