@@ -12,7 +12,7 @@ composer: Christian Petzold
 genre: classical           # folk, hymns, kids, classical, pop; studies = our own music for the map
 level: Level 2             # your estimate, shown to people; the analysis decides unlocking
 hands: RL                  # R, L or RL, as the student plays it
-phraseBars: 4              # rewind phrases: 2 bars at Prep levels, 4 from Level 1
+phraseBars: 4              # rewind phrases: 2 bars at Level 0, 4 from Level 1
 song: minuet-in-g          # several arrangements of one song share this…
 songTitle: Minuet in G
 version: Intermediate      # …and each has its own version name
@@ -40,7 +40,7 @@ ABC features the build understands:
 | Write | Means |
 | --- | --- |
 | `!1!C` … `!5!C` | A printed finger number (kept; the generator fills the rest) |
-| `w: Twin-kle twin-kle` | Lyrics under the notes above, one syllable per note; `w:` lines for later verses go under the repeat |
+| `w: Twin-kle twin-kle` | Lyrics under the notes above, one syllable per note; `w:` lines for later verses go under the repeat. A tied-to note takes a syllable too: write `_` there to hold the one before (`G3- \| G3 \| c c c` is `stream,_ mer-ri-ly`), or every later word lands a note early (the build warns) |
 | `"C" C2 "G7" G2` | Chord symbols (the chord pad plays them when there are no stems) |
 | `{g}A` | A grace note, drawn, not scored |
 | `(3ABc` | A triplet |
@@ -49,6 +49,14 @@ ABC features the build understands:
 | `\|: … :\|`, `[1 … :\|[2` | Repeats and first and second endings |
 | `Q:1/2=60` | Tempo in any beat unit |
 | `%%score {RH LH}` | The grand staff: the first voice is the right hand, the second the left |
+| `.C`, `!>!C`, `(C D E)` | Staccato, an accent, a slur (v0.58; read for songs above Level 0): drawn, and played by the app's piano |
+| `!fermata!C` | A fermata |
+
+Header fields for what ABC can't carry here (v0.58): `dynamics: {1: mp, "8:3": ff}` (from a bar, or
+"bar:beat"), `pedal: [[1, 4], [5, 8]]` (the damper pedal down at the first bar's start, up at the
+last bar's end; "bar:beat" for either end), `marks: {7: "rit."}` (words of expression above the
+music). From Level 1 the staff shows only the finger numbers the file writes, so write a hand's
+first finger and the finger after each new position, as printed music does.
 
 ## Tempo
 
@@ -74,7 +82,7 @@ the written tempo down for beginners.
 
 Run `check`: its **map point** and **featured skills** come from the skill map's constraints (song
 analysis, §6.8), and they decide when the piece unlocks. Your `level:` is the description people
-see. Use the app's levels (Level 0, Prep B, Level 1 … Level 10; Level 0 is our own name for the first level). Never name a method book or syllabus in a
+see. Use the app's levels (Level 0, Level 1 … Level 10; Level 0 is our own name for the first level; there's no Prep B since v0.58). Never name a method book or syllabus in a
 piece, its notes or the review. If the analysis says **beyond the map**, the piece waits for the map to grow. That's fine
 for a library batch, but say so in the review.
 
@@ -82,8 +90,8 @@ Rough guide at the early levels:
 
 | Level | Typical |
 | --- | --- |
-| Level 0, Prep B | One hand at a time, then hands taking turns; five-finger positions; quarter, half, whole notes; C and G positions |
-| Level 1 | Simple hands together (a held note or a fifth under a melody); eighth notes; a hand shift |
+| Level 0 | One hand at a time, then hands taking turns; C position and Middle C position; quarter, half, dotted half, whole notes; hands together over a held note |
+| Level 1 | Both hands moving together; the treble staff up to G above it and Bass G; 2nds to 5ths, together too; sharps and flats; the C and G chords (I and V7); C and G positions; staccato, slurs, the pedal; still no eighth notes or key signatures |
 | Level 2 | Hands together throughout; one sharp or flat; 3/4 and 4/4; dotted quarters |
 | Level 3–4 | Scales in the pieces, broken chords, two-voice textures, a few accidentals |
 
@@ -91,7 +99,7 @@ Rough guide at the early levels:
 only with quarter, half, dotted half and whole notes (no eighths); the right hand in C to G and the
 left hand in C to G or F to Middle C; steps and skips (a 4th or a wider leap is beyond the map,
 except the jumps between Middle C, Treble G and Bass F); hands together only over a held note; and
-rests, ties and 3/4 each unlock a unit later. Most kids' songs therefore need an **easy Level 0
+rests, ties and 3/4 each unlock a unit later. **The Level 1 map (`content/skillmap/level-1.yaml`, v0.58)** adds both hands moving at once, notes from Bass G to the G above the treble staff, 4ths, three-note chords, sharps and flats, and crossing leaps; eighth notes, dotted quarters and key signatures are still beyond the map. Most kids' songs therefore need an **easy Level 0
 arrangement** beside the full one (same `song:`, `version: Easy`). Beginner books' trick is to pass
 the tune between the hands in Middle C position: put the words under both hands (`w:` after each
 voice) and the left hand's turn is sung and shown as melody. Its Twinkle is in G with the low

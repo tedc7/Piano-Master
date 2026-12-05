@@ -1,0 +1,55 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.v7-chord, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.v7-chord
+title: The V7 chord
+cards:
+- kind: explain
+  text: 'V7, said five-seven, is the chord built on the dominant. In C it''s built on G. At this level it''s played
+    as two notes: G, the dominant, and F just below it. It sounds like it wants to go home to the I chord.'
+  say: 'Five-seven, written V 7, is the chord built on the dominant. In C it''s built on G. At this level it''s
+    played as two notes: G, the dominant, and F just below it. It sounds like it wants to go home to the one chord.'
+- kind: show
+  text: 'V7 in C, two notes: F and G.'
+  notes: '[F3,G3]'
+  fingers:
+  - 2
+  hand: L
+  clef: bass
+  say: 'Five-seven in C, two notes: F and G.'
+- kind: hear
+  text: I, then V7, then home to I.
+  play: '[C3,E3,G3]:2 [F3,G3]:2 [C3,E3,G3]:4'
+  tempo: 84
+  say: One, then five-seven, then home to one.
+- kind: try
+  text: 'Play I, V7, I with your left hand: fingers 5-3-1, then 2-1.'
+  notes: '[C3,E3,G3] [F3,G3] [C3,E3,G3]'
+  fingers:
+  - 5
+  - 2
+  - 5
+  hand: L
+  clef: bass
+  say: 'Play one, five-seven, one with your left hand: fingers 5-3-1, then 2-1.'
+- kind: check
+  questions:
+  - text: V7 is built on the...
+    choices:
+    - Tonic
+    - Dominant
+    answer: Dominant
+    say: Five-seven is built on the...
+  - text: In C, the two notes of V7 are...
+    choices:
+    - F and G
+    - C and E
+    - D and G
+    answer: F and G
+    say: In C, the two notes of five-seven are...
+  - text: After V7, the music wants to go to...
+    choices:
+    - I
+    - V7
+    answer: I
+    say: After five-seven, the music wants to go to...

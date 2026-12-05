@@ -1,0 +1,29 @@
+# Curriculum song (Level 1, level-1.flats). Original music and words for this app.
+title: "Birthday Fun"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/birthday-fun.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:Birthday Fun
+  M:4/4
+  L:1/4
+  Q:1/4=104
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] !1!C E G _B | A2 F2 | G E C E | D4 | C E G _B | A2 F2 | G E D E | C4 |]
+  w: Hap-py, hap-py birth-day, we will dance and play! Bal-loons, pres-ents, cake and games for ev-'ry-one.
+  [V:LH] !5!C,4 | F,4 | C,4 | G,4 | C,4 | F,4 | G,4 | C,4 |]

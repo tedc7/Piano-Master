@@ -33,6 +33,138 @@
    "seconds": 2.8,
    "where": "prep-a.the-clefs.yaml card 3"
   },
+  "2nds one after the other, then played together.": {
+   "check": {
+    "flag": false,
+    "heard": "2 NDS one after the other, then played together.",
+    "off": 0.0
+   },
+   "file": "1838a180ac6e46ce.mp3",
+   "say": "2nds one after the other, then played together.",
+   "seconds": 4.75,
+   "where": "level-1.seconds.yaml card 3"
+  },
+  "3rds up and down, then together.": {
+   "check": {
+    "flag": false,
+    "heard": "Three RDS up and down, then together.",
+    "off": 0.0
+   },
+   "file": "d51bd40447cf0fd0.mp3",
+   "say": "3rds up and down, then together.",
+   "seconds": 3.65,
+   "where": "level-1.thirds.yaml card 3"
+  },
+  "4ths: C to F, D to G, then together.": {
+   "check": {
+    "flag": false,
+    "heard": "For THS, C to F, D to G, then together.",
+    "off": 0.037
+   },
+   "file": "fa2395561a6c4904.mp3",
+   "say": "4ths: C to F, D to G, then together.",
+   "seconds": 4.88,
+   "where": "level-1.fourths.yaml card 3"
+  },
+  "5ths, one after the other and together.": {
+   "check": {
+    "flag": false,
+    "heard": "5THS, one after the other and together.",
+    "off": 0.0
+   },
+   "file": "2339734747999454.mp3",
+   "say": "5ths, one after the other and together.",
+   "seconds": 4.35,
+   "where": "level-1.fifths.yaml card 3"
+  },
+  "A 3rd goes from a line to the next...": {
+   "check": {
+    "flag": false,
+    "heard": "A third goes from a line to the next.",
+    "off": 0.1
+   },
+   "file": "8b36e1086adcd258.mp3",
+   "say": "A 3rd goes from a line to the next.",
+   "seconds": 3.3,
+   "where": "level-1.thirds.yaml card 5"
+  },
+  "A 4th goes from a line to a...": {
+   "check": {
+    "flag": false,
+    "heard": "A fourth goes from a line to A.",
+    "off": 0.0
+   },
+   "file": "a455defb4f22f0f2.mp3",
+   "say": "A 4th goes from a line to a.",
+   "seconds": 2.95,
+   "where": "level-1.fourths.yaml card 5"
+  },
+  "A 4th spans four letters, like C up to F. On the staff it goes from a line to a space, or a space to a line, with two notes between. Count the first and last notes too.": {
+   "check": {
+    "flag": false,
+    "heard": "A fourth spans four letters, like C up to F on the staff it goes from a line to a space, or a space to a line, with two notes between. Count the first and last notes too.",
+    "off": 0.0
+   },
+   "file": "9c606e44d5d414fc.mp3",
+   "say": "A 4th spans four letters, like C up to F. On the staff it goes from a line to a space, or a space to a line, with two notes between. Count the first and last notes too.",
+   "seconds": 13.62,
+   "where": "level-1.fourths.yaml card 1"
+  },
+  "A 5th spans five letters, like C up to G. On the staff it goes from a line to the line after next, or a space to the space after next. In a 5-finger position it's thumb to little finger.": {
+   "check": {
+    "flag": false,
+    "heard": "A fifth spans five letters, like C up to G on the staff it goes from a line to the line after next, or a space to the space after next. In a five-finger position, it's thumb to little finger.",
+    "off": 0.014
+   },
+   "file": "c730767df3a05040.mp3",
+   "say": "A 5th spans five letters, like C up to G. On the staff it goes from a line to the line after next, or a space to the space after next. In a 5-finger position it's thumb to little finger.",
+   "seconds": 15.55,
+   "where": "level-1.fifths.yaml card 1"
+  },
+  "A blocked chord is played...": {
+   "check": {
+    "flag": false,
+    "heard": "A blocked chord is played.",
+    "off": 0.0
+   },
+   "file": "86ea72763ca9a592.mp3",
+   "say": "A blocked chord is played.",
+   "seconds": 2.48,
+   "where": "level-1.c-chord.yaml card 6"
+  },
+  "A broken chord is played...": {
+   "check": {
+    "flag": false,
+    "heard": "A broken chord is played.",
+    "off": 0.0
+   },
+   "file": "2151380a8cfb28ab.mp3",
+   "say": "A broken chord is played.",
+   "seconds": 2.6,
+   "where": "level-1.broken-chord.yaml card 5"
+  },
+  "A broken chord plays the chord's notes one at a time, C then E then G, instead of all together.": {
+   "check": {
+    "flag": false,
+    "heard": "A broken chord plays the chord's notes one at a time, C then E then G, instead of all together.",
+    "off": 0.0
+   },
+   "file": "77670bb03dedbc59.mp3",
+   "say": "A broken chord plays the chord's notes one at a time, C then E then G, instead of all together.",
+   "seconds": 7.88,
+   "where": "level-1.broken-chord.yaml card 1"
+  },
+  "A chord is three or more notes played together. The C chord is C, E and G, built up in 3rds from C, the note it's named after. Playing all its notes at once makes a blocked chord.": {
+   "check": {
+    "flag": false,
+    "heard": "A chord is three or more notes played together. The C chord is C, E, and G, built up in three RDS from C, the note it's named after. Taking all its notes at once makes a blocked chord.",
+    "off": 0.022
+   },
+   "file": "5abfe8ed0fcdb28b.mp3",
+   "say": "A chord is three or more notes played together. The C chord is C, E and G, built up in 3rds from C, the note it's named after. Playing all its notes at once makes a blocked chord.",
+   "seconds": 15.93,
+   "where": "level-1.c-chord.yaml card 1"
+  },
   "A dot after a note makes it longer by half. A half note gets two beats, so a dotted half note gets three: count 1, 2, 3.": {
    "check": {
     "flag": false,
@@ -44,6 +176,17 @@
    "seconds": 10.15,
    "where": "prep-a.dotted-half.yaml card 1"
   },
+  "A dot over or under a note means...": {
+   "check": {
+    "flag": false,
+    "heard": "A dot over or under a note means",
+    "off": 0.0
+   },
+   "file": "f7770e9d1f9b6f95.mp3",
+   "say": "A dot over or under a note means.",
+   "seconds": 3.1,
+   "where": "level-1.staccato.yaml card 5"
+  },
   "A dotted half note, then a quarter note: four beats in all.": {
    "check": {
     "flag": false,
@@ -54,6 +197,61 @@
    "say": "A dotted half note, then a quarter note: four beats in all.",
    "seconds": 4.72,
    "where": "prep-a.dotted-half.yaml card 2"
+  },
+  "A fermata is a curved line with a dot, like an eye watching over the note. It means: hold this note longer than its value. Let it ring, then go on.": {
+   "check": {
+    "flag": false,
+    "heard": "A formata is a curved line with a dot, like an eye watching over the note. It means, hold this note longer than its value. Let it ring, then go on.",
+    "off": 0.009
+   },
+   "file": "328f9c0353ba4a40.mp3",
+   "say": "A fermata is a curved line with a dot, like an eye watching over the note. It means: hold this note longer than its value. Let it ring, then go on.",
+   "seconds": 12.0,
+   "where": "level-1.fermata.yaml card 1"
+  },
+  "A fermata means...": {
+   "check": {
+    "flag": false,
+    "heard": "A fermata means",
+    "off": 0.0
+   },
+   "file": "3ff69a34e7456357.mp3",
+   "say": "A fermata means.",
+   "seconds": 2.25,
+   "where": "level-1.fermata.yaml card 4"
+  },
+  "A fermata on the last note: it's held longer.": {
+   "check": {
+    "flag": false,
+    "heard": "Efermata on the last note, it's held longer.",
+    "off": 0.029
+   },
+   "file": "ef5f9a0e0ea0196b.mp3",
+   "say": "A fermata on the last note: it's held longer.",
+   "seconds": 4.12,
+   "where": "level-1.fermata.yaml card 2"
+  },
+  "A flat means play the key a half step...": {
+   "check": {
+    "flag": false,
+    "heard": "A flat means play the key a half step.",
+    "off": 0.0
+   },
+   "file": "f9b059abc0695ec1.mp3",
+   "say": "A flat means play the key a half step.",
+   "seconds": 3.2,
+   "where": "level-1.flats.yaml card 5"
+  },
+  "A flat sign means: play the key a half step lower, usually the black key just to the left. A flat also lasts to the end of its measure. Every black key has two names: C sharp is also D flat.": {
+   "check": {
+    "flag": false,
+    "heard": "A flat sign means, play the key a half step lower, usually the black key just to the left. A flat also lasts to the end of its measure. Every black key has two names. C sharp is also D flat.",
+    "off": 0.0
+   },
+   "file": "55d80335d120aceb.mp3",
+   "say": "A flat sign means: play the key a half step lower, usually the black key just to the left. A flat also lasts to the end of its measure. Every black key has two names: C sharp is also D flat.",
+   "seconds": 16.43,
+   "where": "level-1.flats.yaml card 1"
   },
   "A group of two black keys in the middle: fingers 2 and 3.": {
    "check": {
@@ -98,6 +296,39 @@
    "say": "A half note tied to a whole note: play once, hold for six beats.",
    "seconds": 5.38,
    "where": "prep-a.tie.yaml card 2"
+  },
+  "A half rest gets how many beats?": {
+   "check": {
+    "flag": false,
+    "heard": "A half rest gets how many beats.",
+    "off": 0.0
+   },
+   "file": "abe80c1a1e90f3ea.mp3",
+   "say": "A half rest gets how many beats?",
+   "seconds": 2.9,
+   "where": "level-1.half-rest.yaml card 4"
+  },
+  "A half rest is two beats of silence. It looks like a little hat sitting on top of the third line of the staff.": {
+   "check": {
+    "flag": false,
+    "heard": "A half rest is two beats of silence. It looks like a little hat sitting on top of the third line of the staff.",
+    "off": 0.0
+   },
+   "file": "373aa0ea7e095728.mp3",
+   "say": "A half rest is two beats of silence. It looks like a little hat sitting on top of the third line of the staff.",
+   "seconds": 8.3,
+   "where": "level-1.half-rest.yaml card 1"
+  },
+  "A half step goes to...": {
+   "check": {
+    "flag": false,
+    "heard": "A half step goes two.",
+    "off": 0.067
+   },
+   "file": "06c06e47985fb254.mp3",
+   "say": "A half step goes to.",
+   "seconds": 2.42,
+   "where": "level-1.half-steps.yaml card 5"
   },
   "A is two steps below Middle C, on the top line of the bass staff. Play it with left-hand finger 3.": {
    "check": {
@@ -198,6 +429,28 @@
    "seconds": 16.6,
    "where": "prep-a.c-five-finger.yaml card 1"
   },
+  "A sharp means play the key a half step...": {
+   "check": {
+    "flag": false,
+    "heard": "A sharp means play the key a half step.",
+    "off": 0.0
+   },
+   "file": "82e25b43da2f6d90.mp3",
+   "say": "A sharp means play the key a half step.",
+   "seconds": 3.2,
+   "where": "level-1.sharps.yaml card 5"
+  },
+  "A sharp sign means: play the key a half step higher, usually the black key just to the right. A sharp lasts to the end of its measure. A natural sign cancels it.": {
+   "check": {
+    "flag": false,
+    "heard": "A sharp sign means play the key a half step higher, usually the black key just to the right. A sharp lasts to the end of its measure. A natural sign cancels it.",
+    "off": 0.0
+   },
+   "file": "0d05853aa202b051.mp3",
+   "say": "A sharp sign means: play the key a half step higher, usually the black key just to the right. A sharp lasts to the end of its measure. A natural sign cancels it.",
+   "seconds": 12.78,
+   "where": "level-1.sharps.yaml card 1"
+  },
   "A skip also goes from a space to the next space, like D to F on the treble staff, or G to B on the bass staff.": {
    "check": {
     "flag": false,
@@ -219,6 +472,61 @@
    "say": "A skip goes from a line to the next line. On the piano you skip a key and skip a finger; in the alphabet you skip a letter, like C to E.",
    "seconds": 11.07,
    "where": "prep-a.skips.yaml card 1"
+  },
+  "A skip is a 3rd: it skips over one letter, from a line to the next line or a space to the next space. Two keys a 3rd apart played together sound sweet.": {
+   "check": {
+    "flag": false,
+    "heard": "A skip is a third. It skips over one letter, from a line to the next line or a space to the next space. Two keys a third apart played together sound sweet.",
+    "off": 0.049
+   },
+   "file": "dd4f5bebf3279724.mp3",
+   "say": "A skip is a 3rd: it skips over one letter, from a line to the next line or a space to the next space. Two keys a 3rd apart played together sound sweet.",
+   "seconds": 12.6,
+   "where": "level-1.thirds.yaml card 1"
+  },
+  "A skip is called a...": {
+   "check": {
+    "flag": false,
+    "heard": "A skip is called A.",
+    "off": 0.0
+   },
+   "file": "1d0df0ea34b705b5.mp3",
+   "say": "A skip is called a.",
+   "seconds": 2.3,
+   "where": "level-1.thirds.yaml card 5"
+  },
+  "A slur is a curved line over notes that are...": {
+   "check": {
+    "flag": false,
+    "heard": "A slur is a curved line over notes that are.",
+    "off": 0.0
+   },
+   "file": "45e75923d7efa0de.mp3",
+   "say": "A slur is a curved line over notes that are.",
+   "seconds": 3.8,
+   "where": "level-1.slur.yaml card 5"
+  },
+  "A slur is a curved line over or under a group of different notes. It says: play these notes legato. At the end of the slur, lift your hand gently so the last note ends softly.": {
+   "check": {
+    "flag": false,
+    "heard": "A slur is a curved line over or under a group of different notes. It says, play these notes legato. At the end of the slur, lift your hand gently so the last note ends softly.",
+    "off": 0.0
+   },
+   "file": "9036633785362932.mp3",
+   "say": "A slur is a curved line over or under a group of different notes. It says: play these notes legato. At the end of the slur, lift your hand gently so the last note ends softly.",
+   "seconds": 14.8,
+   "where": "level-1.slur.yaml card 1"
+  },
+  "A slur over each two bars, with a lift at the end of each.": {
+   "check": {
+    "flag": false,
+    "heard": "A slur over each two bars, with a lift at the end of each.",
+    "off": 0.0
+   },
+   "file": "dc2be95ce3c20778.mp3",
+   "say": "A slur over each two bars, with a lift at the end of each.",
+   "seconds": 4.9,
+   "where": "level-1.slur.yaml card 3"
   },
   "A step goes to the next key, with the next finger, to the next letter, up or down. Playing the same key again is a repeat.": {
    "check": {
@@ -242,6 +550,17 @@
    "seconds": 2.48,
    "where": "prep-a.steps.yaml card 6"
   },
+  "A step is called a...": {
+   "check": {
+    "flag": false,
+    "heard": "A step is called A.",
+    "off": 0.0
+   },
+   "file": "01f0a9889f2310bc.mp3",
+   "say": "A step is called a.",
+   "seconds": 2.3,
+   "where": "level-1.seconds.yaml card 5"
+  },
   "A tie is a curved line joining two notes on the same line or space. Play the note once and hold it for both notes' beats added together.": {
    "check": {
     "flag": false,
@@ -252,6 +571,39 @@
    "say": "A tie is a curved line joining two notes on the same line or space. Play the note once and hold it for both notes' beats added together.",
    "seconds": 10.75,
    "where": "prep-a.tie.yaml card 1"
+  },
+  "A tune in C position.": {
+   "check": {
+    "flag": false,
+    "heard": "Attune in C position.",
+    "off": 0.062
+   },
+   "file": "8d71eafe142e3de1.mp3",
+   "say": "A tune in C position.",
+   "seconds": 2.55,
+   "where": "level-1.transposing.yaml card 2"
+  },
+  "A tune with I and V7 under it.": {
+   "check": {
+    "flag": false,
+    "heard": "A tune with 1 and 5, 7 under it.",
+    "off": 0.0
+   },
+   "file": "1cfe1a5baa26f776.mp3",
+   "say": "A tune with one and five-seven under it.",
+   "seconds": 3.55,
+   "where": "level-1.i-v7.yaml card 2"
+  },
+  "A tune with the I chord under it.": {
+   "check": {
+    "flag": false,
+    "heard": "A tune with the one chord under it.",
+    "off": 0.0
+   },
+   "file": "c290806953bb9e58.mp3",
+   "say": "A tune with the one chord under it.",
+   "seconds": 3.0,
+   "where": "level-1.i-chord.yaml card 3"
   },
   "A whole note fills a whole measure of four beats.": {
    "check": {
@@ -275,6 +627,50 @@
    "seconds": 8.65,
    "where": "prep-a.whole-note.yaml card 1"
   },
+  "A whole rest hangs below the fourth line, like a hole dug in the ground. It means four beats of silence, or a whole measure of silence in any time signature.": {
+   "check": {
+    "flag": false,
+    "heard": "A whole rest hangs below the fourth line, like a whole dug in the ground. It means four beats of silence, or a whole measure of silence in any time signature.",
+    "off": 0.008
+   },
+   "file": "d1baa3ccfaf3801c.mp3",
+   "say": "A whole rest hangs below the fourth line, like a hole dug in the ground. It means four beats of silence, or a whole measure of silence in any time signature.",
+   "seconds": 12.6,
+   "where": "level-1.whole-rest.yaml card 1"
+  },
+  "A whole rest in 4/4 gets how many beats?": {
+   "check": {
+    "flag": false,
+    "heard": "A whole rest in 4-4 gets how many beats?",
+    "off": 0.0
+   },
+   "file": "70066f5b233e3579.mp3",
+   "say": "A whole rest in 4/4 gets how many beats?",
+   "seconds": 3.8,
+   "where": "level-1.whole-rest.yaml card 3"
+  },
+  "Above Treble G come A, in the second space of the treble staff, and then B, on the middle line. Read them as steps up from the G line: G, A, B.": {
+   "check": {
+    "flag": false,
+    "heard": "Above treble G come A in the second space of the treble staff, and then B on the middle line. Read them as steps up from the G line, G, A, B.",
+    "off": 0.0
+   },
+   "file": "bc11116df04f886f.mp3",
+   "say": "Above Treble G come [A](/ˈA/), in the second space of the treble staff, and then B, on the middle line. Read them as steps up from the G line: G, [A](/ˈA/), B.",
+   "seconds": 12.07,
+   "where": "level-1.treble-a-b.yaml card 1"
+  },
+  "After V7, the music wants to go to...": {
+   "check": {
+    "flag": false,
+    "heard": "After 5-7, the music wants to go too.",
+    "off": 0.03
+   },
+   "file": "544381bfa6e61c53.mp3",
+   "say": "After five-seven, the music wants to go to.",
+   "seconds": 4.03,
+   "where": "level-1.v7-chord.yaml card 5"
+  },
   "All right!": {
    "check": {
     "flag": false,
@@ -297,6 +693,39 @@
    "seconds": 7.15,
    "where": "prep-a.allegro.yaml card 1"
   },
+  "An accent is a sideways V above or below the note. It means: play that note louder than the notes around it.": {
+   "check": {
+    "flag": false,
+    "heard": "An accent is a sideways V above or below the note. It means, play that note louder than the notes around it.",
+    "off": 0.0
+   },
+   "file": "bf8fb4ba8c247b5c.mp3",
+   "say": "An accent is a sideways V above or below the note. It means: play that note louder than the notes around it.",
+   "seconds": 8.93,
+   "where": "level-1.accent.yaml card 1"
+  },
+  "An accent means...": {
+   "check": {
+    "flag": false,
+    "heard": "An accent means...",
+    "off": 0.0
+   },
+   "file": "3c7c479d747fb8cb.mp3",
+   "say": "An accent means.",
+   "seconds": 2.27,
+   "where": "level-1.accent.yaml card 4"
+  },
+  "An accent on each first beat.": {
+   "check": {
+    "flag": false,
+    "heard": "an accent on each first beat.",
+    "off": 0.0
+   },
+   "file": "77e1f6c70e635087.mp3",
+   "say": "An accent on each first beat.",
+   "seconds": 2.95,
+   "where": "level-1.accent.yaml card 2"
+  },
   "An octave below Middle C is...": {
    "check": {
     "flag": false,
@@ -318,6 +747,39 @@
    "say": "An octave: the same letter, higher and lower.",
    "seconds": 3.83,
    "where": "prep-a.octave.yaml card 3"
+  },
+  "An upbeat comes...": {
+   "check": {
+    "flag": false,
+    "heard": "And upbeat comes.",
+    "off": 0.077
+   },
+   "file": "b905eb94dce1894a.mp3",
+   "say": "An upbeat comes.",
+   "seconds": 2.23,
+   "where": "level-1.upbeat.yaml card 4"
+  },
+  "And here mezzo piano, medium soft.": {
+   "check": {
+    "flag": false,
+    "heard": "And hear mezzo-piano, medium soft.",
+    "off": 0.074
+   },
+   "file": "6d280180b273df50.mp3",
+   "say": "And here mezzo piano, medium soft.",
+   "seconds": 3.58,
+   "where": "level-1.mezzo-piano.yaml card 2"
+  },
+  "And mezzo piano again, a little softer.": {
+   "check": {
+    "flag": false,
+    "heard": "and mezzo-piano again, a little softer.",
+    "off": 0.0
+   },
+   "file": "d386db5fb03960bd.mp3",
+   "say": "And mezzo piano again, a little softer.",
+   "seconds": 3.73,
+   "where": "level-1.mezzo-piano.yaml card 3"
   },
   "And repeats: the same key again and again.": {
    "check": {
@@ -352,6 +814,17 @@
    "seconds": 4.53,
    "where": "prep-a.allegro.yaml card 2"
   },
+  "At the end of a slur, your hand...": {
+   "check": {
+    "flag": false,
+    "heard": "At the end of a slur, your hand.",
+    "off": 0.0
+   },
+   "file": "0508a0cd30f7e7db.mp3",
+   "say": "At the end of a slur, your hand.",
+   "seconds": 2.88,
+   "where": "level-1.slur.yaml card 5"
+  },
   "B is a step below Middle C, in the space just above the bass staff. Play it with left-hand finger 2.": {
    "check": {
     "flag": false,
@@ -384,6 +857,28 @@
    "say": "[Bass](/bˈAs/) C is a step below [Bass](/bˈAs/) D, in the second space of the [bass](/bˈAs/) staff. It's the C one octave below Middle C.",
    "seconds": 9.1,
    "where": "prep-a.bass-c.yaml card 1"
+  },
+  "Bass C is in the second space of the bass staff, Middle C on its own line between the staffs, and Treble C in the third space of the treble staff. Each C is an octave from the next.": {
+   "check": {
+    "flag": false,
+    "heard": "Base C is in the second space of the base staff, middle C on its own line between the staffs, and treble C in the third space of the treble staff. Each C is an octave from the next.",
+    "off": 0.0
+   },
+   "file": "9dd183af8f5f7e36.mp3",
+   "say": "[Bass](/bˈAs/) C is in the second space of the [bass](/bˈAs/) staff, Middle C on its own line between the staffs, and Treble C in the third space of the treble staff. Each C is an octave from the next.",
+   "seconds": 14.57,
+   "where": "level-1.three-cs.yaml card 1"
+  },
+  "Bass C, Middle C, Treble C.": {
+   "check": {
+    "flag": false,
+    "heard": "Base C, Middle C, Treble C.",
+    "off": 0.0
+   },
+   "file": "e5b024ddd2b3c8bd.mp3",
+   "say": "[Bass](/bˈAs/) C, Middle C, Treble C.",
+   "seconds": 3.08,
+   "where": "level-1.three-cs.yaml card 2"
   },
   "Bass D is a ... below Bass F.": {
    "check": {
@@ -440,6 +935,39 @@
    "seconds": 3.42,
    "where": "prep-a.bass-d.yaml card 2"
   },
+  "Bass G is on the bottom line of the bass staff, two octaves below Treble G. A is in the first space, and B on the second line, stepping up to Bass C.": {
+   "check": {
+    "flag": false,
+    "heard": "Base G is on the bottom line of the base staff. Two octaves below treble GA is in the first space, and B on the second line, stepping up to base C.",
+    "off": 0.0
+   },
+   "file": "0b51d58ed426e347.mp3",
+   "say": "[Bass](/bˈAs/) G is on the bottom line of the [bass](/bˈAs/) staff, two octaves below Treble G. [A](/ˈA/) is in the first space, and B on the second line, stepping up to [Bass](/bˈAs/) C.",
+   "seconds": 12.38,
+   "where": "level-1.bass-g.yaml card 1"
+  },
+  "Bass G, A, B, then Bass C.": {
+   "check": {
+    "flag": false,
+    "heard": "Base G-A-B, then Base C.",
+    "off": 0.0
+   },
+   "file": "e589bae1d2d0bcd8.mp3",
+   "say": "[Bass](/bˈAs/) G, [A](/ˈA/), B, then [Bass](/bˈAs/) C.",
+   "seconds": 3.17,
+   "where": "level-1.bass-g.yaml card 2"
+  },
+  "Before playing hands together, it helps to...": {
+   "check": {
+    "flag": false,
+    "heard": "Before playing hands together, it helps too.",
+    "off": 0.029
+   },
+   "file": "d030d5b2869738ab.mp3",
+   "say": "Before playing hands together, it helps to.",
+   "seconds": 3.75,
+   "where": "level-1.hands-together.yaml card 6"
+  },
   "Between Middle C and Treble G are D, E and F. D sits in the space just under the treble staff, E on its first line and F in its first space. Keep your right thumb on Middle C.": {
    "check": {
     "flag": false,
@@ -451,6 +979,17 @@
    "seconds": 14.18,
    "where": "prep-a.d-e-f.yaml card 1"
   },
+  "Blocked, then broken.": {
+   "check": {
+    "flag": false,
+    "heard": "Blocked then broken.",
+    "off": 0.0
+   },
+   "file": "5c6ddb494b665c24.mp3",
+   "say": "Blocked, then broken.",
+   "seconds": 2.38,
+   "where": "level-1.broken-chord.yaml card 2"
+  },
   "Both hands can play at the same time. Here one hand holds a long note while the other hand keeps playing.": {
    "check": {
     "flag": false,
@@ -461,6 +1000,28 @@
    "say": "Both hands can play at the same time. Here one hand holds a long note while the other hand keeps playing.",
    "seconds": 8.07,
    "where": "prep-a.hands-at-once.yaml card 1"
+  },
+  "Both hands together, an octave apart.": {
+   "check": {
+    "flag": false,
+    "heard": "Both hands together, an octave apart.",
+    "off": 0.0
+   },
+   "file": "e1dfe777631a71a9.mp3",
+   "say": "Both hands together, an octave apart.",
+   "seconds": 3.67,
+   "where": "level-1.hands-together.yaml card 3"
+  },
+  "Both hands up the G scale.": {
+   "check": {
+    "flag": false,
+    "heard": "Both hands up the G scale.",
+    "off": 0.0
+   },
+   "file": "f8ea86f130f55d2a.mp3",
+   "say": "Both hands up the G scale.",
+   "seconds": 2.7,
+   "where": "level-1.g-position.yaml card 3"
   },
   "Both thumbs share Middle C: the left hand down to F, the right hand up to G.": {
    "check": {
@@ -495,6 +1056,50 @@
    "seconds": 3.92,
    "where": "prep-a.skips-together.yaml card 2"
   },
+  "C sharp and D flat are...": {
+   "check": {
+    "flag": false,
+    "heard": "C sharp and D flat are.",
+    "off": 0.0
+   },
+   "file": "0346ef26539a74de.mp3",
+   "say": "C sharp and D flat are.",
+   "seconds": 2.58,
+   "where": "level-1.flats.yaml card 5"
+  },
+  "C to D: a 2nd.": {
+   "check": {
+    "flag": true,
+    "heard": "C to D, a second.",
+    "off": 0.3
+   },
+   "file": "e0612a3ddfe3bdcb.mp3",
+   "say": "C to D: a 2nd.",
+   "seconds": 2.6,
+   "where": "level-1.seconds.yaml card 2"
+  },
+  "C to E: a 3rd. D is skipped.": {
+   "check": {
+    "flag": true,
+    "heard": "C to E, a third, D is skipped.",
+    "off": 0.136
+   },
+   "file": "8027495d6abd6112.mp3",
+   "say": "C to E: a 3rd. D is skipped.",
+   "seconds": 3.5,
+   "where": "level-1.thirds.yaml card 2"
+  },
+  "C to G: a 5th.": {
+   "check": {
+    "flag": true,
+    "heard": "C to G, a fifth.",
+    "off": 0.182
+   },
+   "file": "5af4513acda1d391.mp3",
+   "say": "C to G: a 5th.",
+   "seconds": 2.62,
+   "where": "level-1.fifths.yaml card 2"
+  },
   "C, D and E, with right-hand fingers 2, 3 and 4.": {
    "check": {
     "flag": false,
@@ -517,6 +1122,50 @@
    "seconds": 6.65,
    "where": "prep-a.musical-alphabet.yaml card 2"
   },
+  "C, D, E, F: from C to F is a 4th.": {
+   "check": {
+    "flag": false,
+    "heard": "CDEF, from C to F, is a fourth.",
+    "off": 0.0
+   },
+   "file": "f1e0f157bff20b19.mp3",
+   "say": "C, D, E, F: from C to F is a 4th.",
+   "seconds": 4.08,
+   "where": "level-1.fourths.yaml card 2"
+  },
+  "C, E and G together: the C chord.": {
+   "check": {
+    "flag": false,
+    "heard": "C, E, and G together, the C chord.",
+    "off": 0.0
+   },
+   "file": "1f5e086c500094ad.mp3",
+   "say": "C, E and G together: the C chord.",
+   "seconds": 3.62,
+   "where": "level-1.c-chord.yaml card 2"
+  },
+  "C, G and D 5-finger scales: they all sound alike.": {
+   "check": {
+    "flag": false,
+    "heard": "CG and D5 finger scales, they all sound alike.",
+    "off": 0.0
+   },
+   "file": "9d4f5341ab16e069.mp3",
+   "say": "C, G and D 5-finger scales: they all sound alike.",
+   "seconds": 5.08,
+   "where": "level-1.other-five-finger-scales.yaml card 3"
+  },
+  "C3 and C4 are...": {
+   "check": {
+    "flag": false,
+    "heard": "C3 and C4 are",
+    "off": 0.0
+   },
+   "file": "d090a76874e725a0.mp3",
+   "say": "C3 and C4 are.",
+   "seconds": 2.6,
+   "where": "level-1.hands-together.yaml card 6"
+  },
   "Can both hands play at the same time?": {
    "check": {
     "flag": false,
@@ -527,6 +1176,39 @@
    "say": "Can both hands play at the same time?",
    "seconds": 3.2,
    "where": "prep-a.hands-at-once.yaml card 5"
+  },
+  "Change between I and V7 four times: 5-3-1, then 2-1.": {
+   "check": {
+    "flag": false,
+    "heard": "Change between 1 and 5-7 four times. 5-3-1, then 2-1.",
+    "off": 0.0
+   },
+   "file": "c8411358fc259bf1.mp3",
+   "say": "Change between one and five-seven four times: 5-3-1, then 2-1.",
+   "seconds": 6.47,
+   "where": "level-1.i-v7.yaml card 3"
+  },
+  "Chords are named by numbers too, written in Roman numerals: I is one, V is five. The chord built on the tonic, the first note of the scale, is the I chord. In C position, the C chord is the I chord.": {
+   "check": {
+    "flag": false,
+    "heard": "Chords are named by numbers 2, written in Roman numerals. A capital I is 1, and a V is 5. The chord built on the tonic, the first note of the scale, is the I chord. In C position, the C chord is the I chord.",
+    "off": 0.043
+   },
+   "file": "48291e9984b3eae2.mp3",
+   "say": "Chords are named by numbers too, written in Roman numerals: a capital I is one, and a V is five. The chord built on the tonic, the first note of the scale, is the one chord. In C position, the C chord is the one chord.",
+   "seconds": 18.12,
+   "where": "level-1.i-chord.yaml card 1"
+  },
+  "Count 1, 2, 3, and the upbeat comes on 4.": {
+   "check": {
+    "flag": false,
+    "heard": "Count one, two, three, and the upbeat comes on four.",
+    "off": 0.0
+   },
+   "file": "3c51eaf044a6b0ed.mp3",
+   "say": "Count 1, 2, 3, and the upbeat comes on 4.",
+   "seconds": 4.35,
+   "where": "level-1.upbeat.yaml card 2"
   },
   "Count along: 1, 2, 3, 4, in every measure.": {
    "check": {
@@ -572,6 +1254,17 @@
    "seconds": 5.97,
    "where": "prep-a.c-d-e.yaml card 6"
   },
+  "D sits on the fourth line of the treble staff, between Treble C in the space below and E in the space above. Move the right thumb up to Treble C and play C, D, E with fingers 1, 2, 3.": {
+   "check": {
+    "flag": false,
+    "heard": "D sits on the fourth line of the treble staff, between treble C in the space below and E in the space above. Move the right thumb up to treble C and play C. D, E with fingers 1, 2, 3.",
+    "off": 0.0
+   },
+   "file": "869661e32e2d5646.mp3",
+   "say": "D sits on the fourth line of the treble staff, between Treble C in the space below and E in the space above. Move the right thumb up to Treble C and play C, D, E with fingers 1, 2, 3.",
+   "seconds": 15.68,
+   "where": "level-1.treble-d.yaml card 1"
+  },
   "D, E and F in a row.": {
    "check": {
     "flag": false,
@@ -582,6 +1275,17 @@
    "say": "D, E and F in a row.",
    "seconds": 2.73,
    "where": "prep-a.d-e-f.yaml card 3"
+  },
+  "D, E flat, E: up by half steps.": {
+   "check": {
+    "flag": false,
+    "heard": "D E-flat E, up by half steps.",
+    "off": 0.0
+   },
+   "file": "0183fd7e89d1cdd7.mp3",
+   "say": "D, E flat, E: up by half steps.",
+   "seconds": 3.52,
+   "where": "level-1.flats.yaml card 3"
   },
   "Does every measure have the same number of beats?": {
    "check": {
@@ -638,6 +1342,17 @@
    "seconds": 2.23,
    "where": "prep-a.quarter-rest.yaml card 5"
   },
+  "E to F: a half step on two white keys.": {
+   "check": {
+    "flag": false,
+    "heard": "E to F, a half step on two white keys.",
+    "off": 0.0
+   },
+   "file": "f67edb8427dba6af.mp3",
+   "say": "E to F: a half step on two white keys.",
+   "seconds": 3.9,
+   "where": "level-1.half-steps.yaml card 2"
+  },
   "E, D, C. Do you know this song?": {
    "check": {
     "flag": false,
@@ -649,6 +1364,61 @@
    "seconds": 2.8,
    "where": "prep-a.c-d-e.yaml card 3"
   },
+  "E, G, B, D, F: a skip each time.": {
+   "check": {
+    "flag": false,
+    "heard": "EGBDF, a skip each time.",
+    "off": 0.0
+   },
+   "file": "13b7d14087c1e7ae.mp3",
+   "say": "E, G, B, D, F: a skip each time.",
+   "seconds": 3.92,
+   "where": "level-1.treble-lines.yaml card 3"
+  },
+  "E, then E flat: the black key just to the left.": {
+   "check": {
+    "flag": false,
+    "heard": "E, then E flat, the black key just to the left.",
+    "off": 0.0
+   },
+   "file": "23ead52a98180535.mp3",
+   "say": "E, then E flat: the black key just to the left.",
+   "seconds": 4.2,
+   "where": "level-1.flats.yaml card 2"
+  },
+  "Ending on the dominant: it sounds unfinished.": {
+   "check": {
+    "flag": false,
+    "heard": "Ending on the dominant, it sounds unfinished.",
+    "off": 0.0
+   },
+   "file": "e7378c8709be51cc.mp3",
+   "say": "Ending on the dominant: it sounds unfinished.",
+   "seconds": 3.88,
+   "where": "level-1.tonic-dominant.yaml card 3"
+  },
+  "Ending on the tonic: home.": {
+   "check": {
+    "flag": false,
+    "heard": "ending on the tonic home",
+    "off": 0.0
+   },
+   "file": "5ee98c6c2b60d6d5.mp3",
+   "say": "Ending on the tonic: home.",
+   "seconds": 2.92,
+   "where": "level-1.tonic-dominant.yaml card 3"
+  },
+  "Every major 5-finger scale has the same pattern as C and G: step, step, half step, step. In D, the third note is the black key F sharp. In E there are two black keys, F sharp and G sharp.": {
+   "check": {
+    "flag": false,
+    "heard": "Every major 5 finger scale has the same pattern as C and G. Step, step, half step, step. In D, the third note is the black key F sharp. In E there are two black keys, F sharp and G sharp.",
+    "off": 0.0
+   },
+   "file": "949ba08ed2fe33a7.mp3",
+   "say": "Every major 5-finger scale has the same pattern as C and G: step, step, half step, step. In D, the third note is the black key F sharp. In E there are two black keys, F sharp and G sharp.",
+   "seconds": 16.55,
+   "where": "level-1.other-five-finger-scales.yaml card 1"
+  },
   "F is just to the left of the three black keys. Play the F above Middle C.": {
    "check": {
     "flag": false,
@@ -659,6 +1429,17 @@
    "say": "F is just to the left of the three black keys. Play the F above Middle C.",
    "seconds": 6.42,
    "where": "prep-a.f-g-a-b.yaml card 6"
+  },
+  "F, A, C, E, skipping up the spaces.": {
+   "check": {
+    "flag": false,
+    "heard": "F-A-C-E, skipping up the spaces.",
+    "off": 0.0
+   },
+   "file": "1fdc069097a9d1cd.mp3",
+   "say": "F, [A](/ˈA/), C, E, skipping up the spaces.",
+   "seconds": 3.62,
+   "where": "level-1.treble-spaces.yaml card 3"
   },
   "F, G, A and B are next to the group of...": {
    "check": {
@@ -693,6 +1474,116 @@
    "seconds": 4.1,
    "where": "prep-a.f-g-a-b.yaml card 2"
   },
+  "F, then F sharp: the black key just to the right.": {
+   "check": {
+    "flag": false,
+    "heard": "F then F sharp the black key just to the right",
+    "off": 0.0
+   },
+   "file": "fc1ddacf525822d2.mp3",
+   "say": "F, then F sharp: the black key just to the right.",
+   "seconds": 4.3,
+   "where": "level-1.sharps.yaml card 2"
+  },
+  "Find A, in the first space of the bass staff.": {
+   "check": {
+    "flag": false,
+    "heard": "Find A in the first space of the base staff.",
+    "off": 0.0
+   },
+   "file": "54d7a993afeb5c9d.mp3",
+   "say": "Find [A](/ˈA/), in the first space of the [bass](/bˈAs/) staff.",
+   "seconds": 3.75,
+   "where": "level-1.bass-g.yaml card 6"
+  },
+  "Find A, in the second space of the treble staff.": {
+   "check": {
+    "flag": false,
+    "heard": "Find A in the second space of the treble staff.",
+    "off": 0.0
+   },
+   "file": "6aa7b04c9ed5032b.mp3",
+   "say": "Find [A](/ˈA/), in the second space of the treble staff.",
+   "seconds": 4.1,
+   "where": "level-1.treble-a-b.yaml card 6"
+  },
+  "Find B, on the middle line of the treble staff.": {
+   "check": {
+    "flag": false,
+    "heard": "Find B on the middle line of the treble staff.",
+    "off": 0.0
+   },
+   "file": "a87be7396689d072.mp3",
+   "say": "Find B, on the middle line of the treble staff.",
+   "seconds": 4.03,
+   "where": "level-1.treble-a-b.yaml card 6"
+  },
+  "Find Bass C.": {
+   "check": {
+    "flag": false,
+    "heard": "Find Base C.",
+    "off": 0.0
+   },
+   "file": "162df3480c9b1bfa.mp3",
+   "say": "Find [Bass](/bˈAs/) C.",
+   "seconds": 2.23,
+   "where": "level-1.three-cs.yaml card 5"
+  },
+  "Find Bass G, on the bottom line of the bass staff.": {
+   "check": {
+    "flag": false,
+    "heard": "Find Base G on the bottom line of the base staff.",
+    "off": 0.0
+   },
+   "file": "2f00c9c9bd0c615f.mp3",
+   "say": "Find [Bass](/bˈAs/) G, on the bottom line of the [bass](/bˈAs/) staff.",
+   "seconds": 4.3,
+   "where": "level-1.bass-g.yaml card 6"
+  },
+  "Find D, on the fourth line of the treble staff.": {
+   "check": {
+    "flag": false,
+    "heard": "Find D on the fourth line of the treble staff.",
+    "off": 0.0
+   },
+   "file": "aa706d944f1d056b.mp3",
+   "say": "Find D, on the fourth line of the treble staff.",
+   "seconds": 4.1,
+   "where": "level-1.treble-d.yaml card 6"
+  },
+  "Find E, in the top space.": {
+   "check": {
+    "flag": false,
+    "heard": "Find E in the top space.",
+    "off": 0.0
+   },
+   "file": "d2de257382a97b74.mp3",
+   "say": "Find E, in the top space.",
+   "seconds": 2.73,
+   "where": "level-1.treble-spaces.yaml card 6"
+  },
+  "Find F, on the top line of the treble staff.": {
+   "check": {
+    "flag": false,
+    "heard": "Find F on the top line of the treble staff.",
+    "off": 0.0
+   },
+   "file": "d08a9cb22d2f3a3c.mp3",
+   "say": "Find F, on the top line of the treble staff.",
+   "seconds": 3.9,
+   "where": "level-1.treble-c-position.yaml card 6"
+  },
+  "Find G, just above the staff.": {
+   "check": {
+    "flag": false,
+    "heard": "Find G just above the staff.",
+    "off": 0.0
+   },
+   "file": "856233bf769978a9.mp3",
+   "say": "Find G, just above the staff.",
+   "seconds": 3.1,
+   "where": "level-1.treble-c-position.yaml card 6"
+  },
   "Find Middle C and play it.": {
    "check": {
     "flag": false,
@@ -703,6 +1594,28 @@
    "say": "Find Middle C and play it.",
    "seconds": 2.65,
    "where": "prep-a.c-d-e.yaml card 6"
+  },
+  "Find Treble C, in the third space.": {
+   "check": {
+    "flag": false,
+    "heard": "Find treble C in the third space.",
+    "off": 0.0
+   },
+   "file": "3c3eeee6278c9835.mp3",
+   "say": "Find Treble C, in the third space.",
+   "seconds": 3.33,
+   "where": "level-1.treble-spaces.yaml card 6"
+  },
+  "Find Treble C.": {
+   "check": {
+    "flag": false,
+    "heard": "Find treble C.",
+    "off": 0.0
+   },
+   "file": "04d198a2cd2e7057.mp3",
+   "say": "Find Treble C.",
+   "seconds": 2.3,
+   "where": "level-1.three-cs.yaml card 5"
   },
   "Find a group of two black keys. C is the white key just to the left of it, D sits in the middle between the two black keys, and E is just to the right. The C in the middle of the piano is called Middle C.": {
    "check": {
@@ -715,6 +1628,17 @@
    "seconds": 15.95,
    "where": "prep-a.c-d-e.yaml card 1"
   },
+  "Find the bottom line of the treble staff.": {
+   "check": {
+    "flag": false,
+    "heard": "Find the bottom line of the treble staff.",
+    "off": 0.0
+   },
+   "file": "b06e8e8d2901c64d.mp3",
+   "say": "Find the bottom line of the treble staff.",
+   "seconds": 3.33,
+   "where": "level-1.treble-lines.yaml card 4"
+  },
   "Find the group of two just above the middle and play it with fingers 2 and 3.": {
    "check": {
     "flag": false,
@@ -725,6 +1649,17 @@
    "say": "Find the group of two just above the middle and play it with fingers 2 and 3.",
    "seconds": 5.97,
    "where": "prep-a.two-black-keys.yaml card 4"
+  },
+  "Find the middle line of the treble staff.": {
+   "check": {
+    "flag": false,
+    "heard": "Find the middle line of the treble staff.",
+    "off": 0.0
+   },
+   "file": "b6490eaafcfab64f.mp3",
+   "say": "Find the middle line of the treble staff.",
+   "seconds": 3.27,
+   "where": "level-1.treble-lines.yaml card 4"
   },
   "Fingers 1, 2, 3 on C, D, E; then the hand hops so the thumb lands on D.": {
    "check": {
@@ -748,6 +1683,17 @@
    "seconds": 2.77,
    "where": "prep-a.forte-piano.yaml card 2"
   },
+  "Four notes under one slur: play them smoothly, then lift.": {
+   "check": {
+    "flag": false,
+    "heard": "Four notes under one slur. Play them smoothly, then lift.",
+    "off": 0.0
+   },
+   "file": "f176784d15c5888a.mp3",
+   "say": "Four notes under one slur: play them smoothly, then lift.",
+   "seconds": 4.75,
+   "where": "level-1.slur.yaml card 2"
+  },
   "Four quarter notes: one beat each.": {
    "check": {
     "flag": false,
@@ -758,6 +1704,17 @@
    "say": "Four quarter notes: one beat each.",
    "seconds": 3.45,
    "where": "prep-a.quarter-note.yaml card 2"
+  },
+  "From G up to A is a...": {
+   "check": {
+    "flag": false,
+    "heard": "From G up to A is A.",
+    "off": 0.0
+   },
+   "file": "b174a1da5e75c3d1.mp3",
+   "say": "From G up to [A](/ˈA/) is a.",
+   "seconds": 2.48,
+   "where": "level-1.treble-a-b.yaml card 6"
   },
   "From one C to the next C is 8 white keys: an octave. Middle C down to Bass C is an octave. Leap there with the whole hand, fingers 1 and 5, instead of stretching.": {
    "check": {
@@ -770,6 +1727,50 @@
    "seconds": 14.18,
    "where": "prep-a.octave.yaml card 1"
   },
+  "From one C to the next is...": {
+   "check": {
+    "flag": false,
+    "heard": "from one C to the next is.",
+    "off": 0.0
+   },
+   "file": "8675e931067050a8.mp3",
+   "say": "From one C to the next is.",
+   "seconds": 2.8,
+   "where": "level-1.three-cs.yaml card 5"
+  },
+  "From one key to the very next key, black or white, with no key between, is a half step. E to F and B to C are half steps with no black key between them.": {
+   "check": {
+    "flag": false,
+    "heard": "From one key to the very next key, black or white, with no key between, is a half step. E to F and B to C are half steps with no black key between them.",
+    "off": 0.0
+   },
+   "file": "8e2539c8c0beea1e.mp3",
+   "say": "From one key to the very next key, black or white, with no key between, is a half step. E to F and B to C are half steps with no black key between them.",
+   "seconds": 12.72,
+   "where": "level-1.half-steps.yaml card 1"
+  },
+  "From one line to the next line is a...": {
+   "check": {
+    "flag": false,
+    "heard": "From one line to the next line is A.",
+    "off": 0.0
+   },
+   "file": "a107d764ae7cb6b4.mp3",
+   "say": "From one line to the next line is a.",
+   "seconds": 3.17,
+   "where": "level-1.treble-lines.yaml card 4"
+  },
+  "From softest to loudest:": {
+   "check": {
+    "flag": false,
+    "heard": "from softest to loudest.",
+    "off": 0.0
+   },
+   "file": "652fecb5abaddfac.mp3",
+   "say": "From softest to loudest:",
+   "seconds": 2.62,
+   "where": "level-1.mezzo-piano.yaml card 5"
+  },
   "G is in the top space of the bass staff, between A and Bass F. Play it with left-hand finger 4.": {
    "check": {
     "flag": false,
@@ -780,6 +1781,28 @@
    "say": "G is in the top space of the [bass](/bˈAs/) staff, between [A](/ˈA/) and [Bass](/bˈAs/) F. Play it with left-hand finger 4.",
    "seconds": 8.0,
    "where": "prep-a.bass-g.yaml card 1"
+  },
+  "G on the line, A in the space above, B on the middle line.": {
+   "check": {
+    "flag": false,
+    "heard": "G on the line, A in the space above, B on the middle line.",
+    "off": 0.0
+   },
+   "file": "5a286155e5154395.mp3",
+   "say": "G on the line, [A](/ˈA/) in the space above, B on the middle line.",
+   "seconds": 4.92,
+   "where": "level-1.treble-a-b.yaml card 2"
+  },
+  "G, F sharp, G: a half step down and back.": {
+   "check": {
+    "flag": false,
+    "heard": "G F sharp G, a half step down and back.",
+    "off": 0.0
+   },
+   "file": "27a11abaee43818e.mp3",
+   "say": "G, F sharp, G: a half step down and back.",
+   "seconds": 4.1,
+   "where": "level-1.sharps.yaml card 3"
   },
   "Going down the keyboard, to the left, the sounds get lower. Going up, to the right, they get higher. Keep a steady beat as you move.": {
    "check": {
@@ -814,6 +1837,39 @@
    "seconds": 3.48,
    "where": "lessonPhrases.ts"
   },
+  "Half steps: E to F, then B to C.": {
+   "check": {
+    "flag": false,
+    "heard": "Half steps, E to F, then B to C.",
+    "off": 0.0
+   },
+   "file": "088b9b788001b720.mp3",
+   "say": "Half steps: E to F, then B to C.",
+   "seconds": 3.45,
+   "where": "level-1.half-steps.yaml card 3"
+  },
+  "Here it is mezzo forte, medium loud.": {
+   "check": {
+    "flag": false,
+    "heard": "Here it is mezzo forte, medium-loud.",
+    "off": 0.0
+   },
+   "file": "75ea04973c1d3018.mp3",
+   "say": "Here it is mezzo forte, medium loud.",
+   "seconds": 3.65,
+   "where": "level-1.mezzo-piano.yaml card 3"
+  },
+  "Here it is played piano, soft.": {
+   "check": {
+    "flag": false,
+    "heard": "Here it is played piano, soft.",
+    "off": 0.0
+   },
+   "file": "cf1d0465b610c5ff.mp3",
+   "say": "Here it is played piano, soft.",
+   "seconds": 2.95,
+   "where": "level-1.mezzo-piano.yaml card 2"
+  },
   "Here it is.": {
    "check": {
     "flag": false,
@@ -836,6 +1892,17 @@
    "seconds": 6.55,
    "where": "prep-a.hands-at-once.yaml card 4"
   },
+  "Hold the pedal down and play this. Listen to it ring.": {
+   "check": {
+    "flag": false,
+    "heard": "Hold the pedal down and play this listen to it ring",
+    "off": 0.0
+   },
+   "file": "f2d4c6c6a8bb23d3.mp3",
+   "say": "Hold the pedal down and play this. Listen to it ring.",
+   "seconds": 4.6,
+   "where": "level-1.damper-pedal.yaml card 4"
+  },
   "Hold, 2, 3, and step.": {
    "check": {
     "flag": false,
@@ -846,6 +1913,17 @@
    "say": "Hold, 2, 3, and step.",
    "seconds": 2.73,
    "where": "prep-a.dotted-half.yaml card 3"
+  },
+  "How long does a sharp sign last?": {
+   "check": {
+    "flag": false,
+    "heard": "How long does a sharp sign last?",
+    "off": 0.0
+   },
+   "file": "e96c535a7a708b86.mp3",
+   "say": "How long does a sharp sign last?",
+   "seconds": 2.88,
+   "where": "level-1.sharps.yaml card 5"
   },
   "How many beats are in each measure of 3/4 time?": {
    "check": {
@@ -1012,6 +2090,39 @@
    "seconds": 1.98,
    "where": "lessonPhrases.ts"
   },
+  "I, V7, I in G.": {
+   "check": {
+    "flag": true,
+    "heard": "1, 5, 7, 1, and G.",
+    "off": 0.111
+   },
+   "file": "85e64d8731858839.mp3",
+   "say": "One, five-seven, one in G.",
+   "seconds": 3.12,
+   "where": "level-1.chords-in-g.yaml card 3"
+  },
+  "I, then V7, then home to I.": {
+   "check": {
+    "flag": false,
+    "heard": "One, then five-seven, then home to one.",
+    "off": 0.0
+   },
+   "file": "a05a1e37479cc96d.mp3",
+   "say": "One, then five-seven, then home to one.",
+   "seconds": 3.88,
+   "where": "level-1.v7-chord.yaml card 3"
+  },
+  "If a song in 4/4 starts with a one-beat upbeat, its last measure has...": {
+   "check": {
+    "flag": false,
+    "heard": "If a song in 4-4 starts with a one-beat-up beat, its last measure has.",
+    "off": 0.0
+   },
+   "file": "d327faa28e519a2c.mp3",
+   "say": "If a song in 4/4 starts with a one-beat upbeat, its last measure has.",
+   "seconds": 6.35,
+   "where": "level-1.upbeat.yaml card 4"
+  },
   "If your arms are lower than the keys, you can...": {
    "check": {
     "flag": false,
@@ -1034,6 +2145,17 @@
    "seconds": 11.65,
    "where": "prep-a.three-four.yaml card 1"
   },
+  "In 3/4, a whole rest means...": {
+   "check": {
+    "flag": false,
+    "heard": "In 3-4, a whole rest means...",
+    "off": 0.0
+   },
+   "file": "ec778dcfcc13a2a1.mp3",
+   "say": "In 3/4, a whole rest means.",
+   "seconds": 3.27,
+   "where": "level-1.whole-rest.yaml card 3"
+  },
   "In 4/4 time, which note gets one beat?": {
    "check": {
     "flag": false,
@@ -1045,6 +2167,94 @@
    "seconds": 3.8,
    "where": "prep-a.four-four.yaml card 5"
   },
+  "In C, the I chord is...": {
+   "check": {
+    "flag": true,
+    "heard": "In C, the I chord is...",
+    "off": 0.188
+   },
+   "file": "414ce56872affd91.mp3",
+   "say": "In C, the one chord is.",
+   "seconds": 2.83,
+   "where": "level-1.i-chord.yaml card 5"
+  },
+  "In C, the dominant is...": {
+   "check": {
+    "flag": false,
+    "heard": "In C, the dominant is.",
+    "off": 0.0
+   },
+   "file": "f15021b9c7a510f6.mp3",
+   "say": "In C, the dominant is.",
+   "seconds": 2.88,
+   "where": "level-1.tonic-dominant.yaml card 5"
+  },
+  "In C, the tonic is...": {
+   "check": {
+    "flag": false,
+    "heard": "In C, the tonic is",
+    "off": 0.0
+   },
+   "file": "a64c6dda87808dad.mp3",
+   "say": "In C, the tonic is.",
+   "seconds": 2.62,
+   "where": "level-1.tonic-dominant.yaml card 5"
+  },
+  "In C, the two notes of V7 are...": {
+   "check": {
+    "flag": false,
+    "heard": "In C, the two notes of 5-7 are...",
+    "off": 0.0
+   },
+   "file": "73ee423933cc4c5d.mp3",
+   "say": "In C, the two notes of five-seven are.",
+   "seconds": 3.62,
+   "where": "level-1.v7-chord.yaml card 5"
+  },
+  "In G position, the left hand's little finger is on Bass G and the right thumb on Treble G. The G 5-finger scale is G, A, B, C, D: G is the tonic and D is the dominant.": {
+   "check": {
+    "flag": false,
+    "heard": "In G position, the left hand's little finger is on bass G, and the right thumb on treble G, the G5 finger scale is G, A, B, C, D. G is the tonic, and D is the dominant.",
+    "off": 0.0
+   },
+   "file": "88928887b966612b.mp3",
+   "say": "In G position, the left hand's little finger is on [Bass](/bˈAs/) G and the right thumb on Treble G. The G 5-finger scale is G, [A](/ˈA/), B, C, D: G is the tonic and D is the dominant.",
+   "seconds": 15.1,
+   "where": "level-1.g-position.yaml card 1"
+  },
+  "In G, the I chord is G, B and D, built up in 3rds from the tonic. The V7 chord is the dominant, D, with C just below it.": {
+   "check": {
+    "flag": false,
+    "heard": "In G, the I chord is G, B, and D, built up in 3 RDS from the tonic. The V7 chord is the dominant, D, with C just below it.",
+    "off": 0.061
+   },
+   "file": "1ed1031b0466f20a.mp3",
+   "say": "In G, the one chord is G, B and D, built up in 3rds from the tonic. The five-seven chord is the dominant, D, with C just below it.",
+   "seconds": 12.43,
+   "where": "level-1.chords-in-g.yaml card 1"
+  },
+  "In G, the dominant is...": {
+   "check": {
+    "flag": false,
+    "heard": "In G, the dominant is.",
+    "off": 0.0
+   },
+   "file": "1ef2857108f96df0.mp3",
+   "say": "In G, the dominant is.",
+   "seconds": 2.85,
+   "where": "level-1.g-position.yaml card 6"
+  },
+  "In G, the tonic is...": {
+   "check": {
+    "flag": false,
+    "heard": "NG, the tonic is.",
+    "off": 0.077
+   },
+   "file": "97f8e2ef29ec5f68.mp3",
+   "say": "In G, the tonic is.",
+   "seconds": 2.65,
+   "where": "level-1.g-position.yaml card 6"
+  },
   "In Middle C position, where do both thumbs go?": {
    "check": {
     "flag": false,
@@ -1055,6 +2265,17 @@
    "say": "In Middle C position, where do both thumbs go?",
    "seconds": 4.12,
    "where": "prep-a.middle-c-position.yaml card 6"
+  },
+  "In a 5-finger scale, the first note is the tonic: the home note, which sounds at rest. The fifth note is the dominant: it sounds ready to move. In C, they're C and G. Most songs end on the tonic.": {
+   "check": {
+    "flag": false,
+    "heard": "In a five-finger scale, the first note is the tonic, the home note, which sounds at rest. The fifth note is the dominant. It sounds ready to move. In C, their C and G most songs end on the tonic.",
+    "off": 0.014
+   },
+   "file": "48f241ae4d1ed11c.mp3",
+   "say": "In a 5-finger scale, the first note is the tonic: the home note, which sounds at rest. The fifth note is the dominant: it sounds ready to move. In C, they're C and G. Most songs end on the tonic.",
+   "seconds": 16.25,
+   "where": "level-1.tonic-dominant.yaml card 1"
   },
   "In left-hand C position, which finger plays C?": {
    "check": {
@@ -1254,6 +2475,39 @@
    "seconds": 4.1,
    "where": "prep-a.bass-b.yaml card 2"
   },
+  "Legato means smooth and connected. Hold each key down until the next one sounds, so the notes join together with no gap between them.": {
+   "check": {
+    "flag": false,
+    "heard": "Legato means smooth and connected. Hold each key down until the next one sounds, so the notes join together with no gap between them.",
+    "off": 0.0
+   },
+   "file": "a4d55790a0c18968.mp3",
+   "say": "Legato means smooth and connected. Hold each key down until the next one sounds, so the notes join together with no gap between them.",
+   "seconds": 11.03,
+   "where": "level-1.legato.yaml card 1"
+  },
+  "Legato: each note joins the next.": {
+   "check": {
+    "flag": false,
+    "heard": "Legato, each note joins the next.",
+    "off": 0.0
+   },
+   "file": "1cf1afe0afa0bd12.mp3",
+   "say": "Legato: each note joins the next.",
+   "seconds": 3.48,
+   "where": "level-1.legato.yaml card 2"
+  },
+  "Legato: smooth and joined.": {
+   "check": {
+    "flag": false,
+    "heard": "Legato, smooth and joined.",
+    "off": 0.0
+   },
+   "file": "c526bc7af001b8d5.mp3",
+   "say": "Legato: smooth and joined.",
+   "seconds": 2.92,
+   "where": "level-1.staccato.yaml card 2"
+  },
   "Let your arms hang down, heavy and loose, then float your hands up onto the keys. Curve your fingers as if your hand is holding a bubble: the fingertips stay firm and the thumb rests on its side tip.": {
    "check": {
     "flag": false,
@@ -1396,6 +2650,28 @@
    "say": "Listen, then play it back with your left hand.",
    "seconds": 3.62,
    "where": "prep-a.bass-a.yaml card 5"
+  },
+  "Listen, then play it back, upbeat and all.": {
+   "check": {
+    "flag": false,
+    "heard": "Listen, then play it back, upbeat and all.",
+    "off": 0.0
+   },
+   "file": "67b6aebddb9f7169.mp3",
+   "say": "Listen, then play it back, upbeat and all.",
+   "seconds": 3.73,
+   "where": "level-1.upbeat.yaml card 3"
+  },
+  "Listen, then play it back.": {
+   "check": {
+    "flag": false,
+    "heard": "Listen, then play it back.",
+    "off": 0.0
+   },
+   "file": "457a385bf83144d5.mp3",
+   "say": "Listen, then play it back.",
+   "seconds": 2.62,
+   "where": "level-1.broken-chord.yaml card 4"
   },
   "Listen, then play it back. Hold the long notes for three.": {
    "check": {
@@ -1683,6 +2959,17 @@
    "seconds": 10.18,
    "where": "prep-a.forte-piano.yaml card 1"
   },
+  "Many songs need only two chords, I and V7. Listen for where the tune wants V7 and where it comes home to I, and move between them without looking at your hand.": {
+   "check": {
+    "flag": false,
+    "heard": "Many songs need only two chords, I and V7. Listen for where the tune wants V7 and where it comes home to I, and move between them without looking at your hand.",
+    "off": 0.085
+   },
+   "file": "1201785834f3d3ff.mp3",
+   "say": "Many songs need only two chords, one and five-seven. Listen for where the tune wants five-seven and where it comes home to one, and move between them without looking at your hand.",
+   "seconds": 13.95,
+   "where": "level-1.i-v7.yaml card 1"
+  },
   "Middle C and Treble G at once: fingers 1 and 5.": {
    "check": {
     "flag": false,
@@ -1870,6 +3157,28 @@
    "seconds": 2.17,
    "where": "lessonPhrases.ts"
   },
+  "No accents.": {
+   "check": {
+    "flag": false,
+    "heard": "No accents.",
+    "off": 0.0
+   },
+   "file": "e3f8257836e25b47.mp3",
+   "say": "No accents.",
+   "seconds": 2.17,
+   "where": "level-1.accent.yaml card 2"
+  },
+  "Not legato: a little gap after each note.": {
+   "check": {
+    "flag": false,
+    "heard": "Not legato, a little gap after each note.",
+    "off": 0.0
+   },
+   "file": "9214587da4148506.mp3",
+   "say": "Not legato: a little gap after each note.",
+   "seconds": 3.92,
+   "where": "level-1.legato.yaml card 2"
+  },
   "Notes stepping up the staff: line, space, line, space, line.": {
    "check": {
     "flag": false,
@@ -1891,6 +3200,39 @@
    "say": "Now all quarter notes, no holding.",
    "seconds": 3.15,
    "where": "prep-a.half-note.yaml card 3"
+  },
+  "Now both hands play at the same time, note for note. The easiest way: both hands play the same letters, an octave apart. Learn each hand alone first, then put them together slowly.": {
+   "check": {
+    "flag": false,
+    "heard": "Now both hands play at the same time, note for note. The easiest way, both hands play the same letters and octave apart. Learn each hand alone first, then put them together slowly.",
+    "off": 0.007
+   },
+   "file": "6e5227655178ab85.mp3",
+   "say": "Now both hands play at the same time, note for note. The easiest way: both hands play the same letters, an octave apart. Learn each hand alone first, then put them together slowly.",
+   "seconds": 14.78,
+   "where": "level-1.hands-together.yaml card 1"
+  },
+  "Now bounce the left hand.": {
+   "check": {
+    "flag": false,
+    "heard": "Now bounce the left hand.",
+    "off": 0.0
+   },
+   "file": "9c173fa0426c4ade.mp3",
+   "say": "Now bounce the left hand.",
+   "seconds": 2.45,
+   "where": "level-1.staccato.yaml card 4"
+  },
+  "Now cross: left-hand finger 2 on Treble C.": {
+   "check": {
+    "flag": false,
+    "heard": "Now cross, left hand finger 2 on treble C.",
+    "off": 0.0
+   },
+   "file": "10d6708288a4e984.mp3",
+   "say": "Now cross: left-hand finger 2 on Treble C.",
+   "seconds": 4.3,
+   "where": "level-1.crossing.yaml card 4"
   },
   "Now finger 3 first, then finger 2.": {
    "check": {
@@ -1936,6 +3278,17 @@
    "seconds": 3.75,
    "where": "prep-a.forte-piano.yaml card 4"
   },
+  "Now the left hand alone. Then try them together, slowly.": {
+   "check": {
+    "flag": false,
+    "heard": "Now the left hand alone, then try them together slowly.",
+    "off": 0.0
+   },
+   "file": "1859c0f204bbc73d.mp3",
+   "say": "Now the left hand alone. Then try them together, slowly.",
+   "seconds": 4.88,
+   "where": "level-1.hands-together.yaml card 5"
+  },
   "Now the left hand starts, and the right hand answers.": {
    "check": {
     "flag": false,
@@ -1946,6 +3299,39 @@
    "say": "Now the left hand starts, and the right hand answers.",
    "seconds": 4.38,
    "where": "prep-a.hands-take-turns.yaml card 5"
+  },
+  "Now the left hand, fingers 5, 3 and 1.": {
+   "check": {
+    "flag": false,
+    "heard": "Now the left hand, fingers five, three, and one.",
+    "off": 0.0
+   },
+   "file": "557375fd68aedab2.mp3",
+   "say": "Now the left hand, fingers 5, 3 and 1.",
+   "seconds": 4.3,
+   "where": "level-1.c-chord.yaml card 5"
+  },
+  "Now the left hand, from Bass G.": {
+   "check": {
+    "flag": false,
+    "heard": "Now the left hand from base G.",
+    "off": 0.0
+   },
+   "file": "25c728ff4390981d.mp3",
+   "say": "Now the left hand, from [Bass](/bˈAs/) G.",
+   "seconds": 3.15,
+   "where": "level-1.g-position.yaml card 5"
+  },
+  "Now the left hand, legato, from G down to C.": {
+   "check": {
+    "flag": false,
+    "heard": "Now the left hand legato, from G down to C.",
+    "off": 0.0
+   },
+   "file": "c73437eef3d1c752.mp3",
+   "say": "Now the left hand, legato, from G down to C.",
+   "seconds": 4.03,
+   "where": "level-1.legato.yaml card 4"
   },
   "Now the left hand: C D E F G with fingers 5 to 1.": {
    "check": {
@@ -1979,6 +3365,17 @@
    "say": "Now the same notes counted in four. Can you hear the difference?",
    "seconds": 4.92,
    "where": "prep-a.three-four.yaml card 3"
+  },
+  "Now transpose it to G: the same fingers, starting on G.": {
+   "check": {
+    "flag": false,
+    "heard": "Now transpose it to G. The same fingers, starting on G.",
+    "off": 0.0
+   },
+   "file": "9faadf74ef577e7d.mp3",
+   "say": "Now transpose it to G: the same fingers, starting on G.",
+   "seconds": 5.38,
+   "where": "level-1.transposing.yaml card 4"
   },
   "Now two black keys down low on the left. Deep and low!": {
    "check": {
@@ -2068,6 +3465,17 @@
    "seconds": 2.95,
    "where": "prep-a.the-measure.yaml card 2"
   },
+  "One measure of notes, then a whole measure of rest.": {
+   "check": {
+    "flag": false,
+    "heard": "One measure of notes, then a whole measure of rest.",
+    "off": 0.0
+   },
+   "file": "88ecfc0ae862430a.mp3",
+   "say": "One measure of notes, then a whole measure of rest.",
+   "seconds": 4.15,
+   "where": "level-1.whole-rest.yaml card 2"
+  },
   "Perfect!": {
    "check": {
     "flag": false,
@@ -2122,6 +3530,17 @@
    "say": "Play [A](/ˈA/), on the top line of the [bass](/bˈAs/) staff.",
    "seconds": 3.58,
    "where": "prep-a.bass-a.yaml card 6"
+  },
+  "Play B flat, the black key to the left of B.": {
+   "check": {
+    "flag": true,
+    "heard": "Play Bb, the black key to the left of B.",
+    "off": 0.125
+   },
+   "file": "15b7fdcd644e31bb.mp3",
+   "say": "Play B flat, the black key to the left of B.",
+   "seconds": 4.15,
+   "where": "level-1.flats.yaml card 5"
   },
   "Play Bass C.": {
    "check": {
@@ -2200,6 +3619,17 @@
    "seconds": 4.05,
    "where": "prep-a.three-four.yaml card 4"
   },
+  "Play C and D together with fingers 1 and 2.": {
+   "check": {
+    "flag": false,
+    "heard": "Place C and D, together, with fingers 1 and 2.",
+    "off": 0.054
+   },
+   "file": "ab32c125e0deb86f.mp3",
+   "say": "Play C and D together with fingers 1 and 2.",
+   "seconds": 4.22,
+   "where": "level-1.seconds.yaml card 4"
+  },
   "Play C and E at the same time, fingers 1 and 3.": {
    "check": {
     "flag": false,
@@ -2210,6 +3640,17 @@
    "say": "Play C and E at the same time, fingers 1 and 3.",
    "seconds": 4.55,
    "where": "prep-a.skips-together.yaml card 4"
+  },
+  "Play C and E together with fingers 1 and 3.": {
+   "check": {
+    "flag": false,
+    "heard": "Place C and E, together with fingers 1 and 3.",
+    "off": 0.051
+   },
+   "file": "7d7c86d8d2ec6a54.mp3",
+   "say": "Play C and E together with fingers 1 and 3.",
+   "seconds": 4.35,
+   "where": "level-1.thirds.yaml card 4"
   },
   "Play C and E together.": {
    "check": {
@@ -2222,6 +3663,17 @@
    "seconds": 2.62,
    "where": "prep-a.skips-together.yaml card 5"
   },
+  "Play C and G together with fingers 1 and 5.": {
+   "check": {
+    "flag": false,
+    "heard": "Place C and G, together with fingers 1 and 5.",
+    "off": 0.053
+   },
+   "file": "9e026af4b403df88.mp3",
+   "say": "Play C and G together with fingers 1 and 5.",
+   "seconds": 4.38,
+   "where": "level-1.fifths.yaml card 4"
+  },
   "Play C and hold it for three beats, then D.": {
    "check": {
     "flag": false,
@@ -2232,6 +3684,28 @@
    "say": "Play C and hold it for three beats, then D.",
    "seconds": 4.03,
    "where": "prep-a.dotted-half.yaml card 4"
+  },
+  "Play C sharp above Middle C.": {
+   "check": {
+    "flag": false,
+    "heard": "Play C-sharp above middle C.",
+    "off": 0.0
+   },
+   "file": "451e7d25c6e70fc7.mp3",
+   "say": "Play C sharp above Middle C.",
+   "seconds": 2.9,
+   "where": "level-1.sharps.yaml card 5"
+  },
+  "Play C up to F with fingers 1 and 4, then together.": {
+   "check": {
+    "flag": false,
+    "heard": "Place C up to F with fingers 1 and 4, then together.",
+    "off": 0.047
+   },
+   "file": "3e13b7d1cb1a5673.mp3",
+   "say": "Play C up to F with fingers 1 and 4, then together.",
+   "seconds": 4.65,
+   "where": "level-1.fourths.yaml card 4"
   },
   "Play C, B, A with left-hand fingers 1, 2, 3.": {
    "check": {
@@ -2265,6 +3739,17 @@
    "say": "Play C, D, E in the middle.",
    "seconds": 2.83,
    "where": "prep-a.musical-alphabet.yaml card 3"
+  },
+  "Play C, D, E with fingers 1, 2, 3.": {
+   "check": {
+    "flag": false,
+    "heard": "Play CD E with fingers 1 2 3",
+    "off": 0.0
+   },
+   "file": "cdfa5fd2686cf7df.mp3",
+   "say": "Play C, D, E with fingers 1, 2, 3.",
+   "seconds": 3.92,
+   "where": "level-1.treble-d.yaml card 4"
   },
   "Play C, D, E with right-hand fingers 2, 3, 4.": {
    "check": {
@@ -2310,6 +3795,17 @@
    "seconds": 3.98,
    "where": "prep-a.allegro.yaml card 3"
   },
+  "Play C, E, G and hold the G longer.": {
+   "check": {
+    "flag": false,
+    "heard": "Play C, E, G, and hold the G longer.",
+    "off": 0.0
+   },
+   "file": "fcad78328b94a44a.mp3",
+   "say": "Play C, E, G and hold the G longer.",
+   "seconds": 3.77,
+   "where": "level-1.fermata.yaml card 3"
+  },
   "Play D, C, D with left-hand fingers 4, 5, 4.": {
    "check": {
     "flag": false,
@@ -2354,6 +3850,28 @@
    "seconds": 4.15,
    "where": "prep-a.d-e-f.yaml card 6"
   },
+  "Play E and F: the smallest step.": {
+   "check": {
+    "flag": false,
+    "heard": "Play E and F, the smallest step.",
+    "off": 0.0
+   },
+   "file": "4b121d1d3655cb76.mp3",
+   "say": "Play E and F: the smallest step.",
+   "seconds": 3.42,
+   "where": "level-1.half-steps.yaml card 4"
+  },
+  "Play E flat, the black key to the left of E.": {
+   "check": {
+    "flag": false,
+    "heard": "Play E flat, the black key to the left of E.",
+    "off": 0.0
+   },
+   "file": "10e0a84a63014d35.mp3",
+   "say": "Play E flat, the black key to the left of E.",
+   "seconds": 3.95,
+   "where": "level-1.flats.yaml card 4"
+  },
   "Play E, the note on the first line of the treble staff.": {
    "check": {
     "flag": false,
@@ -2364,6 +3882,28 @@
    "say": "Play E, the note on the first line of the treble staff.",
    "seconds": 4.47,
    "where": "prep-a.d-e-f.yaml card 6"
+  },
+  "Play F sharp, the black key to the right of F.": {
+   "check": {
+    "flag": false,
+    "heard": "Play F sharp, the black key to the right of F.",
+    "off": 0.0
+   },
+   "file": "3380ffa4b020afc1.mp3",
+   "say": "Play F sharp, the black key to the right of F.",
+   "seconds": 3.88,
+   "where": "level-1.sharps.yaml card 4"
+  },
+  "Play F, A, C with right-hand fingers 1, 3, 5.": {
+   "check": {
+    "flag": false,
+    "heard": "Play F, A, C with right hand fingers 1, 3, 5.",
+    "off": 0.0
+   },
+   "file": "966c883df2a7f359.mp3",
+   "say": "Play F, [A](/ˈA/), C with right-hand fingers 1, 3, 5.",
+   "seconds": 4.65,
+   "where": "level-1.treble-spaces.yaml card 4"
   },
   "Play F, G, A, B going up.": {
    "check": {
@@ -2398,6 +3938,28 @@
    "seconds": 4.2,
    "where": "prep-a.tie.yaml card 4"
   },
+  "Play G, A, B with left-hand fingers 5, 4, 3.": {
+   "check": {
+    "flag": false,
+    "heard": "Play G, A, B with left hand fingers 5, 4, 3.",
+    "off": 0.0
+   },
+   "file": "e607dc6e393aacb2.mp3",
+   "say": "Play G, [A](/ˈA/), B with left-hand fingers 5, 4, 3.",
+   "seconds": 4.67,
+   "where": "level-1.bass-g.yaml card 4"
+  },
+  "Play G, A, B with right-hand fingers 3, 4, 5.": {
+   "check": {
+    "flag": false,
+    "heard": "Play G, A, B with right hand fingers 3, 4, 5.",
+    "off": 0.0
+   },
+   "file": "8955812cc492187c.mp3",
+   "say": "Play G, [A](/ˈA/), B with right-hand fingers 3, 4, 5.",
+   "seconds": 4.8,
+   "where": "level-1.treble-a-b.yaml card 4"
+  },
   "Play G, in the top space of the bass staff.": {
    "check": {
     "flag": false,
@@ -2408,6 +3970,28 @@
    "say": "Play G, in the top space of the [bass](/bˈAs/) staff.",
    "seconds": 3.77,
    "where": "prep-a.bass-g.yaml card 6"
+  },
+  "Play I, V7, I in G with your left hand.": {
+   "check": {
+    "flag": false,
+    "heard": "Play 1, 5, 7, 1 and G with your left hand.",
+    "off": 0.053
+   },
+   "file": "1a60395040dd7bf2.mp3",
+   "say": "Play one, five-seven, one in G with your left hand.",
+   "seconds": 4.42,
+   "where": "level-1.chords-in-g.yaml card 4"
+  },
+  "Play I, V7, I with your left hand: fingers 5-3-1, then 2-1.": {
+   "check": {
+    "flag": false,
+    "heard": "Play 1, 5, 7, 1 with your left hand, fingers 5, 3, 1, then 2, 1.",
+    "off": 0.0
+   },
+   "file": "ac96224d25673015.mp3",
+   "say": "Play one, five-seven, one with your left hand: fingers 5-3-1, then 2-1.",
+   "seconds": 6.58,
+   "where": "level-1.v7-chord.yaml card 4"
   },
   "Play Middle C and Treble G at the same time.": {
    "check": {
@@ -2442,6 +4026,17 @@
    "seconds": 3.73,
    "where": "prep-a.middle-c.yaml card 4"
   },
+  "Play Middle C, then leap up an octave to Treble C.": {
+   "check": {
+    "flag": false,
+    "heard": "Play middle C, then leap up an octave to treble C.",
+    "off": 0.0
+   },
+   "file": "89fabedeb47eb667.mp3",
+   "say": "Play Middle C, then leap up an octave to Treble C.",
+   "seconds": 4.5,
+   "where": "level-1.three-cs.yaml card 4"
+  },
   "Play Middle C.": {
    "check": {
     "flag": false,
@@ -2463,6 +4058,83 @@
    "say": "Play Treble G, the note on the treble clef's curly line.",
    "seconds": 4.95,
    "where": "prep-a.treble-g.yaml card 6"
+  },
+  "Play a 2nd up from E.": {
+   "check": {
+    "flag": true,
+    "heard": "Play a second up from E.",
+    "off": 0.176
+   },
+   "file": "306b9b71a23fb119.mp3",
+   "say": "Play a 2nd up from E.",
+   "seconds": 2.42,
+   "where": "level-1.seconds.yaml card 5"
+  },
+  "Play a 3rd up from C.": {
+   "check": {
+    "flag": true,
+    "heard": "Play a third up from C.",
+    "off": 0.158
+   },
+   "file": "a39c93e82bd65530.mp3",
+   "say": "Play a 3rd up from C.",
+   "seconds": 2.4,
+   "where": "level-1.thirds.yaml card 5"
+  },
+  "Play a 4th up from C.": {
+   "check": {
+    "flag": false,
+    "heard": "Play a fourth up from C.",
+    "off": 0.0
+   },
+   "file": "79c1877ad4cc1aeb.mp3",
+   "say": "Play a 4th up from C.",
+   "seconds": 2.4,
+   "where": "level-1.fourths.yaml card 5"
+  },
+  "Play a 4th up from D.": {
+   "check": {
+    "flag": false,
+    "heard": "Play a fourth up from D.",
+    "off": 0.0
+   },
+   "file": "0f5100e4b31456da.mp3",
+   "say": "Play a 4th up from D.",
+   "seconds": 2.4,
+   "where": "level-1.fourths.yaml card 5"
+  },
+  "Play a 5th up from C.": {
+   "check": {
+    "flag": true,
+    "heard": "Play a fifth up from C.",
+    "off": 0.111
+   },
+   "file": "fccb349cd3d442ac.mp3",
+   "say": "Play a 5th up from C.",
+   "seconds": 2.45,
+   "where": "level-1.fifths.yaml card 5"
+  },
+  "Play a 5th up from D.": {
+   "check": {
+    "flag": true,
+    "heard": "Play a fifth up from D.",
+    "off": 0.111
+   },
+   "file": "6cc8072f036886d6.mp3",
+   "say": "Play a 5th up from D.",
+   "seconds": 2.42,
+   "where": "level-1.fifths.yaml card 5"
+  },
+  "Play a C chord with the right hand, then cross your left hand over to Treble C with finger 2.": {
+   "check": {
+    "flag": false,
+    "heard": "Play a C chord with the right hand, then cross your left hand over to treble C with finger 2.",
+    "off": 0.0
+   },
+   "file": "6f5c245bd4fdc931.mp3",
+   "say": "Play a C chord with the right hand, then cross your left hand over to Treble C with finger 2.",
+   "seconds": 7.38,
+   "where": "level-1.crossing.yaml card 3"
   },
   "Play four quarter notes, steady like a clock.": {
    "check": {
@@ -2519,6 +4191,61 @@
    "seconds": 2.92,
    "where": "prep-a.bass-b.yaml card 5"
   },
+  "Play the C chord broken: C, E, G.": {
+   "check": {
+    "flag": false,
+    "heard": "Play the C chord broken, C, E, G.",
+    "off": 0.0
+   },
+   "file": "d984b6e041fe75e2.mp3",
+   "say": "Play the C chord broken: C, E, G.",
+   "seconds": 3.73,
+   "where": "level-1.broken-chord.yaml card 3"
+  },
+  "Play the C chord with right-hand fingers 1, 3 and 5.": {
+   "check": {
+    "flag": false,
+    "heard": "Play the C chord with right hand fingers 1, 3, and 5.",
+    "off": 0.0
+   },
+   "file": "bcb39871f4aee276.mp3",
+   "say": "Play the C chord with right-hand fingers 1, 3 and 5.",
+   "seconds": 4.88,
+   "where": "level-1.c-chord.yaml card 4"
+  },
+  "Play the C chord.": {
+   "check": {
+    "flag": false,
+    "heard": "Play the C chord.",
+    "off": 0.0
+   },
+   "file": "04d66a1cfcc920cb.mp3",
+   "say": "Play the C chord.",
+   "seconds": 2.17,
+   "where": "level-1.c-chord.yaml card 6"
+  },
+  "Play the D 5-finger scale.": {
+   "check": {
+    "flag": false,
+    "heard": "Play the D5 finger scale.",
+    "off": 0.0
+   },
+   "file": "4805891499ec26b2.mp3",
+   "say": "Play the D 5-finger scale.",
+   "seconds": 2.95,
+   "where": "level-1.other-five-finger-scales.yaml card 4"
+  },
+  "Play the I chord with your left hand.": {
+   "check": {
+    "flag": false,
+    "heard": "Play the I chord with your left hand.",
+    "off": 0.097
+   },
+   "file": "2eeba9140da99684.mp3",
+   "say": "Play the one chord with your left hand.",
+   "seconds": 3.12,
+   "where": "level-1.i-chord.yaml card 4"
+  },
   "Play the answer: end on the home note, C.": {
    "check": {
     "flag": false,
@@ -2563,6 +4290,17 @@
    "seconds": 4.95,
    "where": "prep-a.three-black-keys.yaml card 7"
   },
+  "Play the third note of the D 5-finger scale.": {
+   "check": {
+    "flag": false,
+    "heard": "Play the third note of the D5 finger scale.",
+    "off": 0.0
+   },
+   "file": "f0afac5fa3e172e6.mp3",
+   "say": "Play the third note of the D 5-finger scale.",
+   "seconds": 4.08,
+   "where": "level-1.other-five-finger-scales.yaml card 5"
+  },
   "Play the three black keys going up with fingers 2, 3, 4.": {
    "check": {
     "flag": false,
@@ -2573,6 +4311,17 @@
    "say": "Play the three black keys going up with fingers 2, 3, 4.",
    "seconds": 5.05,
    "where": "prep-a.three-black-keys.yaml card 4"
+  },
+  "Play the tonic, then the dominant, then the tonic.": {
+   "check": {
+    "flag": false,
+    "heard": "Play the tonic, then the dominant, then the tonic.",
+    "off": 0.0
+   },
+   "file": "34f2f70db64d5f5b.mp3",
+   "say": "Play the tonic, then the dominant, then the tonic.",
+   "seconds": 3.9,
+   "where": "level-1.tonic-dominant.yaml card 4"
   },
   "Play the treble clef notes with your right hand.": {
    "check": {
@@ -2585,6 +4334,28 @@
    "seconds": 3.67,
    "where": "prep-a.the-clefs.yaml card 4"
   },
+  "Play the white key a half step up from B.": {
+   "check": {
+    "flag": false,
+    "heard": "Play the white key a half step up from B.",
+    "off": 0.0
+   },
+   "file": "16bd2a8f4e920f5f.mp3",
+   "say": "Play the white key a half step up from B.",
+   "seconds": 3.5,
+   "where": "level-1.half-steps.yaml card 5"
+  },
+  "Play the white key a half step up from E.": {
+   "check": {
+    "flag": false,
+    "heard": "Play the white key a half step up from E.",
+    "off": 0.0
+   },
+   "file": "d53be1fd62ce5872.mp3",
+   "say": "Play the white key a half step up from E.",
+   "seconds": 3.35,
+   "where": "level-1.half-steps.yaml card 5"
+  },
   "Play the whole note and keep holding for four beats.": {
    "check": {
     "flag": false,
@@ -2595,6 +4366,39 @@
    "say": "Play the whole note and keep holding for four beats.",
    "seconds": 4.0,
    "where": "prep-a.whole-note.yaml card 4"
+  },
+  "Play these and make the first G louder than the rest.": {
+   "check": {
+    "flag": false,
+    "heard": "Play these and make the first G louder than the rest.",
+    "off": 0.0
+   },
+   "file": "c9fa8093eb8ca8ed.mp3",
+   "say": "Play these and make the first G louder than the rest.",
+   "seconds": 4.1,
+   "where": "level-1.accent.yaml card 3"
+  },
+  "Play these four notes under one slur, then lift your hand gently.": {
+   "check": {
+    "flag": false,
+    "heard": "Play these four notes under one slur, then lift your hand gently.",
+    "off": 0.0
+   },
+   "file": "1e47ef90a29fb342.mp3",
+   "say": "Play these four notes under one slur, then lift your hand gently.",
+   "seconds": 5.22,
+   "where": "level-1.slur.yaml card 4"
+  },
+  "Play these mezzo piano: soft, but not too soft.": {
+   "check": {
+    "flag": false,
+    "heard": "Play these mezzo-piano. Soft, but not too soft.",
+    "off": 0.0
+   },
+   "file": "c513e9b53837c19d.mp3",
+   "say": "Play these mezzo piano: soft, but not too soft.",
+   "seconds": 4.62,
+   "where": "level-1.mezzo-piano.yaml card 4"
   },
   "Play these notes going up the staff.": {
    "check": {
@@ -2607,6 +4411,17 @@
    "seconds": 3.08,
    "where": "prep-a.the-staff.yaml card 4"
   },
+  "Play these staccato: a quick bounce off each key.": {
+   "check": {
+    "flag": false,
+    "heard": "Play these staccato, a quick bounce off each key.",
+    "off": 0.0
+   },
+   "file": "6247fc9aac88b6ad.mp3",
+   "say": "Play these staccato: a quick bounce off each key.",
+   "seconds": 4.22,
+   "where": "level-1.staccato.yaml card 3"
+  },
   "Play these three keys forte, loud and strong.": {
    "check": {
     "flag": false,
@@ -2618,6 +4433,17 @@
    "seconds": 4.12,
    "where": "prep-a.forte-piano.yaml card 3"
   },
+  "Play this tune in C position.": {
+   "check": {
+    "flag": false,
+    "heard": "Play this tune in C position.",
+    "off": 0.0
+   },
+   "file": "7cb06f5a5effa042.mp3",
+   "say": "Play this tune in C position.",
+   "seconds": 2.9,
+   "where": "level-1.transposing.yaml card 3"
+  },
   "Play two quarter notes and a half note. Count 1, 2 on the long one.": {
    "check": {
     "flag": false,
@@ -2628,6 +4454,39 @@
    "say": "Play two quarter notes and a half note. Count 1, 2 on the long one.",
    "seconds": 5.7,
    "where": "prep-a.half-note.yaml card 4"
+  },
+  "Play up Treble C position with fingers 1 to 5.": {
+   "check": {
+    "flag": false,
+    "heard": "Play up treble C position with fingers 1 to 5.",
+    "off": 0.0
+   },
+   "file": "4a8866f1055cd376.mp3",
+   "say": "Play up Treble C position with fingers 1 to 5.",
+   "seconds": 4.45,
+   "where": "level-1.treble-c-position.yaml card 4"
+  },
+  "Play up the C position legato: hold each key until the next one sounds.": {
+   "check": {
+    "flag": false,
+    "heard": "Play up the C position legato. Hold each key until the next one sounds.",
+    "off": 0.0
+   },
+   "file": "7b061aff751f596d.mp3",
+   "say": "Play up the C position legato: hold each key until the next one sounds.",
+   "seconds": 6.15,
+   "where": "level-1.legato.yaml card 3"
+  },
+  "Play up the G 5-finger scale with your right hand.": {
+   "check": {
+    "flag": false,
+    "heard": "Play up the G5 finger scale with your right hand.",
+    "off": 0.0
+   },
+   "file": "37f7b3c3d3dde630.mp3",
+   "say": "Play up the G 5-finger scale with your right hand.",
+   "seconds": 4.22,
+   "where": "level-1.g-position.yaml card 4"
   },
   "Play with the fingers the numbers say: 2, 3, 2, 3.": {
    "check": {
@@ -2650,6 +4509,17 @@
    "say": "Play, play, play, then lift your hand for the rest on beat four.",
    "seconds": 4.97,
    "where": "prep-a.quarter-rest.yaml card 2"
+  },
+  "Play, play, then two beats of rest.": {
+   "check": {
+    "flag": false,
+    "heard": "Play, play, then two beats of rest.",
+    "off": 0.0
+   },
+   "file": "0b7a21d256da6019.mp3",
+   "say": "Play, play, then two beats of rest.",
+   "seconds": 3.23,
+   "where": "level-1.half-rest.yaml card 2"
   },
   "Put both hands on their two black keys. Play with the right hand, hold the long note, then play with the left.": {
    "check": {
@@ -2705,6 +4575,17 @@
    "say": "Right hand again: come back down to the two black keys in the middle. Lower!",
    "seconds": 6.1,
    "where": "prep-a.low-and-high.yaml card 4"
+  },
+  "Right hand alone first.": {
+   "check": {
+    "flag": false,
+    "heard": "Right hand alone first.",
+    "off": 0.0
+   },
+   "file": "4e01619344bfaaa5.mp3",
+   "say": "Right hand alone first.",
+   "seconds": 2.6,
+   "where": "level-1.hands-together.yaml card 4"
   },
   "Right hand from Middle C up to G.": {
    "check": {
@@ -2771,6 +4652,17 @@
    "say": "Right hand: thumb on Middle C, finger 5 on Treble G.",
    "seconds": 5.05,
    "where": "prep-a.treble-g.yaml card 4"
+  },
+  "Ritardando, written rit., means slow down little by little. It's often near the end of a piece, like a train coming into the station.": {
+   "check": {
+    "flag": false,
+    "heard": "Retardondo, written R-I-T, means slow down little by little. It's often near the end of a piece, like a train coming into the station.",
+    "off": 0.019
+   },
+   "file": "69b06c4b2a3bebbe.mp3",
+   "say": "Ritardando, written R I T, means slow down little by little. It's often near the end of a piece, like a train coming into the station.",
+   "seconds": 11.05,
+   "where": "level-1.ritardando.yaml card 1"
   },
   "Sit like a pianist: tall and relaxed, on the front part of the bench, in the middle of the keyboard. Stretch your arms out: your knuckles should just reach the edge behind the keys. Your arms should be level with the keys; if they're lower, sit on a cushion.": {
    "check": {
@@ -2904,6 +4796,17 @@
    "seconds": 4.88,
    "where": "prep-a.skips.yaml card 2"
   },
+  "Some songs start with an upbeat: a note before the first full measure, leading into the strong first beat. The last measure is then short by the same number of beats, so the two together make one full measure.": {
+   "check": {
+    "flag": false,
+    "heard": "Some songs start with an upbeat a note before the first full measure leading into the strong first beat The last measure is then short by the same number of beats. So the two together make one full measure",
+    "off": 0.0
+   },
+   "file": "9a3833435cf9637c.mp3",
+   "say": "Some songs start with an upbeat: a note before the first full measure, leading into the strong first beat. The last measure is then short by the same number of beats, so the two together make one full measure.",
+   "seconds": 16.18,
+   "where": "level-1.upbeat.yaml card 1"
+  },
   "Sometimes the whole hand hops to a new place on the keyboard. The finger number on the first note there tells you which finger lands on it.": {
    "check": {
     "flag": false,
@@ -2936,6 +4839,50 @@
    "say": "Space to the next space is a.",
    "seconds": 3.02,
    "where": "prep-a.more-skips.yaml card 6"
+  },
+  "Staccato means short and detached. A dot above or below a note says: bounce off the key quickly, as if it were hot. It's the opposite of legato.": {
+   "check": {
+    "flag": false,
+    "heard": "Staccato means short and detached. A dot above or below a note says, bounce off the key quickly, as if it were hot. It's the opposite of legato.",
+    "off": 0.0
+   },
+   "file": "2ad02513953432cf.mp3",
+   "say": "Staccato means short and detached. A dot above or below a note says: bounce off the key quickly, as if it were hot. It's the opposite of legato.",
+   "seconds": 12.28,
+   "where": "level-1.staccato.yaml card 1"
+  },
+  "Staccato: short and bouncy.": {
+   "check": {
+    "flag": false,
+    "heard": "Staccato, short and bouncy.",
+    "off": 0.0
+   },
+   "file": "8ec3cc701979d0f8.mp3",
+   "say": "Staccato: short and bouncy.",
+   "seconds": 2.92,
+   "where": "level-1.staccato.yaml card 2"
+  },
+  "Steady all the way.": {
+   "check": {
+    "flag": false,
+    "heard": "Steady all the way.",
+    "off": 0.0
+   },
+   "file": "3fe0cc3db1091d4f.mp3",
+   "say": "Steady all the way.",
+   "seconds": 2.17,
+   "where": "level-1.ritardando.yaml card 2"
+  },
+  "Steady, then slowing down.": {
+   "check": {
+    "flag": false,
+    "heard": "Steady, then slowing down.",
+    "off": 0.0
+   },
+   "file": "e1c6293a5d06bc38.mp3",
+   "say": "Steady, then slowing down.",
+   "seconds": 2.73,
+   "where": "level-1.ritardando.yaml card 2"
   },
   "Step down: E, D, C.": {
    "check": {
@@ -3025,6 +4972,94 @@
    "seconds": 4.03,
    "where": "prep-a.half-note.yaml card 3"
   },
+  "The C chord is made of...": {
+   "check": {
+    "flag": false,
+    "heard": "The C chord is made of.",
+    "off": 0.0
+   },
+   "file": "99434ca205a4d9b8.mp3",
+   "say": "The C chord is made of.",
+   "seconds": 2.55,
+   "where": "level-1.c-chord.yaml card 6"
+  },
+  "The C chord, blocked.": {
+   "check": {
+    "flag": false,
+    "heard": "The C chord blocked.",
+    "off": 0.0
+   },
+   "file": "5be5c9a6aa819e5d.mp3",
+   "say": "The C chord, blocked.",
+   "seconds": 2.35,
+   "where": "level-1.c-chord.yaml card 3"
+  },
+  "The D 5-finger scale: D, E, F sharp, G, A.": {
+   "check": {
+    "flag": false,
+    "heard": "The D5 finger scale, D, E, F sharp, G, A.",
+    "off": 0.0
+   },
+   "file": "9aa511557e3dc84c.mp3",
+   "say": "The D 5-finger scale: D, E, F sharp, G, [A](/ˈA/).",
+   "seconds": 4.97,
+   "where": "level-1.other-five-finger-scales.yaml card 2"
+  },
+  "The G 5-finger scale, right hand.": {
+   "check": {
+    "flag": false,
+    "heard": "The G5 finger scale, right hand.",
+    "off": 0.0
+   },
+   "file": "2c13b5306e60cc61.mp3",
+   "say": "The G 5-finger scale, right hand.",
+   "seconds": 3.58,
+   "where": "level-1.g-position.yaml card 2"
+  },
+  "The I chord in C: C, E, G.": {
+   "check": {
+    "flag": false,
+    "heard": "The one chord in C, C, E, G.",
+    "off": 0.0
+   },
+   "file": "8aa53ebefbc67ce8.mp3",
+   "say": "The one chord in C: C, E, G.",
+   "seconds": 3.42,
+   "where": "level-1.i-chord.yaml card 2"
+  },
+  "The I chord in G is...": {
+   "check": {
+    "flag": false,
+    "heard": "The one chord in G is...",
+    "off": 0.0
+   },
+   "file": "d3d7c0ac838d78b0.mp3",
+   "say": "The one chord in G is.",
+   "seconds": 2.42,
+   "where": "level-1.chords-in-g.yaml card 5"
+  },
+  "The I chord in G: G, B, D.": {
+   "check": {
+    "flag": true,
+    "heard": "The I chord in G, G-B-D.",
+    "off": 0.176
+   },
+   "file": "1d8221578b293b67.mp3",
+   "say": "The one chord in G: G, B, D.",
+   "seconds": 3.45,
+   "where": "level-1.chords-in-g.yaml card 2"
+  },
+  "The I chord is built on the...": {
+   "check": {
+    "flag": true,
+    "heard": "The one cord is built on that.",
+    "off": 0.13
+   },
+   "file": "4fba96bd6b9f4b43.mp3",
+   "say": "The one chord is built on the.",
+   "seconds": 2.75,
+   "where": "level-1.i-chord.yaml card 5"
+  },
   "The bass clef is also called the...": {
    "check": {
     "flag": false,
@@ -3046,6 +5081,83 @@
    "say": "The black keys come in groups of two and three, all the way up the keyboard. Every group of two black keys, low or high, is played with fingers 2 and 3.",
    "seconds": 12.03,
    "where": "prep-a.two-black-keys.yaml card 1"
+  },
+  "The damper pedal is the pedal on the right. Press it down with your right foot, keeping your heel on the floor, and the notes keep ringing after you lift your fingers. Lift the pedal and they stop.": {
+   "check": {
+    "flag": false,
+    "heard": "The damper pedal is the pedal on the right. Press it down with your right foot, keeping your heel on the floor and the notes keep ringing after you lift your fingers. Lift the pedal and they stop.",
+    "off": 0.0
+   },
+   "file": "b8835e2033c194b9.mp3",
+   "say": "The damper pedal is the pedal on the right. Press it down with your right foot, keeping your heel on the floor, and the notes keep ringing after you lift your fingers. Lift the pedal and they stop.",
+   "seconds": 14.12,
+   "where": "level-1.damper-pedal.yaml card 1"
+  },
+  "The damper pedal is the pedal on the...": {
+   "check": {
+    "flag": false,
+    "heard": "The damper pedal is the pedal on the",
+    "off": 0.0
+   },
+   "file": "a35ba0e07ce18c7a.mp3",
+   "say": "The damper pedal is the pedal on the.",
+   "seconds": 3.55,
+   "where": "level-1.damper-pedal.yaml card 5"
+  },
+  "The distance from one note to another is called an interval. A step is a 2nd: it goes to the next letter, from a line to the next space or a space to the next line. Two keys a 2nd apart played together make a crunchy sound.": {
+   "check": {
+    "flag": false,
+    "heard": "The distance from one note to another is called an interval. A step is a second. It goes to the next letter, from a line to the next space, or a space to the next line. Two keys a second apart played together make a crunchy sound.",
+    "off": 0.034
+   },
+   "file": "2d9e6ea3bd2a2f11.mp3",
+   "say": "The distance from one note to another is called an interval. A step is a 2nd: it goes to the next letter, from a line to the next space or a space to the next line. Two keys a 2nd apart played together make a crunchy sound.",
+   "seconds": 18.15,
+   "where": "level-1.seconds.yaml card 1"
+  },
+  "The five lines of the treble staff, from the bottom up, are E, G, B, D and F. Remember them as Every Good Bird Does Fly.": {
+   "check": {
+    "flag": false,
+    "heard": "The five lines of the treble staff from the bottom up are E, G, B, D, and F remember them as every good bird does fly.",
+    "off": 0.0
+   },
+   "file": "622540d7bf71e3ea.mp3",
+   "say": "The five lines of the treble staff, from the bottom up, are E, G, B, D and F. Remember them as Every Good Bird Does Fly.",
+   "seconds": 10.4,
+   "where": "level-1.treble-lines.yaml card 1"
+  },
+  "The four spaces of the treble staff, from the bottom up, spell the word FACE: F, A, C and E. The C in the third space is Treble C, an octave above Middle C.": {
+   "check": {
+    "flag": false,
+    "heard": "The four spaces of the treble staff from the bottom up spell the word face. F, A, C, and E, the C in the third space is treble C, an octave above middle C.",
+    "off": 0.0
+   },
+   "file": "a0074f546320e82c.mp3",
+   "say": "The four spaces of the treble staff, from the bottom up, spell the word face: F, [A](/ˈA/), C and E. The C in the third space is Treble C, an octave above Middle C.",
+   "seconds": 12.7,
+   "where": "level-1.treble-spaces.yaml card 1"
+  },
+  "The half rest sits...": {
+   "check": {
+    "flag": false,
+    "heard": "The half rest sits.",
+    "off": 0.0
+   },
+   "file": "14bd2e95097b9fb2.mp3",
+   "say": "The half rest sits.",
+   "seconds": 2.35,
+   "where": "level-1.half-rest.yaml card 4"
+  },
+  "The left hand crosses over to play a high C.": {
+   "check": {
+    "flag": false,
+    "heard": "The left hand crosses over to play a high C.",
+    "off": 0.0
+   },
+   "file": "9033ce01323d8f8d.mp3",
+   "say": "The left hand crosses over to play a high C.",
+   "seconds": 3.92,
+   "where": "level-1.crossing.yaml card 2"
   },
   "The left hand from Middle C, down to F and back up.": {
    "check": {
@@ -3091,6 +5203,17 @@
    "seconds": 5.62,
    "where": "prep-a.middle-c-position.yaml card 3"
   },
+  "The pattern of a major 5-finger scale is...": {
+   "check": {
+    "flag": false,
+    "heard": "The pattern of a major five-finger scale is...",
+    "off": 0.0
+   },
+   "file": "02b1e92966b15ef8.mp3",
+   "say": "The pattern of a major 5-finger scale is.",
+   "seconds": 3.85,
+   "where": "level-1.other-five-finger-scales.yaml card 5"
+  },
   "The right hand on the treble staff...": {
    "check": {
     "flag": false,
@@ -3124,6 +5247,17 @@
    "seconds": 5.05,
    "where": "prep-a.two-black-keys.yaml card 3"
   },
+  "The same notes in each hand: C, D, E, F, G.": {
+   "check": {
+    "flag": false,
+    "heard": "The same notes in each hand, C-D-E-F-G.",
+    "off": 0.0
+   },
+   "file": "3a0bbe82c0c1e436.mp3",
+   "say": "The same notes in each hand: C, D, E, F, G.",
+   "seconds": 4.55,
+   "where": "level-1.hands-together.yaml card 2"
+  },
   "The same question, then a contrasting answer.": {
    "check": {
     "flag": false,
@@ -3134,6 +5268,28 @@
    "say": "The same question, then a contrasting answer.",
    "seconds": 3.95,
    "where": "prep-a.question-answer.yaml card 2"
+  },
+  "The same tune, transposed to G.": {
+   "check": {
+    "flag": false,
+    "heard": "The same tune, transposed to G.",
+    "off": 0.0
+   },
+   "file": "358d1e0c3cda91b3.mp3",
+   "say": "The same tune, transposed to G.",
+   "seconds": 3.33,
+   "where": "level-1.transposing.yaml card 2"
+  },
+  "The spaces, bottom to top: F, A, C, E.": {
+   "check": {
+    "flag": false,
+    "heard": "The space is bottom to top, F-A-C-E.",
+    "off": 0.042
+   },
+   "file": "9eb19d3fa6496197.mp3",
+   "say": "The spaces, bottom to top: F, [A](/ˈA/), C, E.",
+   "seconds": 4.4,
+   "where": "level-1.treble-spaces.yaml card 2"
   },
   "The thumb plays on its...": {
    "check": {
@@ -3156,6 +5312,50 @@
    "say": "The treble clef is also called the.",
    "seconds": 3.25,
    "where": "prep-a.treble-g.yaml card 6"
+  },
+  "The treble lines are...": {
+   "check": {
+    "flag": false,
+    "heard": "The treble lines are",
+    "off": 0.0
+   },
+   "file": "4fbc75f7591e2a20.mp3",
+   "say": "The treble lines are.",
+   "seconds": 2.27,
+   "where": "level-1.treble-lines.yaml card 4"
+  },
+  "The treble lines, bottom to top.": {
+   "check": {
+    "flag": false,
+    "heard": "The treble lines, bottom to top.",
+    "off": 0.0
+   },
+   "file": "caddc3a6309028d2.mp3",
+   "say": "The treble lines, bottom to top.",
+   "seconds": 3.25,
+   "where": "level-1.treble-lines.yaml card 2"
+  },
+  "The treble spaces spell...": {
+   "check": {
+    "flag": false,
+    "heard": "The treble space is Spell.",
+    "off": 0.05
+   },
+   "file": "27e1f20ba7362306.mp3",
+   "say": "The treble spaces spell.",
+   "seconds": 2.52,
+   "where": "level-1.treble-spaces.yaml card 6"
+  },
+  "The two notes of V7 in G are...": {
+   "check": {
+    "flag": false,
+    "heard": "The two notes of 5-7 in G are",
+    "off": 0.0
+   },
+   "file": "b8593b6d3ac21725.mp3",
+   "say": "The two notes of five-seven in G are.",
+   "seconds": 3.27,
+   "where": "level-1.chords-in-g.yaml card 5"
   },
   "The two numbers at the start of the music are the time signature. 4/4 means there are 4 beats in every measure, and the quarter note gets one beat.": {
    "check": {
@@ -3190,6 +5390,17 @@
    "seconds": 13.03,
    "where": "prep-a.musical-alphabet.yaml card 1"
   },
+  "The whole rest hangs...": {
+   "check": {
+    "flag": false,
+    "heard": "The whole rest hangs.",
+    "off": 0.0
+   },
+   "file": "703c2e209fef575e.mp3",
+   "say": "The whole rest hangs.",
+   "seconds": 2.3,
+   "where": "level-1.whole-rest.yaml card 3"
+  },
   "This tune played allegro: fast and lively!": {
    "check": {
     "flag": false,
@@ -3200,6 +5411,17 @@
    "say": "This tune played allegro: fast and lively!",
    "seconds": 4.03,
    "where": "prep-a.allegro.yaml card 2"
+  },
+  "Three C's, each an octave higher.": {
+   "check": {
+    "flag": false,
+    "heard": "Three Cs, each an octave higher.",
+    "off": 0.0
+   },
+   "file": "4829dd2c8d98d21f.mp3",
+   "say": "Three C's, each an octave higher.",
+   "seconds": 3.25,
+   "where": "level-1.three-cs.yaml card 3"
   },
   "Three quarter notes, then a dotted half note: two measures of 3/4.": {
    "check": {
@@ -3222,6 +5444,94 @@
    "say": "Tick, tock, tick, tock: four steady quarter notes.",
    "seconds": 4.17,
    "where": "prep-a.quarter-note.yaml card 3"
+  },
+  "To cross over, you...": {
+   "check": {
+    "flag": false,
+    "heard": "to cross over you.",
+    "off": 0.0
+   },
+   "file": "5003e877efb3b3b2.mp3",
+   "say": "To cross over, you.",
+   "seconds": 2.27,
+   "where": "level-1.crossing.yaml card 5"
+  },
+  "To reach a note on the other side, lift the whole hand and carry it over the other hand, landing on the finger the music shows. The left hand can cross up into the treble, the right hand down into the bass.": {
+   "check": {
+    "flag": false,
+    "heard": "To reach a note on the other side, lift the whole hand and carry it over the other hand, landing on the finger the music shows. The left hand can cross up into the treble, the right hand down into the bass.",
+    "off": 0.0
+   },
+   "file": "398e016f4e333b11.mp3",
+   "say": "To reach a note on the other side, lift the whole hand and carry it over the other hand, landing on the finger the music shows. The left hand can cross up into the treble, the right hand down into the [bass](/bˈAs/).",
+   "seconds": 15.38,
+   "where": "level-1.crossing.yaml card 1"
+  },
+  "Tonic C and dominant G.": {
+   "check": {
+    "flag": false,
+    "heard": "tonic C and dominant G.",
+    "off": 0.0
+   },
+   "file": "0fcf55c2ddc306ac.mp3",
+   "say": "Tonic C and dominant G.",
+   "seconds": 2.85,
+   "where": "level-1.tonic-dominant.yaml card 2"
+  },
+  "Transposed to G, a tune that starts on C starts on...": {
+   "check": {
+    "flag": false,
+    "heard": "Transpose to G, a tune that starts on C starts on.",
+    "off": 0.026
+   },
+   "file": "f55305feb343e803.mp3",
+   "say": "Transposed to G, a tune that starts on C starts on.",
+   "seconds": 4.95,
+   "where": "level-1.transposing.yaml card 5"
+  },
+  "Transposing means playing the same song starting on a different note. Put your hand in G position, play with the same fingers, and read the steps and skips: the song sounds the same, only higher.": {
+   "check": {
+    "flag": false,
+    "heard": "Transposing means playing the same song starting on a different note. Put your hand in G position, play with the same fingers, and read the steps and skips. The song sounds the same, only higher.",
+    "off": 0.0
+   },
+   "file": "62a0b76b4401935e.mp3",
+   "say": "Transposing means playing the same song starting on a different note. Put your hand in G position, play with the same fingers, and read the steps and skips: the song sounds the same, only higher.",
+   "seconds": 15.7,
+   "where": "level-1.transposing.yaml card 1"
+  },
+  "Treble C position: C, D, E, F, G.": {
+   "check": {
+    "flag": false,
+    "heard": "Treble-C Position, CDEFG.",
+    "off": 0.0
+   },
+   "file": "c137605bce511000.mp3",
+   "say": "Treble C position: C, D, E, F, G.",
+   "seconds": 4.12,
+   "where": "level-1.treble-c-position.yaml card 2"
+  },
+  "Treble C, D, E: space, line, space.": {
+   "check": {
+    "flag": false,
+    "heard": "Treble-C-D-E. Space Line Space.",
+    "off": 0.0
+   },
+   "file": "185a626b5b6fb16f.mp3",
+   "say": "Treble C, D, E: space, line, space.",
+   "seconds": 4.12,
+   "where": "level-1.treble-d.yaml card 2"
+  },
+  "Treble D is on a...": {
+   "check": {
+    "flag": false,
+    "heard": "Treble D is on A.",
+    "off": 0.0
+   },
+   "file": "f186b7494efff9ae.mp3",
+   "say": "Treble D is on a.",
+   "seconds": 2.5,
+   "where": "level-1.treble-d.yaml card 6"
   },
   "Treble G is the G just above Middle C, on the second line of the treble staff. The treble clef circles that line, so it's also called the G clef.": {
    "check": {
@@ -3289,6 +5599,28 @@
    "seconds": 3.17,
    "where": "prep-a.half-note.yaml card 2"
   },
+  "Under the music, Ped. and a line show when the pedal is down. The line ends where you lift it.": {
+   "check": {
+    "flag": false,
+    "heard": "Under the music, the letters P-E-D and a line show when the pedal is down. The line ends where you lift it.",
+    "off": 0.0
+   },
+   "file": "4af0ba53bb86bbaa.mp3",
+   "say": "Under the music, the letters P E D and a line show when the pedal is down. The line ends where you lift it.",
+   "seconds": 8.82,
+   "where": "level-1.damper-pedal.yaml card 3"
+  },
+  "Up C, D, E and back.": {
+   "check": {
+    "flag": false,
+    "heard": "Up CD, E and back.",
+    "off": 0.0
+   },
+   "file": "a58f22dbe326b0ae.mp3",
+   "say": "Up C, D, E and back.",
+   "seconds": 2.6,
+   "where": "level-1.treble-d.yaml card 3"
+  },
   "Up F, G, A, B and back down.": {
    "check": {
     "flag": false,
@@ -3299,6 +5631,39 @@
    "say": "Up F, G, [A](/ˈA/), B and back down.",
    "seconds": 3.52,
    "where": "prep-a.f-g-a-b.yaml card 3"
+  },
+  "Up G, A, B and back down.": {
+   "check": {
+    "flag": false,
+    "heard": "Up G, A, B, and back down.",
+    "off": 0.0
+   },
+   "file": "b2621acc82bc5c3c.mp3",
+   "say": "Up G, [A](/ˈA/), B and back down.",
+   "seconds": 3.15,
+   "where": "level-1.treble-a-b.yaml card 3"
+  },
+  "Up and down the position.": {
+   "check": {
+    "flag": false,
+    "heard": "Up and down the position.",
+    "off": 0.0
+   },
+   "file": "f5511600382aa822.mp3",
+   "say": "Up and down the position.",
+   "seconds": 2.58,
+   "where": "level-1.treble-c-position.yaml card 3"
+  },
+  "Up from Bass G and back.": {
+   "check": {
+    "flag": false,
+    "heard": "up from base G and back.",
+    "off": 0.0
+   },
+   "file": "7aef13d6acd99305.mp3",
+   "say": "Up from [Bass](/bˈAs/) G and back.",
+   "seconds": 2.55,
+   "where": "level-1.bass-g.yaml card 3"
   },
   "Up the C 5-finger scale and back down to the home note.": {
    "check": {
@@ -3344,6 +5709,39 @@
    "seconds": 3.48,
    "where": "prep-a.three-black-keys.yaml card 3"
   },
+  "V7 in C, two notes: F and G.": {
+   "check": {
+    "flag": false,
+    "heard": "5,7 in C, two notes, F and G.",
+    "off": 0.0
+   },
+   "file": "b4474be6be7fe084.mp3",
+   "say": "Five-seven in C, two notes: F and G.",
+   "seconds": 4.08,
+   "where": "level-1.v7-chord.yaml card 2"
+  },
+  "V7 is built on the...": {
+   "check": {
+    "flag": false,
+    "heard": "5.7 is built on that.",
+    "off": 0.095
+   },
+   "file": "bcad845d4e7d26fd.mp3",
+   "say": "Five-seven is built on the.",
+   "seconds": 2.8,
+   "where": "level-1.v7-chord.yaml card 5"
+  },
+  "V7, said five-seven, is the chord built on the dominant. In C it's built on G. At this level it's played as two notes: G, the dominant, and F just below it. It sounds like it wants to go home to the I chord.": {
+   "check": {
+    "flag": false,
+    "heard": "V7, written V7, is the chord built on the dominant. In C it's built on G at this level, it's played as two notes, G, the dominant, and F just below it. It sounds like it wants to go home to the one chord.",
+    "off": 0.019
+   },
+   "file": "f2da4a0b59e2bc42.mp3",
+   "say": "Five-seven, written V 7, is the chord built on the dominant. In C it's built on G. At this level it's played as two notes: G, the dominant, and F just below it. It sounds like it wants to go home to the one chord.",
+   "seconds": 17.65,
+   "where": "level-1.v7-chord.yaml card 1"
+  },
   "What divides the music into measures?": {
    "check": {
     "flag": false,
@@ -3376,6 +5774,17 @@
    "say": "What does f mean?",
    "seconds": 2.08,
    "where": "prep-a.forte-piano.yaml card 5"
+  },
+  "What does legato mean?": {
+   "check": {
+    "flag": false,
+    "heard": "What does legato mean?",
+    "off": 0.0
+   },
+   "file": "efb866b9fdedfc3d.mp3",
+   "say": "What does legato mean?",
+   "seconds": 2.33,
+   "where": "level-1.legato.yaml card 5"
   },
   "What does mf mean?": {
    "check": {
@@ -3465,6 +5874,28 @@
    "seconds": 4.42,
    "where": "prep-a.hands-take-turns.yaml card 6"
   },
+  "When the left hand crosses over, it plays...": {
+   "check": {
+    "flag": false,
+    "heard": "When the left hand crosses over, it plays.",
+    "off": 0.0
+   },
+   "file": "9c16cc0340ec0c48.mp3",
+   "say": "When the left hand crosses over, it plays.",
+   "seconds": 3.62,
+   "where": "level-1.crossing.yaml card 5"
+  },
+  "When you transpose a song, the fingers...": {
+   "check": {
+    "flag": false,
+    "heard": "When you transpose a song, the fingers.",
+    "off": 0.0
+   },
+   "file": "b787b263c2db5f89.mp3",
+   "say": "When you transpose a song, the fingers.",
+   "seconds": 3.45,
+   "where": "level-1.transposing.yaml card 5"
+  },
   "Where do you sit on the bench?": {
    "check": {
     "flag": false,
@@ -3476,6 +5907,17 @@
    "seconds": 2.25,
    "where": "prep-a.sitting.yaml card 6"
   },
+  "Which chord sounds like home?": {
+   "check": {
+    "flag": false,
+    "heard": "Which chord sounds like home?",
+    "off": 0.0
+   },
+   "file": "74dc5597f4a7196c.mp3",
+   "say": "Which chord sounds like home?",
+   "seconds": 2.52,
+   "where": "level-1.i-v7.yaml card 4"
+  },
   "Which clef is for the high notes?": {
    "check": {
     "flag": false,
@@ -3486,6 +5928,28 @@
    "say": "Which clef is for the high notes?",
    "seconds": 2.67,
    "where": "prep-a.the-clefs.yaml card 6"
+  },
+  "Which comes at the very end of most songs?": {
+   "check": {
+    "flag": false,
+    "heard": "Which comes at the very end of most songs",
+    "off": 0.0
+   },
+   "file": "1243c3549139990a.mp3",
+   "say": "Which comes at the very end of most songs?",
+   "seconds": 3.5,
+   "where": "level-1.i-v7.yaml card 4"
+  },
+  "Which ending sounds finished?": {
+   "check": {
+    "flag": false,
+    "heard": "Which ending sounds finished?",
+    "off": 0.0
+   },
+   "file": "dfd8a219db2d825b.mp3",
+   "say": "Which ending sounds finished?",
+   "seconds": 2.67,
+   "where": "level-1.tonic-dominant.yaml card 5"
   },
   "Which finger is number 1?": {
    "check": {
@@ -3509,6 +5973,17 @@
    "seconds": 2.67,
    "where": "prep-a.finger-numbers.yaml card 5"
   },
+  "Which foot plays the damper pedal?": {
+   "check": {
+    "flag": false,
+    "heard": "Which foot plays the damper pedal?",
+    "off": 0.0
+   },
+   "file": "790110d150380282.mp3",
+   "say": "Which foot plays the damper pedal?",
+   "seconds": 3.1,
+   "where": "level-1.damper-pedal.yaml card 5"
+  },
   "Which hand usually plays the bass clef notes?": {
    "check": {
     "flag": false,
@@ -3519,6 +5994,39 @@
    "say": "Which hand usually plays the [bass](/bˈAs/) clef notes?",
    "seconds": 3.85,
    "where": "prep-a.the-clefs.yaml card 6"
+  },
+  "Which interval is bigger?": {
+   "check": {
+    "flag": false,
+    "heard": "Which interval is bigger?",
+    "off": 0.0
+   },
+   "file": "0ca021704a61ecca.mp3",
+   "say": "Which interval is bigger?",
+   "seconds": 2.55,
+   "where": "level-1.fifths.yaml card 5"
+  },
+  "Which is a broken chord?": {
+   "check": {
+    "flag": false,
+    "heard": "Which is a broken cord?",
+    "off": 0.053
+   },
+   "file": "2ae4ac2835036ef2.mp3",
+   "say": "Which is a broken chord?",
+   "seconds": 2.55,
+   "where": "level-1.broken-chord.yaml card 5"
+  },
+  "Which is softer?": {
+   "check": {
+    "flag": false,
+    "heard": "Which is softer?",
+    "off": 0.0
+   },
+   "file": "c3695f79a48b0417.mp3",
+   "say": "Which is softer?",
+   "seconds": 2.23,
+   "where": "level-1.mezzo-piano.yaml card 5"
   },
   "Which is the softest?": {
    "check": {
@@ -3608,6 +6116,39 @@
    "seconds": 2.55,
    "where": "prep-a.whole-note.yaml card 6"
   },
+  "Which one has a ritardando?": {
+   "check": {
+    "flag": false,
+    "heard": "Which one has a retardando?",
+    "off": 0.045
+   },
+   "file": "b1e91e5c3a144d05.mp3",
+   "say": "Which one has a ritardando?",
+   "seconds": 3.05,
+   "where": "level-1.ritardando.yaml card 3"
+  },
+  "Which one is legato?": {
+   "check": {
+    "flag": false,
+    "heard": "Which one is legato?",
+    "off": 0.0
+   },
+   "file": "e4b0b2bf2044aa88.mp3",
+   "say": "Which one is legato?",
+   "seconds": 2.45,
+   "where": "level-1.legato.yaml card 5"
+  },
+  "Which one is staccato?": {
+   "check": {
+    "flag": false,
+    "heard": "Which one is staccato?",
+    "off": 0.0
+   },
+   "file": "0453d36e41138e3d.mp3",
+   "say": "Which one is staccato?",
+   "seconds": 2.4,
+   "where": "level-1.staccato.yaml card 5"
+  },
   "Which right-hand fingers play Middle C and Treble G together?": {
    "check": {
     "flag": false,
@@ -3630,6 +6171,17 @@
    "seconds": 2.98,
    "where": "prep-a.forte-piano.yaml card 5"
   },
+  "Which sounds crunchy?": {
+   "check": {
+    "flag": false,
+    "heard": "Which sounds crunchy?",
+    "off": 0.0
+   },
+   "file": "7286647028962485.mp3",
+   "say": "Which sounds crunchy?",
+   "seconds": 2.33,
+   "where": "level-1.seconds.yaml card 5"
+  },
   "Which white key is just to the right of the two black keys?": {
    "check": {
     "flag": false,
@@ -3641,6 +6193,17 @@
    "seconds": 4.38,
    "where": "prep-a.c-d-e.yaml card 6"
   },
+  "With the damper pedal down, the notes...": {
+   "check": {
+    "flag": false,
+    "heard": "With the damper pedal down the notes",
+    "off": 0.0
+   },
+   "file": "96b2c9bc7d2180d3.mp3",
+   "say": "With the damper pedal down, the notes.",
+   "seconds": 3.23,
+   "where": "level-1.damper-pedal.yaml card 5"
+  },
   "With the left thumb on C, which finger plays F?": {
    "check": {
     "flag": false,
@@ -3651,6 +6214,50 @@
    "say": "With the left thumb on C, which finger plays F?",
    "seconds": 4.05,
    "where": "prep-a.c-b-a-g-f.yaml card 6"
+  },
+  "With the pedal down, the notes ring together.": {
+   "check": {
+    "flag": false,
+    "heard": "With the pedal down the notes ring together",
+    "off": 0.0
+   },
+   "file": "1f6db1fe6d57f159.mp3",
+   "say": "With the pedal down, the notes ring together.",
+   "seconds": 3.77,
+   "where": "level-1.damper-pedal.yaml card 2"
+  },
+  "With the thumb on Treble C, the right hand covers C, D, E, F and G. F is on the top line of the treble staff, and G sits just above it.": {
+   "check": {
+    "flag": false,
+    "heard": "With the thumb on treble C, the right hand covers C, D, E, F, and G F is on the top line of the treble staff, and G sits just above it.",
+    "off": 0.0
+   },
+   "file": "caca5fec6b9c30d8.mp3",
+   "say": "With the thumb on Treble C, the right hand covers C, D, E, F and G. F is on the top line of the treble staff, and G sits just above it.",
+   "seconds": 11.88,
+   "where": "level-1.treble-c-position.yaml card 1"
+  },
+  "Without the fermata.": {
+   "check": {
+    "flag": false,
+    "heard": "without the formata.",
+    "off": 0.059
+   },
+   "file": "4a42afbf3e2120f9.mp3",
+   "say": "Without the fermata.",
+   "seconds": 2.27,
+   "where": "level-1.fermata.yaml card 2"
+  },
+  "Without the pedal, each note stops when the finger lifts.": {
+   "check": {
+    "flag": false,
+    "heard": "Without the pedal, each note stops when the finger lifts.",
+    "off": 0.0
+   },
+   "file": "a4893151120ed027.mp3",
+   "say": "Without the pedal, each note stops when the finger lifts.",
+   "seconds": 4.45,
+   "where": "level-1.damper-pedal.yaml card 2"
   },
   "Without the tie, G is played twice.": {
    "check": {
@@ -3718,6 +6325,28 @@
    "seconds": 3.35,
    "where": "prep-a.round-hand.yaml card 5"
   },
+  "mp means...": {
+   "check": {
+    "flag": false,
+    "heard": "M.P. means",
+    "off": 0.0
+   },
+   "file": "0a54c0de5011ab94.mp3",
+   "say": "M P means.",
+   "seconds": 2.15,
+   "where": "level-1.mezzo-piano.yaml card 5"
+  },
+  "mp stands for mezzo piano: medium soft. It's a little louder than piano, p, and a little softer than mezzo forte, mf.": {
+   "check": {
+    "flag": false,
+    "heard": "MP stands for mezzo-piano, medium-soft. It's a little louder than piano and a little softer than mezzo-forte.",
+    "off": 0.0
+   },
+   "file": "3c0ebac3f9533248.mp3",
+   "say": "M P stands for mezzo piano: medium soft. It's a little louder than piano, and a little softer than mezzo forte.",
+   "seconds": 10.1,
+   "where": "level-1.mezzo-piano.yaml card 1"
+  },
   "p for soft and f for loud are dynamic marks. A new one sits between them: mf, mezzo forte, which means medium loud.": {
    "check": {
     "flag": false,
@@ -3739,6 +6368,17 @@
    "say": "p, mf and f are called.",
    "seconds": 2.98,
    "where": "prep-a.mezzo-forte.yaml card 4"
+  },
+  "rit. means...": {
+   "check": {
+    "flag": false,
+    "heard": "R.I.T. means...",
+    "off": 0.0
+   },
+   "file": "61c3a091e022e81c.mp3",
+   "say": "R I T means.",
+   "seconds": 2.15,
+   "where": "level-1.ritardando.yaml card 3"
   }
  },
  "voice": {

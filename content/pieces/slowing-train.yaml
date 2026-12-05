@@ -1,0 +1,31 @@
+# Curriculum song (Level 1, level-1.ritardando). Original music and words for this app.
+title: "The Slowing Train"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/slowing-train.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+marks: {7: rit.}
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+  sing: {chug-a: chugg-a}     # the singer's spelling: "Chuga" was sung with a long u
+abc: |
+  X:1
+  T:The Slowing Train
+  M:4/4
+  L:1/4
+  Q:1/4=108
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] !1!C C E E | G G E E | F F D D | E E C2 | C C E E | G G c c | G F E D | C4 |]
+  w: Chug-a chug-a down the rail-way on the track we speed a-long, now the sta-tion's com-ing near, as we gent-ly slow down.
+  [V:LH] !5!!3!!1![C,E,G,]4 | [C,E,G,]4 | !2!!1![F,G,]4 | [C,E,G,]4 | [C,E,G,]4 | [C,E,G,]4 | [F,G,]4 | [C,E,G,]4 |]

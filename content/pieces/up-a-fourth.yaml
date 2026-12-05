@@ -1,0 +1,25 @@
+# Curriculum song (Level 1, level-1.fourths). Original music and words for this app.
+title: "Bouncing Fireflies"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: R
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/up-a-fourth.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:Bouncing Fireflies
+  M:4/4
+  L:1/4
+  Q:1/4=96
+  K:C
+  !1!C F C F | E2 C2 | !2!D G D G | F2 D2 | !1!!4![CF] [CF] !2!!5![DG] [DG] | [CF]2 [DG]2 | !3!E F G E | C4 |]
+  w: Fire-flies bounce up so high, blink-ing in the dark night, bounc-ing, bounc-ing, yel-low lights a-cross the sky.

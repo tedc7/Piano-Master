@@ -1,0 +1,49 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.chords-in-g, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.chords-in-g
+title: Chords in G
+cards:
+- kind: explain
+  text: In G, the I chord is G, B and D, built up in 3rds from the tonic. The V7 chord is the dominant, D, with
+    C just below it.
+  say: In G, the one chord is G, B and D, built up in 3rds from the tonic. The five-seven chord is the dominant,
+    D, with C just below it.
+- kind: show
+  text: 'The I chord in G: G, B, D.'
+  notes: '[G2,B2,D3]'
+  fingers:
+  - 5
+  hand: L
+  clef: bass
+  say: 'The one chord in G: G, B, D.'
+- kind: hear
+  text: I, V7, I in G.
+  play: '[G2,B2,D3]:2 [C3,D3]:2 [G2,B2,D3]:4'
+  tempo: 84
+  say: One, five-seven, one in G.
+- kind: try
+  text: Play I, V7, I in G with your left hand.
+  notes: '[G2,B2,D3] [C3,D3] [G2,B2,D3]'
+  fingers:
+  - 5
+  - 2
+  - 5
+  hand: L
+  clef: bass
+  say: Play one, five-seven, one in G with your left hand.
+- kind: check
+  questions:
+  - text: The I chord in G is...
+    choices:
+    - G, B, D
+    - C, E, G
+    - D, F, A
+    answer: G, B, D
+    say: The one chord in G is...
+  - text: The two notes of V7 in G are...
+    choices:
+    - C and D
+    - F and G
+    answer: C and D
+    say: The two notes of five-seven in G are...

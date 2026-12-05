@@ -11,6 +11,13 @@ annotation below the note says otherwise: `"_L"` or `"_R"` in ABC (for example t
 crossing up onto the treble staff). Grace notes are kept apart in `graces`, drawn but never
 scored; tuplet notes carry `tuplet: [actual, normal]` (3, 2 for a triplet); a clef change at the
 start of a bar is recorded on that measure as `clefs: {staff: clef}`.
+
+Level 1's marks (v0.58): a staccato dot (`.C` in ABC) is `staccato`, an accent (`!>!C`) `accent`, a
+finger number written in the source (`!1!C`) also `fingerWritten` (the generated ones are filled in
+later, and Level 1 shows only the written ones), and a slur (`(C D E)`) is in `slurs` as the
+indices of its first and last notes. None of them changes what is scored. They are read only with
+`marks` (the content build: songs above Level 0), so a Level 0 song's notation, and the version
+hashed from it, stays exactly as the parent approved it.
 """
 from __future__ import annotations
 
@@ -85,7 +92,8 @@ def lyric_text(ly):
     return re.sub(r"^\d+\.\s*", "", (ly.text or "").replace("~", " ")).strip()
 
 
-def build_notation(score, *, hand_for_single_staff: str = "R", phrase_bars: int = 2, tempo: int | None = None):
+def build_notation(score, *, hand_for_single_staff: str = "R", phrase_bars: int = 2, tempo: int | None = None,
+                   marks: bool = True):
     layout = staff_layout(score)
     ref_part = layout[0][1][0]
     ref_measures = list(ref_part.getElementsByClass("Measure"))
@@ -117,6 +125,7 @@ def build_notation(score, *, hand_for_single_staff: str = "R", phrase_bars: int 
 
     single = len(layout) == 1
     notes, lyrics, graces, warnings = [], [], [], []
+    first_of = {}                      # a music21 note or chord -> its first entry in notes (slurs)
     for staff_no, (clef_name, parts) in enumerate(layout):
         staff_hand = hand_for_single_staff if single else ("R" if staff_no == 0 else "L")
         voice_base = 0
@@ -160,6 +169,8 @@ def build_notation(score, *, hand_for_single_staff: str = "R", phrase_bars: int 
                         members = list(el.notes) if el.isChord else [el]
                         members.sort(key=lambda n: n.pitch.midi)
                         fingers = [a.fingerNumber for a in el.articulations if isinstance(a, articulations.Fingering)]
+                        arts = {type(a).__name__ for a in el.articulations} if marks else set()
+                        first_of[id(el)] = len(notes)
                         for pi, (p, member) in enumerate(zip(pitches, members)):
                             # a tie on one note of a chord ties only that note
                             tie = member.tie if el.isChord else el.tie
@@ -173,6 +184,12 @@ def build_notation(score, *, hand_for_single_staff: str = "R", phrase_bars: int 
                                 entry["tuplet"] = [int(t.numberNotesActual), int(t.numberNotesNormal)]
                             if pi < len(fingers) and fingers[pi] is not None:
                                 entry["finger"] = int(fingers[pi])
+                                if marks:
+                                    entry["fingerWritten"] = True
+                            if arts & {"Staccato", "Staccatissimo"}:
+                                entry["staccato"] = True
+                            if arts & {"Accent", "StrongAccent"}:
+                                entry["accent"] = True
                             is_top = pi == len(pitches) - 1
                             if staff_no == 0 and voice == 1 and is_top:
                                 entry["isMelody"] = True
@@ -202,6 +219,17 @@ def build_notation(score, *, hand_for_single_staff: str = "R", phrase_bars: int 
     notes = [notes[i] for i in order_idx]
     for ly in lyrics:
         ly["note"] = remap[ly["note"]]
+    # slurs: from the first note's first entry to the last note's (a chord's lowest note stands for it)
+    slurs = []
+    for part in (p for _, ps in layout for p in ps) if marks else ():
+        for sl in part.recurse().getElementsByClass(spanner.Slur):
+            a, b = sl.getFirst(), sl.getLast()
+            if a is None or b is None or a is b or id(a) not in first_of or id(b) not in first_of:
+                continue
+            fa, fb = remap[first_of[id(a)]], remap[first_of[id(b)]]
+            if notes[fa]["start"] < notes[fb]["start"]:
+                slurs.append({"from": fa, "to": fb})
+    slurs.sort(key=lambda x: (x["from"], x["to"]))
 
     # chord symbols from every part, the first part's where two share a beat: a tune shared between
     # the hands carries them on whichever hand plays (Twinkle Twinkle's left-hand bars, Oct 7, 2026)
@@ -227,6 +255,8 @@ def build_notation(score, *, hand_for_single_staff: str = "R", phrase_bars: int 
         "measures": measures, "notes": notes, "lyrics": lyrics, "chordSymbols": chords, "graces": graces,
         "playbackOrder": playback_order(measures, n_verses, bool(lyrics)),
     }
+    if slurs:
+        nota["slurs"] = slurs
     finish(nota, phrase_bars)
     return nota, warnings
 
@@ -345,6 +375,9 @@ def melody_only(nota, phrase_bars):
     for m in nota["measures"]:
         m.pop("clefs", None)
     nota["lyrics"] = [{**ly, "note": remap[ly["note"]]} for ly in nota["lyrics"] if ly["note"] in remap]
+    if nota.get("slurs"):
+        nota["slurs"] = [{"from": remap[x["from"]], "to": remap[x["to"]]} for x in nota["slurs"]
+                         if x["from"] in remap and x["to"] in remap]
     nota["header"]["staves"] = ["treble"]
     finish(nota, phrase_bars)
     return nota

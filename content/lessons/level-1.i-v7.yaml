@@ -1,0 +1,39 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.i-v7, in our own words: one concept, one Explain.
+# Type: Musicianship. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.i-v7
+title: Changing between I and V7
+cards:
+- kind: explain
+  text: Many songs need only two chords, I and V7. Listen for where the tune wants V7 and where it comes home to
+    I, and move between them without looking at your hand.
+  say: Many songs need only two chords, one and five-seven. Listen for where the tune wants five-seven and where
+    it comes home to one, and move between them without looking at your hand.
+- kind: hear
+  text: A tune with I and V7 under it.
+  play: '[C3,E3,G3,E4] D4 [C3,E3,G3,C4] D4 [F3,G3,E4] [F3,G3,E4] [F3,G3,E4]:2 [F3,G3,D4] D4 [F3,G3,D4]:2 [C3,E3,G3,C4]:4'
+  tempo: 96
+  say: A tune with one and five-seven under it.
+- kind: try
+  text: 'Change between I and V7 four times: 5-3-1, then 2-1.'
+  notes: '[C3,E3,G3] [F3,G3] [C3,E3,G3] [F3,G3]'
+  fingers:
+  - 5
+  - 2
+  - 5
+  - 2
+  hand: L
+  clef: bass
+  say: 'Change between one and five-seven four times: 5-3-1, then 2-1.'
+- kind: check
+  questions:
+  - text: Which chord sounds like home?
+    choices:
+    - I
+    - V7
+    answer: I
+  - text: Which comes at the very end of most songs?
+    choices:
+    - I
+    - V7
+    answer: I

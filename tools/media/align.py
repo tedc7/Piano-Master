@@ -41,7 +41,7 @@ import librosa
 import numpy as np
 import soundfile as sf
 
-from common import FA_PYTHON, HERE, RUBBERBAND, YUE2_SCRIPTS
+from common import ENGINE_PY, FA_PYTHON, HERE, HF_HOME, RUBBERBAND, VOICE_MODEL, YUE2_SCRIPTS
 
 sys.path.insert(0, str(YUE2_SCRIPTS))
 import abc_tools  # noqa: E402
@@ -54,7 +54,8 @@ WIN = 3.0             # seconds of score per alignment window
 MAX_SHIFT = 0.35      # the windows search +-0.35 s around the rough map
 MODES = ("dtw", "words")
 PASS = {"phraseOffsetMs": 50, "pitch": 0.9, "wordsOff": 0.1, "tuningCents": 10, "bleedDb": -25, "stretchS": 1.5,
-        "octaveHeldS": 0.8, "heard": 0.92, "heardFail": 0.8, "extraWords": 2, "extraShare": 0.1}
+        "octaveHeldS": 0.8, "heard": 0.92, "heardFail": 0.8, "extraWords": 2, "extraShare": 0.1,
+        "wordsOffEarly": 0.25}
 
 
 # ---------------------------------------------------------------- score and pitch
@@ -533,8 +534,13 @@ def check_words(aligned: Path, words, song_start, phrase_s=None):
         # the aligner died on this take (std::bad_alloc on Three Black Keys' take 3, Oct 21, every
         # time): no word placed, so the take fails the word check and the batch goes on
         lw = [{**w, "start": w["score_s"], "end": w["score_s"], "conf": -9.0} for w in real]
-    res = np.array([w["start"] - w["score_s"] for w in lw])
-    fz = np.array([forced(w) for w in lw])
+    if not lw:
+        # no word placed at all (Jellyfish Ride's take 3, Dec 5, 2026: empty arrays crashed the run):
+        # every word counts as off, so the take fails and the batch goes on
+        return {"checked": 0, "forced": 0, "lettersUnjudged": 0, "typicalOffsetMs": 0, "p95Ms": 0,
+                "shareOver300ms": 1.0, "stretches": [], "firstStretchS": None}
+    res = np.array([w["start"] - w["score_s"] for w in lw], dtype=float)
+    fz = np.array([forced(w) for w in lw], dtype=bool)
     typical = float(np.median(res[~fz])) if (~fz).any() else 0.0
     # a word the aligner can't place with confidence counts as off too: it's usually a garbled
     # word (v0.30: Steady Steps' last "stomp"s, which the check had left out). Letter names ("E,
@@ -770,6 +776,34 @@ def join(work: Path, pid: str, spec: list[dict], abcmap: dict, phrases: list) ->
     return r
 
 
+VOICE_SHARE = 0.6      # the voice asked for must be at least this share of the classifier's scores
+
+
+def voice(folder: Path, wav: Path | None = None, ranges: list | None = None, cache: str = "voice.json") -> dict | None:
+    """The voice a take is sung in, against the one its style asks for (v0.58, voice.py):
+    {"asked": "female", "female": 0.97, "male": 0.03}, kept in folder/voice.json. None when the
+    style names neither (Level 0's songs) or the classifier can't run: the take is judged without it.
+    A duet's take (v0.58) is scored only where its voice sings: `wav` its aligned vocal, `ranges`
+    those seconds, kept in `cache`."""
+    job = folder / "job.json"
+    style = json.loads(job.read_text()).get("style", "").lower() if job.exists() else ""
+    asked = "female" if re.search(r"\b(female|woman)\b", style) else "male" if re.search(r"\b(male|man)\b", style) else None
+    if asked is None:
+        return None
+    f = folder / cache
+    if not f.exists():
+        with tempfile.TemporaryDirectory() as tmp:
+            of = Path(tmp) / "v.json"
+            done = subprocess.run([str(ENGINE_PY), str(HERE / "voice.py"), str(wav or folder / "vocals.flac"), str(of), *VOICE_MODEL,
+                                   *([json.dumps(ranges)] if ranges else [])],
+                                  capture_output=True, text=True, env={**__import__("os").environ, "HF_HOME": str(HF_HOME)})
+            if done.returncode != 0:
+                print(f"  voice check failed on {folder.name}: {(done.stderr or '').strip().splitlines()[-1:]}", flush=True)
+                return None
+            f.write_text(of.read_text())
+    return {"asked": asked, **json.loads(f.read_text())}
+
+
 def label(r: dict) -> str:
     """How media.json names the vocal's take: "<take> (<mode>)", or each part of a joined one."""
     if r.get("parts"):
@@ -789,7 +823,11 @@ def verdict(r) -> dict:
     # failed fast songs for sub-second slips (v0.23); shorter ones are flagged for the listen
     long_mel = [x for x in r["melodyStretches"] if span_s(x) >= PASS["stretchS"]]
     early_words = [x for x in w["stretches"] if stretch_times(x)[0] < r["songStartS"] + 15]
-    early = any(span_s(x) >= PASS["stretchS"] for x in early_words)
+    # a short stretch in the first 15 s fails too when many words are off (over 25%): Flower Waltz
+    # passed at 36% off with a 0.6 s stretch at 5 s, and the parent heard "misaligned vocals at the
+    # beginning" (Dec 4, 2026)
+    early = (any(span_s(x) >= PASS["stretchS"] for x in early_words)
+             or bool(early_words and w["shareOver300ms"] > PASS["wordsOffEarly"]))
     # words off the staff on the song's last word, however short: the ending is what's heard last
     # (Middle C Stomp, Oct 7, 2026: "great until the last 3 words", a stretch the rule only flagged)
     end = r.get("lastWordS") is not None and any(abs(stretch_times(x)[1] - r["lastWordS"]) < 0.05 for x in w["stretches"])
@@ -814,12 +852,13 @@ def verdict(r) -> dict:
         "bleed": bool(r["bleed"]["db"] <= PASS["bleedDb"]),
         "octave": not [j for j in r.get("octaveJumps", []) if j["seconds"] >= PASS["octaveHeldS"]],
         "inSong": song is None or (song["share"] >= PASS["heardFail"] and not too_many),
+        "voice": not r.get("voice") or r["voice"].get(r["voice"]["asked"], 0) >= VOICE_SHARE,
     }
     reasons, flags = [], []
     if not checks["timing"]:
         reasons.append(f"a phrase sits {worst:.0f} ms off the beat")
     if not checks["pitch"]:
-        reasons.append(f"notes on pitch {r['pitch']['share']:.0%} (needs 90%)")
+        reasons.append(f"notes on pitch {r['pitch']['share'] or 0:.0%} (needs 90%)")
     if not checks["firstWord"]:
         reasons.append("the first word isn't sung")
     if not checks["words"]:
@@ -841,6 +880,11 @@ def verdict(r) -> dict:
         reasons.append("the sung melody doesn't match the notes at " + "; ".join(long_mel))
     elif r["melodyStretches"]:
         flags.append("a short melody slip at " + "; ".join(r["melodyStretches"]))
+    if not checks["voice"]:
+        v = r["voice"]
+        other = "male" if v["asked"] == "female" else "female"
+        reasons.append(f"sung in a {'man' if other == 'male' else 'woman'}'s voice ({v.get(other, 0):.0%} {other}), "
+                       f"not the {'woman' if v['asked'] == 'female' else 'man'}'s voice its style asks for")
     if not checks["tuning"]:
         reasons.append(f"tuned {r['tuningCents']:+} cents from A440")
     if not checks["bleed"]:

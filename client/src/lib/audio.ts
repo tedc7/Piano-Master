@@ -22,6 +22,9 @@ const sampleUrl = (m: number) => `audio/piano/${SAMPLE_NAMES[m % 12]}${Math.floo
 
 export class AudioEngine {
   ctx: AudioContext | null = null;
+  private stale = false;
+  private listening = false;
+  private stateListeners = new Set<(state: string, rebuilt: boolean) => void>();
   private master!: GainNode;
   private vocalBus!: GainNode;
   private backingBus!: GainNode;
@@ -42,15 +45,43 @@ export class AudioEngine {
   private playing: Playing[] = [];
   mix = { vocals: true, backing: true, backingVolume: 2 };
 
-  /** Create or resume the audio context; call from a tap (iPadOS starts it suspended). */
+  /** Create or resume the audio context (iPadOS starts it suspended). A context that stopped is
+   *  replaced only in a tap (`unlock`, the app's own listener, runs before any button's): a new
+   *  context made outside one stays silent on iPadOS, and the lesson voice calls this on its own
+   *  between cards (Dec 4, 2026). */
   async ensure(): Promise<AudioContext> {
     const ctx = this.create();
     if (ctx.state !== "running") await ctx.resume();
     return ctx;
   }
 
-  /** Start the context from a tap anywhere (the app's own listener), without waiting for it. */
+  /** The song clock saw the context's time stand still while it should run: replace it at the next tap. */
+  markStale(): void { this.stale = true; }
+
+  /** Listen for the context's state ("running", "suspended", "interrupted", "closed") and for a new context. */
+  onStateChange(fn: (state: string, rebuilt: boolean) => void): void { this.stateListeners.add(fn); }
+
+  /** A new context in place of one that stopped: the buses again; decoded sounds are kept (an
+   *  AudioBuffer plays in any context); whatever was sounding is dropped. */
+  private rebuild(): void {
+    const old = this.ctx;
+    this.ctx = null;
+    this.stale = false;
+    this.playing = [];
+    this.voices = [];
+    this.selfNotes = [];
+    if (old) old.close().catch(() => {});
+    this.create();
+    for (const fn of this.stateListeners) fn(this.ctx!.state, true);
+  }
+
+  /** Start the context from a tap anywhere (the app's own listener, in the capture phase, so before
+   *  the tapped button's own handler), without waiting for it. A context that stopped while a song
+   *  played (`markStale`), or that iPadOS left "interrupted" (the audio route changed: a USB piano
+   *  switched on or plugged in, a call, another app), is replaced with a new one first,
+   *  synchronously, so the tap still counts for starting it (v0.58). */
   unlock(): void {
+    if (this.ctx && (this.stale || (this.ctx.state as string) === "interrupted")) this.rebuild();
     const ctx = this.create();
     if (ctx.state !== "running") ctx.resume().catch(() => {});
   }
@@ -71,10 +102,14 @@ export class AudioEngine {
       this.pianoBus = this.bus(0.8);
       this.speechBus = this.bus(1);
       this.applyMix();
-      // after a lock or app switch iPadOS marks the context "interrupted"; resume on return
-      document.addEventListener("visibilitychange", () => {
-        if (!document.hidden && this.ctx && this.ctx.state !== "running") void this.ctx.resume();
-      });
+      ctx.onstatechange = () => { for (const fn of this.stateListeners) fn(ctx.state, false); };
+      if (!this.listening) {
+        this.listening = true;
+        // after a lock or app switch iPadOS marks the context "interrupted"; resume on return
+        document.addEventListener("visibilitychange", () => {
+          if (!document.hidden && this.ctx && this.ctx.state !== "running") void this.ctx.resume();
+        });
+      }
     }
     return this.ctx;
   }

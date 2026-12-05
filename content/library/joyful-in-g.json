@@ -1,0 +1,1480 @@
+{
+ "barNotes": {
+  "1": 7,
+  "2": 6,
+  "3": 7,
+  "4": 5,
+  "5": 7,
+  "6": 6,
+  "7": 7,
+  "8": 8
+ },
+ "beyondMap": [],
+ "composer": "Ludwig van Beethoven",
+ "contentVersion": "lib-a9649b4873",
+ "display": {
+  "fingers": null,
+  "letters": null
+ },
+ "featuredSkills": [
+  "level-1.transposing",
+  "level-1.bass-g"
+ ],
+ "fingeringSource": "mixed",
+ "genre": "classical",
+ "hands": "RL",
+ "id": "joyful-in-g",
+ "info": {
+  "backing": {
+   "leadMs": {
+    "Cello (roots)": 58,
+    "Strings pad": 104
+   },
+   "parts": [
+    {
+     "name": "Strings pad",
+     "notes": 31,
+     "program": 48
+    },
+    {
+     "name": "Cello (roots)",
+     "notes": 16,
+     "program": 42
+    }
+   ],
+   "style": "pad",
+   "timing": {
+    "pass": false,
+    "worstPartMedianMs": 58.0
+   }
+  },
+  "checks": {
+   "bleedDb": -39.5,
+   "firstWordSung": true,
+   "flags": [
+    "words off the staff at of (10.2 s) .. love; (10.8 s)"
+   ],
+   "grid100": {
+    "median_ms": 10.2,
+    "p95_ms": 99.9,
+    "share_over_50ms": 0.143,
+    "windows": 35
+   },
+   "grid50": {
+    "median_ms": 42.1,
+    "p95_ms": 184.1,
+    "share_over_50ms": 0.382,
+    "windows": 34
+   },
+   "heard": "Oh, joyful, joyful, we adore Thee, God of glory, Lord of love, hearts unfold like flows before Thee, Harkening to the sun above.",
+   "melodyStretches": [],
+   "notesOnPitch": 0.933,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -1.5,
+   "voice": {
+    "asked": "female",
+    "female": 0.999,
+    "male": 0.001
+   },
+   "wordStretches": [
+    "of (10.2 s) .. love; (10.8 s)"
+   ],
+   "wordsHeard": 0.968,
+   "wordsOff": 0.182,
+   "worstPhraseMs": 39.0
+  },
+  "engine": "YuE2 vocal + FluidSynth backing (pad, MuseScore General)",
+  "hands": "RL",
+  "level": "Level 1",
+  "license": {
+   "composition": "public-domain",
+   "edition": "original (our own arrangement)",
+   "evidence": "Beethoven (1770-1827), Symphony No. 9 (1824); words Henry van Dyke (1907); public domain"
+  },
+  "lyrics": "1. Joyful, joyful, we adore Thee, God of glory, Lord of love; hearts unfold like flow'rs before Thee, op'ning to the sun above.",
+  "notes": [
+   "Curriculum song (Level 1, level-1.transposing). Ode to Joy, Ludwig van Beethoven (1824); words Henry van Dyke (1907); public domain. Our own arrangement. The Level 0 tune moved to G position, with the left hand's I and V7 chords in G."
+  ],
+  "songTitle": "Joyful, Joyful",
+  "source": {
+   "site": "Piano-Master",
+   "url": "https://github.com/tedc7/Piano-Master/blob/main/content/pieces/joyful-in-g.yaml"
+  },
+  "sourceIds": [],
+  "tempoSource": "as the Level 0 arrangement: 100 a minute",
+  "version": "In G (Level 1)"
+ },
+ "keyboardSize": 61,
+ "kind": "song",
+ "level": "Level 1",
+ "mapPoint": 850,
+ "media": {
+  "bpm": 100.0,
+  "check": {
+   "bleedDb": -39.5,
+   "firstWordSung": true,
+   "flags": [
+    "words off the staff at of (10.2 s) .. love; (10.8 s)"
+   ],
+   "grid100": {
+    "median_ms": 10.2,
+    "p95_ms": 99.9,
+    "share_over_50ms": 0.143,
+    "windows": 35
+   },
+   "grid50": {
+    "median_ms": 42.1,
+    "p95_ms": 184.1,
+    "share_over_50ms": 0.382,
+    "windows": 34
+   },
+   "heard": "Oh, joyful, joyful, we adore Thee, God of glory, Lord of love, hearts unfold like flows before Thee, Harkening to the sun above.",
+   "melodyStretches": [],
+   "notesOnPitch": 0.933,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -1.5,
+   "voice": {
+    "asked": "female",
+    "female": 0.999,
+    "male": 0.001
+   },
+   "wordStretches": [
+    "of (10.2 s) .. love; (10.8 s)"
+   ],
+   "wordsHeard": 0.968,
+   "wordsOff": 0.182,
+   "worstPhraseMs": 39.0
+  },
+  "engine": "YuE2 vocal + FluidSynth backing (pad, MuseScore General)",
+  "padBeats": 4.0,
+  "presets": {
+   "100": {
+    "accompaniment": {
+     "bytes": 497280,
+     "url": "/api/library/media/joyful-in-g/accompaniment_100.mp3"
+    },
+    "ratio": 1.0,
+    "vocals": {
+     "bytes": 459360,
+     "url": "/api/library/media/joyful-in-g/vocals_100.mp3"
+    }
+   },
+   "50": {
+    "accompaniment": {
+     "bytes": 929280,
+     "url": "/api/library/media/joyful-in-g/accompaniment_50.mp3"
+    },
+    "ratio": 0.5,
+    "vocals": {
+     "bytes": 917280,
+     "url": "/api/library/media/joyful-in-g/vocals_50.mp3"
+    }
+   },
+   "75": {
+    "accompaniment": {
+     "bytes": 641280,
+     "url": "/api/library/media/joyful-in-g/accompaniment_75.mp3"
+    },
+    "ratio": 0.75,
+    "vocals": {
+     "bytes": 612000,
+     "url": "/api/library/media/joyful-in-g/vocals_75.mp3"
+    }
+   },
+   "90": {
+    "accompaniment": {
+     "bytes": 545280,
+     "url": "/api/library/media/joyful-in-g/accompaniment_90.mp3"
+    },
+    "ratio": 0.9,
+    "vocals": {
+     "bytes": 510240,
+     "url": "/api/library/media/joyful-in-g/vocals_90.mp3"
+    }
+   }
+  },
+  "take": "joyful-in-g-s15 (dtw)"
+ },
+ "notation": {
+  "chordSymbols": [
+   {
+    "beat": 0.0,
+    "symbol": "G"
+   },
+   {
+    "beat": 4.0,
+    "symbol": "D7"
+   },
+   {
+    "beat": 8.0,
+    "symbol": "G"
+   },
+   {
+    "beat": 12.0,
+    "symbol": "D7"
+   },
+   {
+    "beat": 16.0,
+    "symbol": "G"
+   },
+   {
+    "beat": 20.0,
+    "symbol": "D7"
+   },
+   {
+    "beat": 24.0,
+    "symbol": "G"
+   },
+   {
+    "beat": 28.0,
+    "symbol": "D7"
+   },
+   {
+    "beat": 30.0,
+    "symbol": "G"
+   }
+  ],
+  "graces": [],
+  "header": {
+   "barLength": 4.0,
+   "keySig": 0,
+   "pickupBeats": 0.0,
+   "range": [
+    43,
+    74
+   ],
+   "staves": [
+    "treble",
+    "bass"
+   ],
+   "tempo": 100,
+   "timeSig": "4/4"
+  },
+  "length": 32.0,
+  "lyrics": [
+   {
+    "note": 0,
+    "syllabic": "begin",
+    "text": "Joy",
+    "verse": 1
+   },
+   {
+    "note": 4,
+    "syllabic": "end",
+    "text": "ful,",
+    "verse": 1
+   },
+   {
+    "note": 5,
+    "syllabic": "begin",
+    "text": "joy",
+    "verse": 1
+   },
+   {
+    "note": 6,
+    "syllabic": "end",
+    "text": "ful,",
+    "verse": 1
+   },
+   {
+    "note": 7,
+    "syllabic": "single",
+    "text": "we",
+    "verse": 1
+   },
+   {
+    "note": 10,
+    "syllabic": "begin",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 11,
+    "syllabic": "end",
+    "text": "dore",
+    "verse": 1
+   },
+   {
+    "note": 12,
+    "syllabic": "single",
+    "text": "Thee,",
+    "verse": 1
+   },
+   {
+    "note": 13,
+    "syllabic": "single",
+    "text": "God",
+    "verse": 1
+   },
+   {
+    "note": 17,
+    "syllabic": "single",
+    "text": "of",
+    "verse": 1
+   },
+   {
+    "note": 18,
+    "syllabic": "begin",
+    "text": "glo",
+    "verse": 1
+   },
+   {
+    "note": 19,
+    "syllabic": "end",
+    "text": "ry,",
+    "verse": 1
+   },
+   {
+    "note": 20,
+    "syllabic": "single",
+    "text": "Lord",
+    "verse": 1
+   },
+   {
+    "note": 23,
+    "syllabic": "single",
+    "text": "of",
+    "verse": 1
+   },
+   {
+    "note": 24,
+    "syllabic": "single",
+    "text": "love;",
+    "verse": 1
+   },
+   {
+    "note": 25,
+    "syllabic": "single",
+    "text": "hearts",
+    "verse": 1
+   },
+   {
+    "note": 29,
+    "syllabic": "begin",
+    "text": "un",
+    "verse": 1
+   },
+   {
+    "note": 30,
+    "syllabic": "end",
+    "text": "fold",
+    "verse": 1
+   },
+   {
+    "note": 31,
+    "syllabic": "single",
+    "text": "like",
+    "verse": 1
+   },
+   {
+    "note": 32,
+    "syllabic": "single",
+    "text": "flow'rs",
+    "verse": 1
+   },
+   {
+    "note": 35,
+    "syllabic": "begin",
+    "text": "be",
+    "verse": 1
+   },
+   {
+    "note": 36,
+    "syllabic": "end",
+    "text": "fore",
+    "verse": 1
+   },
+   {
+    "note": 37,
+    "syllabic": "single",
+    "text": "Thee,",
+    "verse": 1
+   },
+   {
+    "note": 38,
+    "syllabic": "begin",
+    "text": "op'",
+    "verse": 1
+   },
+   {
+    "note": 42,
+    "syllabic": "end",
+    "text": "ning",
+    "verse": 1
+   },
+   {
+    "note": 43,
+    "syllabic": "single",
+    "text": "to",
+    "verse": 1
+   },
+   {
+    "note": 44,
+    "syllabic": "single",
+    "text": "the",
+    "verse": 1
+   },
+   {
+    "note": 45,
+    "syllabic": "single",
+    "text": "sun",
+    "verse": 1
+   },
+   {
+    "note": 48,
+    "syllabic": "begin",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 49,
+    "syllabic": "end",
+    "text": "bove.",
+    "verse": 1
+   }
+  ],
+  "measures": [
+   {
+    "duration": 4.0,
+    "number": 1,
+    "start": 0.0
+   },
+   {
+    "duration": 4.0,
+    "number": 2,
+    "start": 4.0
+   },
+   {
+    "duration": 4.0,
+    "number": 3,
+    "start": 8.0
+   },
+   {
+    "duration": 4.0,
+    "number": 4,
+    "start": 12.0
+   },
+   {
+    "duration": 4.0,
+    "number": 5,
+    "start": 16.0
+   },
+   {
+    "duration": 4.0,
+    "number": 6,
+    "start": 20.0
+   },
+   {
+    "duration": 4.0,
+    "number": 7,
+    "start": 24.0
+   },
+   {
+    "duration": 4.0,
+    "number": 8,
+    "start": 28.0
+   }
+  ],
+  "notes": [
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "fingerWritten": true,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 3,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 47,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 1.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 2.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 3.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 4.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 2,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 4.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 4.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 5.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 6.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 7.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 3,
+    "hand": "L",
+    "pitch": 47,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 9.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 10.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 11.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 2,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 13.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 14.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 16.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 16.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 3,
+    "hand": "L",
+    "pitch": 47,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 16.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 16.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 17.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 18.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 19.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 2,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 21.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 22.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 23.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 24.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 24.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 3,
+    "hand": "L",
+    "pitch": 47,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 24.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 24.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 25.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 26.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 27.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 28.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 2,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 28.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 28.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 29.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 30.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 30.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 3,
+    "hand": "L",
+    "pitch": 47,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 30.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 30.0,
+    "voice": 1
+   }
+  ],
+  "phrases": [
+   0.0,
+   8.0,
+   16.0,
+   24.0
+  ],
+  "playbackOrder": [
+   {
+    "measure": 0,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 1,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 2,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 3,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 4,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 5,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 6,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 7,
+    "pass": 1,
+    "verse": 1
+   }
+  ],
+  "units": "start and duration are in quarter notes, in the written score"
+ },
+ "requiredSkills": [
+  "prep-a.sitting",
+  "prep-a.half-note",
+  "prep-a.hands-take-turns",
+  "prep-a.whole-note",
+  "prep-a.middle-c",
+  "prep-a.treble-g",
+  "prep-a.two-notes-together",
+  "prep-a.hands-at-once",
+  "prep-a.d-e-f",
+  "prep-a.bass-d",
+  "prep-a.bass-c",
+  "level-1.treble-a-b",
+  "level-1.treble-spaces",
+  "level-1.treble-d",
+  "level-1.seconds",
+  "level-1.c-chord",
+  "level-1.bass-g",
+  "level-1.transposing"
+ ],
+ "skillId": "level-1.transposing",
+ "skillMeasures": {
+  "level-1.bass-g": [
+   1,
+   3,
+   5,
+   7,
+   8
+  ],
+  "level-1.c-chord": [
+   1,
+   3,
+   5,
+   7,
+   8
+  ],
+  "level-1.seconds": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "level-1.transposing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "level-1.treble-a-b": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "level-1.treble-d": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "level-1.treble-spaces": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "prep-a.bass-c": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "prep-a.bass-d": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.d-e-f": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.half-note": [
+   4,
+   8
+  ],
+  "prep-a.hands-at-once": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.hands-take-turns": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.middle-c": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.sitting": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.treble-g": [
+   3,
+   7,
+   8
+  ],
+  "prep-a.two-notes-together": [
+   1,
+   3,
+   5,
+   7,
+   8
+  ],
+  "prep-a.whole-note": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "song": "joyful-joyful",
+ "songTitle": "Joyful, Joyful",
+ "title": "Joyful, Joyful (in G)",
+ "version": "In G (Level 1)"
+}

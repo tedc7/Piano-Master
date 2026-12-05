@@ -1,0 +1,30 @@
+# Curriculum song (Level 1, level-1.damper-pedal). Original music and words for this app.
+title: "Starlight Waltz"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/starlight-waltz.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+pedal: [[1, 2], [3, 3], [4, 6], [7, 7], [8, 8]]
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:Starlight Waltz
+  M:3/4
+  L:1/4
+  Q:1/4=88
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] (!3!E2 G | G2 E | F2 D | E3) | (E2 G | G2 E | F E D | C3) |]
+  w: Star-light shin-ing o-ver me, waltz-ing soft-ly through the night sky.
+  [V:LH] !5!C,3 | C,3 | G,3 | C,3 | C,3 | C,3 | G,3 | C,3 |]

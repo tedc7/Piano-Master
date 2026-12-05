@@ -1,0 +1,29 @@
+# Curriculum song (Level 1, level-1.fifths). Original music and words for this app.
+title: "Open Fifths"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/open-fifths.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:Open Fifths
+  M:3/4
+  L:1/4
+  Q:1/4=96
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] (!3!E F G | G2 E | F E D | E3) | (E F G | A2 G | F E D | C3) |]
+  w: Low notes hum soft-ly while the tune sings, C and G ring-ing like a deep bell.
+  [V:LH] !5!!1![C,G,]3 | [C,G,]3 | [C,G,]3 | [C,G,]3 | [C,G,]3 | [C,G,]3 | [C,G,]3 | [C,G,]3 |]

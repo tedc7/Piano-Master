@@ -42,6 +42,11 @@ FAKE_MIDI = """
   const inputs = new Map([["1", mk("1", "MIDIWeb Out / 5of12")], ["2", mk("2", "Network Session 1")], ["3", mk("3", "Test Piano")]]);
   const access = { inputs, outputs: new Map(), onstatechange: null, sysexEnabled: false };
   navigator.requestMIDIAccess = () => Promise.resolve(access);
+  // unplugging and plugging the piano back in (v0.58)
+  window.__midiPlug = (name, on) => {
+    for (const i of inputs.values()) if (i.name === name) i.state = on ? "connected" : "disconnected";
+    if (access.onstatechange) access.onstatechange({});
+  };
   window.__midiSend = (bytes, name = "Test Piano") => {
     for (const i of inputs.values()) {
       if (i.name === name && i.onmidimessage) i.onmidimessage({ data: new Uint8Array(bytes), timeStamp: performance.now() });
@@ -674,9 +679,14 @@ def main():
         want = max(0, min(most, x + 46 - w / 2))
         check(abs(left - want) <= 2, f"journey: opens centred on the next skill to learn, {name} (scrolled {left}, want {want:.0f})")
         states = page.evaluate("[...document.querySelectorAll('.map .bubble')].map(b => [...b.classList].find(c => ['locked', 'open', 'current', 'passed', 'mastered'].includes(c)))")
-        check(states.count("passed") == 1 and states.count("open") == 2 and states.count("locked") == len(states) - 3 and len(states) == 47,
+        check(states.count("passed") == 1 and states.count("open") == 2 and states.count("locked") == len(states) - 3
+              and len(states) == len(skillmap),
               f"journey: the first skill passed, its two branches ready to learn, the rest locked ({states})")
-        check(page.locator(".map .unit", has_text="Unit 9").count() == 2, "journey: each bubble shows its unit")
+        # each bubble shows its unit: Unit 9 has 2 skills at Level 0 and 3 at Level 1 (v0.58)
+        nine = sum(1 for s in skillmap if s.get("unit", "").startswith("Unit 9 "))
+        check(page.locator(".map .unit", has_text="Unit 9").count() == nine, "journey: each bubble shows its unit")
+        levels = page.locator(".map .chapter").all_inner_texts()
+        check(levels == sorted({s["level"] for s in skillmap}), f"journey: each level's name before its first column ({levels})")
         page.screenshot(path=str(OUT / "nav-journey.png"))
         check(page.locator(".bulb").count() == 0, "journey: one bubble per skill, no separate lightbulb (v0.29)")
         page.locator(".bubble.locked").first.click()
@@ -817,8 +827,9 @@ def main():
         check(page.locator(".trophy .total b").inner_text() == "5" and "Five-star songs" in page.locator(".trophy .fresh").inner_text(),
               "rewards: the trophy case shows the collection and the new medal")
         units = page.locator(".trophy .group:not(.level)").count()
-        check(units == 9 and "1 of 6 passed" in page.locator(".trophy .group", has_text="Getting Started").inner_text(),
-              f"rewards: each Level 0 unit shows how far through it the student is ({units} units)")
+        want = len({(s["level"], s.get("unit")) for s in skillmap if s.get("unit")})
+        check(units == want and "1 of 6 passed" in page.locator(".trophy .group", has_text="Getting Started").inner_text(),
+              f"rewards: each unit of each level shows how far through it the student is ({units} units)")
         page.wait_for_timeout(300)
         check(page.locator(".tab .new").count() == 0, "rewards: opening My Progress marks the new medals seen")
         page.screenshot(path=str(OUT / "nav-progress.png"))
@@ -1035,6 +1046,53 @@ def main():
             check(not lay["p"], f"{piece['id']}: staff renders with no problems ({lay['w']}x{lay['h']} px, {lay['ms']:.0f} ms)")
             check(lay["els"] == lay["n"], f"{piece['id']}: every note has a note-head element ({lay['els']}/{lay['n']})")
             page.screenshot(path=str(OUT / f"play-{piece['id']}.png"))
+
+        # Level 1's marks (v0.58): the pedal and the words of expression are drawn, and staccato,
+        # accents and slurs reach the staff from the song's file
+        have = {e["id"] for e in index["pieces"]}
+        for pid, what in (("bells-in-the-valley", "pedal"), ("shepherd-evening", "mark"), ("paper-boats", "slurs"),
+                          ("popcorn-pops", "staccato"), ("stomping-dinosaur", "accent")):
+            if pid not in have:
+                continue
+            open_piece(page, pid)
+            got = page.evaluate("""() => ({ pedal: document.querySelectorAll('.strip svg text.pedal').length,
+                mark: [...document.querySelectorAll('.strip svg text.mark')].map(t => t.textContent),
+                slurs: (__pm.player.piece.notation.slurs || []).length,
+                staccato: __pm.tl.notes.filter(n => n.staccato).length, accent: __pm.tl.notes.filter(n => n.accent).length,
+                p: __pm.layout.problems })""")
+            ok = bool(got[what]) and not got["p"]
+            check(ok, f"level 1 marks: {pid} draws its {what} ({got[what]}, problems {got['p'][:2]})")
+
+        # v0.58: iPadOS stopping the audio mid-song froze the Play screen with the button on Pause.
+        # The watchdog pauses and says so, and the next tap starts a new audio context
+        open_piece(page, "hot-cross-buns")
+        page.locator(".modes button").nth(1).click()
+        page.wait_for_function("__pm.player.state === 'playing'", timeout=10000)
+        page.evaluate("window.__oldCtx = __pm.audio.ctx; __pm.audio.ctx.suspend()")
+        page.wait_for_function("__pm.player.state === 'paused'", timeout=5000)
+        stop = page.locator(".message.stop-notice")
+        check(stop.count() == 1 and "sound stopped" in stop.inner_text(),
+              "audio stopped: the song pauses by itself and says why")
+        page.locator(".modes button").nth(1).click()
+        page.wait_for_function("__pm.player.state === 'playing'", timeout=10000)
+        b1 = page.evaluate("__pm.player.displayBeat")
+        page.wait_for_timeout(800)
+        st = page.evaluate("({ fresh: __pm.audio.ctx !== window.__oldCtx, state: __pm.audio.ctx.state, beat: __pm.player.displayBeat })")
+        check(st["fresh"] and st["state"] == "running" and st["beat"] > b1 + 0.5 and stop.count() == 0,
+              f"audio stopped: the next tap starts a new audio context and the song moves on ({b1:.2f} -> {st})")
+        page.locator(".modes button").nth(1).click()
+        # the MIDI piano disconnecting mid-play pauses it, with a notice until it's back
+        open_piece(page, "hot-cross-buns")
+        page.locator(".modes button").nth(0).click()
+        page.wait_for_function("__pm.player.running", timeout=10000)
+        page.evaluate("__midiPlug('Test Piano', false)")
+        page.wait_for_function("__pm.player.state === 'paused'", timeout=3000)
+        check("piano disconnected" in page.locator(".message.stop-notice").inner_text(),
+              "piano unplugged: play pauses, with a notice to check the piano")
+        page.evaluate("__midiPlug('Test Piano', true)")
+        page.wait_for_timeout(300)
+        check(page.locator(".message.stop-notice").count() == 0 and page.get_by_text("Test Piano").count() > 0,
+              "piano plugged back in: the notice goes")
 
         # 2b. notation features on a test-only piece, and the idle view of a dense first bar
         for pid, abc, hands in (("test-notation", NOTATION_ABC, "RL"), ("test-wide", WIDE_ABC, "R")):

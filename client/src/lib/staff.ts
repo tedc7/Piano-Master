@@ -1,7 +1,7 @@
 // The moving staff: the whole piece in playback order rendered once by VexFlow into one wide SVG
 // (arch §3; tested at 60 fps with glides on the iPad A16). Ported from the sync probe.
 import {
-  Accidental, Articulation, Beam, Dot, Formatter, FretHandFinger, GraceNote, GraceNoteGroup, Modifier, Renderer, Stave,
+  Accidental, Articulation, Beam, Curve, Dot, Formatter, FretHandFinger, GraceNote, GraceNoteGroup, Modifier, Renderer, Stave,
   StaveConnector, StaveNote, StaveTie, Tuplet, Voice, type RenderContext, type Tickable,
 } from "vexflow/bravura";
 import type { Grace, Notation, Piece, Spelled } from "./types";
@@ -115,11 +115,14 @@ interface MeasureDraw {
 }
 
 /** The helpers drawn on the staff: finger numbers above (right hand) or below (left hand) the heads,
- *  and letter names under them; `blackKeys` names the black keys too (C♯, B♭). */
-export interface Helpers { fingers: boolean; letters: boolean; blackKeys?: boolean }
+ *  and letter names under them; `blackKeys` names the black keys too (C♯, B♭). `writtenFingers`
+ *  (v0.58, Level 1 and up by default): only the finger numbers the song's file writes, such as a
+ *  hand's first finger in a new position, not the generated ones on every note. */
+export interface Helpers { fingers: boolean; letters: boolean; blackKeys?: boolean; writtenFingers?: boolean }
 
 /** A song's helpers (v0.29): the parent's choice for the song (Song and settings, for every child),
- *  or by default finger numbers in Level 0 songs and drills, and letter names where the song's file
+ *  or by default finger numbers in Level 0 songs and drills (from Level 1, v0.58, only the ones the
+ *  song's file writes), and letter names where the song's file
  *  asks for them (the pre-staff songs, Level 0 Units 1 to 3). By default black keys have no letter
  *  (the early units teach them by their groups, and their names come with sharps and flats); when
  *  the parent switches letter names on for a song, its black keys are named too, so the switch
@@ -127,8 +130,10 @@ export interface Helpers { fingers: boolean; letters: boolean; blackKeys?: boole
  *  names off, since by default it would have none to show. */
 export function helpersFor(p: Piece): Helpers {
   const whiteKeys = p.notation.notes.some((n) => !n.spelled.alter);
+  const levelZero = !p.level || p.level === "Level 0";
   return {
-    fingers: p.display?.fingers ?? (!p.level || p.level === "Level 0"),
+    fingers: p.display?.fingers ?? levelZero,
+    writtenFingers: p.display?.fingers == null && !levelZero,      // null: the parent made no choice
     letters: p.display?.letters ?? (!!p.notation.header.letters && whiteKeys),
     blackKeys: p.display?.letters === true,
   };
@@ -259,8 +264,12 @@ export function renderStaff(host: HTMLElement, tl: Timeline, nota: Notation, box
                 n.addModifier(group, 0);
               }
               if (keys.some((x) => x.fermata)) n.addModifier(new Articulation("a@a").setPosition(dir < 0 ? 4 : 3), 0);
+              // staccato dots and accents (v0.58) on the note-head side, away from the stem
+              const headSide = n.getStemDirection() > 0 ? Modifier.Position.BELOW : Modifier.Position.ABOVE;
+              if (keys.some((x) => x.staccato)) n.addModifier(new Articulation("a.").setPosition(headSide), 0);
+              if (keys.some((x) => x.accent)) n.addModifier(new Articulation("a>").setPosition(headSide), 0);
               keys.forEach((x, ki) => {
-                if (x.finger && show.fingers) {
+                if (x.finger && (show.fingers || (show.writtenFingers && x.fingerWritten))) {
                   const f = new FretHandFinger(String(x.finger));
                   f.setPosition(x.hand === "L" ? Modifier.Position.BELOW : Modifier.Position.ABOVE);
                   n.addModifier(f, ki);
@@ -381,6 +390,17 @@ export function renderStaff(host: HTMLElement, tl: Timeline, nota: Notation, box
     }
     prevOf.set(k, n);
   }
+  // slurs (v0.58): from each time the first note is played to the next time its last note is
+  for (const sl of nota.slurs ?? []) {
+    for (const a of tl.notes) {
+      if (a.index !== sl.from || a.tieContinuation || !vfFirst[a.id]) continue;
+      const b = tl.notes.find((y) => y.index === sl.to && y.beat > a.beat + 1e-6 && vfLast[y.id]);
+      if (!b) continue;
+      try {
+        new Curve(vfFirst[a.id]!, vfLast[b.id]!, { cps: [{ x: 0, y: 12 }, { x: 0, y: 12 }] }).setContext(ctx).draw();
+      } catch (err) { problems.push(`slur: ${(err as Error).message}`); }
+    }
+  }
 
   // beat -> x through the note-head centres
   const pts: [number, number][] = [];
@@ -436,6 +456,42 @@ export function renderStaff(host: HTMLElement, tl: Timeline, nota: Notation, box
         t.setAttribute("font-family", "'Times New Roman', Georgia, serif");
         t.setAttribute("font-style", "italic");
         t.classList.add("dynamic");
+      }
+    }
+  }
+  // words of expression (rit., grow louder) above the upper staff, in italics (v0.58)
+  for (const mk of nota.marks ?? []) {
+    for (const e of tl.entries) {
+      if (mk.beat >= e.m.start - 1e-6 && mk.beat < e.m.start + e.m.duration - 1e-6) {
+        const t = addText(mk.text, xAt(map, e.start + mk.beat - e.m.start), TOP - 40, 15, "bold");
+        t.setAttribute("font-style", "italic");
+        t.setAttribute("text-anchor", "start");
+        t.classList.add("mark");
+      }
+    }
+  }
+  // the damper pedal (v0.58): "Ped." where it goes down, a line while it's held, a tick up where
+  // it comes up, under the lowest staff, each time the bars are played
+  const pedY = grand ? TOP + GAP + 120 : TOP + 168;   // under the lyrics on one staff
+  for (const pd of nota.pedal ?? []) {
+    for (const e of tl.entries) {
+      const from = Math.max(pd.start, e.m.start), to = Math.min(pd.end, e.m.start + e.m.duration);
+      if (to <= from + 1e-6) continue;
+      const x1 = xAt(map, e.start + from - e.m.start), x2 = xAt(map, e.start + to - e.m.start);
+      const down = Math.abs(from - pd.start) < 1e-6, up = Math.abs(to - pd.end) < 1e-6;
+      const line = document.createElementNS(SVG_NS, "path");
+      const startX = down ? x1 + 34 : x1, endX = up ? x2 - 8 : x2;
+      line.setAttribute("d", `M${startX},${pedY - 4} L${endX},${pedY - 4}` + (up ? ` L${endX},${pedY - 16}` : ""));
+      line.setAttribute("stroke", LYRIC_FILL);
+      line.setAttribute("stroke-width", "1.5");
+      line.setAttribute("fill", "none");
+      line.classList.add("pedal");
+      svg.appendChild(line);
+      if (down) {
+        const t = addText("Ped.", x1 + 14, pedY, 15, "bold");
+        t.setAttribute("font-family", "'Times New Roman', Georgia, serif");
+        t.setAttribute("font-style", "italic");
+        t.classList.add("pedal");
       }
     }
   }

@@ -1,0 +1,44 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.seconds, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.seconds
+title: The 2nd
+cards:
+- kind: explain
+  text: 'The distance from one note to another is called an interval. A step is a 2nd: it goes to the next letter,
+    from a line to the next space or a space to the next line. Two keys a 2nd apart played together make a crunchy
+    sound.'
+- kind: show
+  text: 'C to D: a 2nd.'
+  notes: C4 D4
+  fingers:
+  - 1
+  - 2
+  hand: R
+- kind: hear
+  text: 2nds one after the other, then played together.
+  play: C4 D4 E4 F4 [C4,D4]:2
+  tempo: 96
+- kind: try
+  text: Play C and D together with fingers 1 and 2.
+  notes: '[C4,D4] [C4,D4]'
+  fingers:
+  - 1
+  - 1
+  hand: R
+- kind: check
+  questions:
+  - text: A step is called a...
+    choices:
+    - 2nd
+    - 3rd
+    - 5th
+    answer: 2nd
+  - text: Play a 2nd up from E.
+    answer: F4
+  - text: Which sounds crunchy?
+    choices:
+    - The first
+    - The second
+    answer: The first
+    hear: '[C4,D4]:2 r:1 [C4,E4]:2'

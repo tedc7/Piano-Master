@@ -1,0 +1,1218 @@
+{
+ "barNotes": {
+  "1": 5,
+  "2": 6,
+  "3": 5,
+  "4": 4,
+  "5": 5,
+  "6": 6,
+  "7": 5,
+  "8": 3
+ },
+ "beyondMap": [],
+ "composer": "Traditional",
+ "contentVersion": "lib-b90a42c339",
+ "display": {
+  "fingers": null,
+  "letters": null
+ },
+ "featuredSkills": [
+  "level-1.fourths"
+ ],
+ "fingeringSource": "mixed",
+ "genre": "kids",
+ "hands": "RL",
+ "id": "yankee-doodle",
+ "info": {
+  "backing": {
+   "leadMs": {
+    "Glockenspiel": 0,
+    "Pizzicato bass": 48,
+    "Strings, soft pad": 0
+   },
+   "parts": [
+    {
+     "name": "Strings, soft pad",
+     "notes": 33,
+     "program": 48
+    },
+    {
+     "name": "Pizzicato bass",
+     "notes": 16,
+     "program": 45
+    },
+    {
+     "name": "Glockenspiel",
+     "notes": 16,
+     "program": 9
+    }
+   ],
+   "style": "kids",
+   "timing": {
+    "pass": true,
+    "worstPartMedianMs": 6.8
+   }
+  },
+  "checks": {
+   "bleedDb": -27.2,
+   "firstWordSung": true,
+   "flags": [
+    "2 one-letter words (letter names, \"O\") the word check can't place: listen to them"
+   ],
+   "grid100": {
+    "median_ms": 3.9,
+    "p95_ms": 38.2,
+    "share_over_50ms": 0.0,
+    "windows": 33
+   },
+   "grid50": {
+    "median_ms": 13.4,
+    "p95_ms": 47.9,
+    "share_over_50ms": 0.03,
+    "windows": 33
+   },
+   "heard": "Oh, Yankee Doodle went to town, her riding on a pony Stuck a feather in his cap and called it macaroni",
+   "melodyStretches": [],
+   "notesOnPitch": 0.964,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -2.0,
+   "voice": {
+    "asked": "male",
+    "female": 0.002,
+    "male": 0.998
+   },
+   "wordStretches": [],
+   "wordsHeard": 0.987,
+   "wordsOff": 0.0,
+   "worstPhraseMs": 2.7
+  },
+  "engine": "YuE2 vocal + FluidSynth backing (kids, MuseScore General)",
+  "hands": "RL",
+  "level": "Level 1",
+  "license": {
+   "composition": "public-domain",
+   "edition": "original (our own arrangement)",
+   "evidence": "the tune and the 'Yankee Doodle went to town' verse are traditional, sung from the American Revolution on (Wikipedia, Yankee Doodle); public domain"
+  },
+  "lyrics": "1. Yankee Doodle went to town ariding on a pony, stuck a feather in his cap and called it macaroni.",
+  "notes": [
+   "Curriculum song (Level 1, level-1.fourths). Yankee Doodle, an American song of the 1700s; public domain. Our own arrangement. The verse only, in C, with the right hand reaching down to G and B below Middle C; the left hand holds the chords' roots. The melody was written from memory, not checked against a printed score: listen for a wrong note."
+  ],
+  "source": {
+   "site": "Piano-Master",
+   "url": "https://github.com/tedc7/Piano-Master/blob/main/content/pieces/yankee-doodle.yaml"
+  },
+  "sourceIds": [],
+  "tempoSource": "a march: about 112 to 120 a minute when sung"
+ },
+ "keyboardSize": 61,
+ "kind": "song",
+ "level": "Level 1",
+ "mapPoint": 650,
+ "media": {
+  "bpm": 112.0,
+  "check": {
+   "bleedDb": -27.2,
+   "firstWordSung": true,
+   "flags": [
+    "2 one-letter words (letter names, \"O\") the word check can't place: listen to them"
+   ],
+   "grid100": {
+    "median_ms": 3.9,
+    "p95_ms": 38.2,
+    "share_over_50ms": 0.0,
+    "windows": 33
+   },
+   "grid50": {
+    "median_ms": 13.4,
+    "p95_ms": 47.9,
+    "share_over_50ms": 0.03,
+    "windows": 33
+   },
+   "heard": "Oh, Yankee Doodle went to town, her riding on a pony Stuck a feather in his cap and called it macaroni",
+   "melodyStretches": [],
+   "notesOnPitch": 0.964,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -2.0,
+   "voice": {
+    "asked": "male",
+    "female": 0.002,
+    "male": 0.998
+   },
+   "wordStretches": [],
+   "wordsHeard": 0.987,
+   "wordsOff": 0.0,
+   "worstPhraseMs": 2.7
+  },
+  "engine": "YuE2 vocal + FluidSynth backing (kids, MuseScore General)",
+  "padBeats": 4.0,
+  "presets": {
+   "100": {
+    "accompaniment": {
+     "bytes": 477600,
+     "url": "/api/library/media/yankee-doodle/accompaniment_100.mp3"
+    },
+    "ratio": 1.0,
+    "vocals": {
+     "bytes": 426240,
+     "url": "/api/library/media/yankee-doodle/vocals_100.mp3"
+    }
+   },
+   "50": {
+    "accompaniment": {
+     "bytes": 857760,
+     "url": "/api/library/media/yankee-doodle/accompaniment_50.mp3"
+    },
+    "ratio": 0.5,
+    "vocals": {
+     "bytes": 851520,
+     "url": "/api/library/media/yankee-doodle/vocals_50.mp3"
+    }
+   },
+   "75": {
+    "accompaniment": {
+     "bytes": 604320,
+     "url": "/api/library/media/yankee-doodle/accompaniment_75.mp3"
+    },
+    "ratio": 0.75,
+    "vocals": {
+     "bytes": 568320,
+     "url": "/api/library/media/yankee-doodle/vocals_75.mp3"
+    }
+   },
+   "90": {
+    "accompaniment": {
+     "bytes": 519840,
+     "url": "/api/library/media/yankee-doodle/accompaniment_90.mp3"
+    },
+    "ratio": 0.9,
+    "vocals": {
+     "bytes": 473760,
+     "url": "/api/library/media/yankee-doodle/vocals_90.mp3"
+    }
+   }
+  },
+  "take": "yankee-doodle-s3 (dtw)"
+ },
+ "notation": {
+  "chordSymbols": [
+   {
+    "beat": 0.0,
+    "symbol": "C"
+   },
+   {
+    "beat": 6.0,
+    "symbol": "G"
+   },
+   {
+    "beat": 8.0,
+    "symbol": "C"
+   },
+   {
+    "beat": 14.0,
+    "symbol": "G"
+   },
+   {
+    "beat": 16.0,
+    "symbol": "C"
+   },
+   {
+    "beat": 20.0,
+    "symbol": "F"
+   },
+   {
+    "beat": 22.0,
+    "symbol": "C"
+   },
+   {
+    "beat": 24.0,
+    "symbol": "G"
+   },
+   {
+    "beat": 28.0,
+    "symbol": "C"
+   }
+  ],
+  "graces": [],
+  "header": {
+   "barLength": 4.0,
+   "keySig": 0,
+   "pickupBeats": 0.0,
+   "range": [
+    48,
+    65
+   ],
+   "staves": [
+    "treble",
+    "bass"
+   ],
+   "tempo": 112,
+   "timeSig": "4/4"
+  },
+  "length": 32.0,
+  "lyrics": [
+   {
+    "note": 0,
+    "syllabic": "begin",
+    "text": "Yan",
+    "verse": 1
+   },
+   {
+    "note": 2,
+    "syllabic": "end",
+    "text": "kee",
+    "verse": 1
+   },
+   {
+    "note": 3,
+    "syllabic": "begin",
+    "text": "Doo",
+    "verse": 1
+   },
+   {
+    "note": 4,
+    "syllabic": "end",
+    "text": "dle",
+    "verse": 1
+   },
+   {
+    "note": 5,
+    "syllabic": "single",
+    "text": "went",
+    "verse": 1
+   },
+   {
+    "note": 7,
+    "syllabic": "single",
+    "text": "to",
+    "verse": 1
+   },
+   {
+    "note": 8,
+    "syllabic": "single",
+    "text": "town",
+    "verse": 1
+   },
+   {
+    "note": 10,
+    "syllabic": "begin",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 11,
+    "syllabic": "middle",
+    "text": "rid",
+    "verse": 1
+   },
+   {
+    "note": 13,
+    "syllabic": "end",
+    "text": "ing",
+    "verse": 1
+   },
+   {
+    "note": 14,
+    "syllabic": "single",
+    "text": "on",
+    "verse": 1
+   },
+   {
+    "note": 15,
+    "syllabic": "single",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 16,
+    "syllabic": "begin",
+    "text": "po",
+    "verse": 1
+   },
+   {
+    "note": 18,
+    "syllabic": "end",
+    "text": "ny,",
+    "verse": 1
+   },
+   {
+    "note": 20,
+    "syllabic": "single",
+    "text": "stuck",
+    "verse": 1
+   },
+   {
+    "note": 22,
+    "syllabic": "single",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 23,
+    "syllabic": "begin",
+    "text": "feath",
+    "verse": 1
+   },
+   {
+    "note": 24,
+    "syllabic": "end",
+    "text": "er",
+    "verse": 1
+   },
+   {
+    "note": 25,
+    "syllabic": "single",
+    "text": "in",
+    "verse": 1
+   },
+   {
+    "note": 27,
+    "syllabic": "single",
+    "text": "his",
+    "verse": 1
+   },
+   {
+    "note": 28,
+    "syllabic": "single",
+    "text": "cap",
+    "verse": 1
+   },
+   {
+    "note": 30,
+    "syllabic": "single",
+    "text": "and",
+    "verse": 1
+   },
+   {
+    "note": 31,
+    "syllabic": "single",
+    "text": "called",
+    "verse": 1
+   },
+   {
+    "note": 33,
+    "syllabic": "single",
+    "text": "it",
+    "verse": 1
+   },
+   {
+    "note": 34,
+    "syllabic": "begin",
+    "text": "ma",
+    "verse": 1
+   },
+   {
+    "note": 35,
+    "syllabic": "middle",
+    "text": "ca",
+    "verse": 1
+   },
+   {
+    "note": 36,
+    "syllabic": "middle",
+    "text": "ro",
+    "verse": 1
+   },
+   {
+    "note": 38,
+    "syllabic": "end",
+    "text": "ni.",
+    "verse": 1
+   }
+  ],
+  "measures": [
+   {
+    "duration": 4.0,
+    "number": 1,
+    "start": 0.0
+   },
+   {
+    "duration": 4.0,
+    "number": 2,
+    "start": 4.0
+   },
+   {
+    "duration": 4.0,
+    "number": 3,
+    "start": 8.0
+   },
+   {
+    "duration": 4.0,
+    "number": 4,
+    "start": 12.0
+   },
+   {
+    "duration": 4.0,
+    "number": 5,
+    "start": 16.0
+   },
+   {
+    "duration": 4.0,
+    "number": 6,
+    "start": 20.0
+   },
+   {
+    "duration": 4.0,
+    "number": 7,
+    "start": 24.0
+   },
+   {
+    "duration": 4.0,
+    "number": 8,
+    "start": 28.0
+   }
+  ],
+  "notes": [
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 1.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 62,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 2.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 3.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 4.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 4.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 5.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 62,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 6.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 6.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 7.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 3,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 9.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 62,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 10.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 11.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 3,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 59,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 14.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 14.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 16.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 3,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 16.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 17.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 62,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 18.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 19.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 65,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "F"
+    },
+    "staff": 0,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 53,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "F"
+    },
+    "staff": 1,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 21.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 62,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 22.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 3,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 22.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 23.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 59,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 24.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 24.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 25.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 57,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 26.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 59,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 27.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 28.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 3,
+    "hand": "L",
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 28.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 30.0,
+    "voice": 1
+   }
+  ],
+  "phrases": [
+   0.0,
+   16.0
+  ],
+  "playbackOrder": [
+   {
+    "measure": 0,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 1,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 2,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 3,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 4,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 5,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 6,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 7,
+    "pass": 1,
+    "verse": 1
+   }
+  ],
+  "units": "start and duration are in quarter notes, in the written score"
+ },
+ "requiredSkills": [
+  "prep-a.sitting",
+  "prep-a.half-note",
+  "prep-a.hands-take-turns",
+  "prep-a.whole-note",
+  "prep-a.middle-c",
+  "prep-a.treble-g",
+  "prep-a.bass-f",
+  "prep-a.hands-at-once",
+  "prep-a.d-e-f",
+  "prep-a.bass-g",
+  "prep-a.skips",
+  "prep-a.bass-c",
+  "level-1.crossing",
+  "level-1.fourths"
+ ],
+ "skillId": "level-1.fourths",
+ "skillMeasures": {
+  "level-1.crossing": [
+   2,
+   4,
+   7
+  ],
+  "level-1.fourths": [
+   3,
+   6
+  ],
+  "prep-a.bass-c": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "prep-a.bass-f": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.bass-g": [
+   2,
+   4,
+   7
+  ],
+  "prep-a.d-e-f": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.half-note": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "prep-a.hands-at-once": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.hands-take-turns": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.middle-c": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "prep-a.sitting": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.skips": [
+   2,
+   4,
+   7
+  ],
+  "prep-a.treble-g": [
+   2
+  ],
+  "prep-a.whole-note": [
+   1,
+   3,
+   5,
+   7,
+   8
+  ]
+ },
+ "song": "yankee-doodle",
+ "songTitle": "Yankee Doodle",
+ "title": "Yankee Doodle",
+ "version": null
+}

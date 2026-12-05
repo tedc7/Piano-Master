@@ -1,0 +1,34 @@
+# Curriculum song (Level 1, level-1.legato). The Largo theme from Antonin Dvorak's Symphony No. 9, From the New World (1893); public domain. Our own arrangement and our own words.
+# The tune keeps its pitches; its dotted rhythms are evened into quarter notes for Level 1, and the
+# left hand holds the tonic and dominant under it. The melody was written from memory, not checked
+# against a printed score: listen for a wrong note.
+title: "Going Home"
+composer: Antonín Dvořák
+genre: classical
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/goin-home.yaml
+license:
+  composition: public-domain
+  edition: original (our own arrangement)
+  evidence: "Dvorak (1841-1904), Symphony No. 9 (1893), Largo, the English horn theme; public domain. The words are ours."
+tempoSource: "the Largo's slow tempo, about 60 to 66 quarter notes a minute in performance; 66 for a beginner's legato"
+phraseBars: 4
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:Going Home
+  M:4/4
+  L:1/4
+  Q:1/4=66
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] ("C"!3!E G G2 | E D C2 | "G"D E G E | D4) | ("C"E G G2 | E D C2 | "G"D E D C | "C"C4) |]
+  w: Go-ing home, go-ing home, I am go-ing home; qui-et now, end of day, I am go-ing home.
+  [V:LH] !5!C,4 | C,4 | G,4 | G,4 | C,4 | C,4 | G,4 | C,4 |]

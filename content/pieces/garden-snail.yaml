@@ -1,0 +1,25 @@
+# Curriculum song (Level 1, level-1.mezzo-piano). Original music and words for this app.
+title: "Garden Snail"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: L
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/garden-snail.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+dynamics: {1: mp, 5: p, 7: mp}
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Garden Snail
+  M:3/4
+  L:1/4
+  Q:1/4=80
+  K:C clef=bass
+  (!1!G,2 F, | E,2 D, | C,2 D, | E,3) | (G,2 F, | E,2 D, | E,2 D, | C,3) |]
+  w: Gar-den snail so slow and low, leav-ing sil-ver on the way.

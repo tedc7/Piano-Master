@@ -1,0 +1,715 @@
+{
+ "barNotes": {
+  "1": 3,
+  "2": 1,
+  "3": 2,
+  "4": 1,
+  "5": 3,
+  "6": 2,
+  "7": 3,
+  "8": 1
+ },
+ "beyondMap": [],
+ "composer": "Piano-Master",
+ "contentVersion": "lib-4527b43f63",
+ "display": {
+  "fingers": null,
+  "letters": null
+ },
+ "featuredSkills": [
+  "level-1.other-five-finger-scales",
+  "level-1.sharps"
+ ],
+ "fingeringSource": "mixed",
+ "genre": "studies",
+ "hands": "RL",
+ "id": "climbing-in-d",
+ "info": {
+  "checks": {
+   "bleedDb": -50.6,
+   "firstWordSung": true,
+   "flags": [],
+   "grid100": {
+    "median_ms": 11.8,
+    "p95_ms": 122.5,
+    "share_over_50ms": 0.074,
+    "windows": 27
+   },
+   "grid50": {
+    "median_ms": 33.1,
+    "p95_ms": 246.0,
+    "share_over_50ms": 0.222,
+    "windows": 27
+   },
+   "heard": "Oh, wild horses run, far and free, galloping over the hills and plains. Oh, oh, oh. Oh, oh.",
+   "melodyStretches": [],
+   "notesOnPitch": 1.0,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -4.0,
+   "voice": {
+    "asked": "male",
+    "female": 0.17,
+    "male": 0.83
+   },
+   "wordStretches": [],
+   "wordsHeard": 1.0,
+   "wordsOff": 0.25,
+   "worstPhraseMs": 15.1
+  },
+  "engine": "YuE2 vocal",
+  "hands": "RL",
+  "level": "Level 1",
+  "license": {
+   "composition": "original",
+   "edition": "original"
+  },
+  "lyrics": "1. Wild horses run far and free, galloping over the hills and plains.",
+  "notes": [
+   "Curriculum song (Level 1, level-1.other-five-finger-scales). Original music and words for this app."
+  ],
+  "source": {
+   "site": "Piano-Master",
+   "url": "https://github.com/tedc7/Piano-Master/blob/main/content/pieces/climbing-in-d.yaml"
+  },
+  "sourceIds": []
+ },
+ "keyboardSize": 61,
+ "kind": "song",
+ "level": "Level 1",
+ "mapPoint": 860,
+ "media": {
+  "bpm": 92.0,
+  "check": {
+   "bleedDb": -50.6,
+   "firstWordSung": true,
+   "flags": [],
+   "grid100": {
+    "median_ms": 11.8,
+    "p95_ms": 122.5,
+    "share_over_50ms": 0.074,
+    "windows": 27
+   },
+   "grid50": {
+    "median_ms": 33.1,
+    "p95_ms": 246.0,
+    "share_over_50ms": 0.222,
+    "windows": 27
+   },
+   "heard": "Oh, wild horses run, far and free, galloping over the hills and plains. Oh, oh, oh. Oh, oh.",
+   "melodyStretches": [],
+   "notesOnPitch": 1.0,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -4.0,
+   "voice": {
+    "asked": "male",
+    "female": 0.17,
+    "male": 0.83
+   },
+   "wordStretches": [],
+   "wordsHeard": 1.0,
+   "wordsOff": 0.25,
+   "worstPhraseMs": 15.1
+  },
+  "engine": "YuE2 vocal",
+  "padBeats": 3.0,
+  "presets": {
+   "100": {
+    "ratio": 1.0,
+    "vocals": {
+     "bytes": 680160,
+     "url": "/api/library/media/climbing-in-d/vocals_100.mp3"
+    }
+   },
+   "50": {
+    "ratio": 0.5,
+    "vocals": {
+     "bytes": 1358880,
+     "url": "/api/library/media/climbing-in-d/vocals_50.mp3"
+    }
+   },
+   "75": {
+    "ratio": 0.75,
+    "vocals": {
+     "bytes": 906240,
+     "url": "/api/library/media/climbing-in-d/vocals_75.mp3"
+    }
+   },
+   "90": {
+    "ratio": 0.9,
+    "vocals": {
+     "bytes": 755520,
+     "url": "/api/library/media/climbing-in-d/vocals_90.mp3"
+    }
+   }
+  },
+  "take": "climbing-in-d-s3 (dtw)"
+ },
+ "notation": {
+  "chordSymbols": [],
+  "graces": [],
+  "header": {
+   "barLength": 3.0,
+   "keySig": 0,
+   "pickupBeats": 0.0,
+   "range": [
+    50,
+    69
+   ],
+   "staves": [
+    "treble",
+    "bass"
+   ],
+   "tempo": 92,
+   "timeSig": "3/4"
+  },
+  "length": 24.0,
+  "lyrics": [
+   {
+    "note": 7,
+    "syllabic": "begin",
+    "text": "gal",
+    "verse": 1
+   },
+   {
+    "note": 8,
+    "syllabic": "middle",
+    "text": "lop",
+    "verse": 1
+   },
+   {
+    "note": 9,
+    "syllabic": "end",
+    "text": "ing",
+    "verse": 1
+   },
+   {
+    "note": 10,
+    "syllabic": "begin",
+    "text": "o",
+    "verse": 1
+   },
+   {
+    "note": 11,
+    "syllabic": "end",
+    "text": "ver",
+    "verse": 1
+   },
+   {
+    "note": 12,
+    "syllabic": "single",
+    "text": "the",
+    "verse": 1
+   },
+   {
+    "note": 13,
+    "syllabic": "single",
+    "text": "hills",
+    "verse": 1
+   },
+   {
+    "note": 14,
+    "syllabic": "single",
+    "text": "and",
+    "verse": 1
+   },
+   {
+    "note": 15,
+    "syllabic": "single",
+    "text": "plains.",
+    "verse": 1
+   },
+   {
+    "note": 0,
+    "syllabic": "single",
+    "text": "Wild",
+    "verse": 1
+   },
+   {
+    "note": 1,
+    "syllabic": "begin",
+    "text": "hors",
+    "verse": 1
+   },
+   {
+    "note": 2,
+    "syllabic": "end",
+    "text": "es",
+    "verse": 1
+   },
+   {
+    "note": 3,
+    "syllabic": "single",
+    "text": "run",
+    "verse": 1
+   },
+   {
+    "note": 4,
+    "syllabic": "single",
+    "text": "far",
+    "verse": 1
+   },
+   {
+    "note": 5,
+    "syllabic": "single",
+    "text": "and",
+    "verse": 1
+   },
+   {
+    "note": 6,
+    "syllabic": "single",
+    "text": "free,",
+    "verse": 1
+   }
+  ],
+  "measures": [
+   {
+    "duration": 3.0,
+    "number": 1,
+    "start": 0.0
+   },
+   {
+    "duration": 3.0,
+    "number": 2,
+    "start": 3.0
+   },
+   {
+    "duration": 3.0,
+    "number": 3,
+    "start": 6.0
+   },
+   {
+    "duration": 3.0,
+    "number": 4,
+    "start": 9.0
+   },
+   {
+    "duration": 3.0,
+    "number": 5,
+    "start": 12.0
+   },
+   {
+    "duration": 3.0,
+    "number": 6,
+    "start": 15.0
+   },
+   {
+    "duration": 3.0,
+    "number": 7,
+    "start": 18.0
+   },
+   {
+    "duration": 3.0,
+    "number": 8,
+    "start": 21.0
+   }
+  ],
+  "notes": [
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "fingerWritten": true,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 52,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "E"
+    },
+    "staff": 1,
+    "start": 1.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 54,
+    "spelled": {
+     "alter": 1,
+     "octave": 3,
+     "step": "F"
+    },
+    "staff": 1,
+    "start": 2.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 2,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 3.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 57,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "A"
+    },
+    "staff": 1,
+    "start": 6.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 54,
+    "spelled": {
+     "alter": 1,
+     "octave": 3,
+     "step": "F"
+    },
+    "staff": 1,
+    "start": 9.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 62,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 13.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 66,
+    "spelled": {
+     "alter": 1,
+     "octave": 4,
+     "step": "F"
+    },
+    "staff": 0,
+    "start": 14.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 15.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 17.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 18.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 66,
+    "spelled": {
+     "alter": 1,
+     "octave": 4,
+     "step": "F"
+    },
+    "staff": 0,
+    "start": 19.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 62,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 21.0,
+    "voice": 1
+   }
+  ],
+  "phrases": [
+   0.0,
+   6.0,
+   12.0,
+   18.0
+  ],
+  "playbackOrder": [
+   {
+    "measure": 0,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 1,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 2,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 3,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 4,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 5,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 6,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 7,
+    "pass": 1,
+    "verse": 1
+   }
+  ],
+  "units": "start and duration are in quarter notes, in the written score"
+ },
+ "requiredSkills": [
+  "prep-a.sitting",
+  "prep-a.half-note",
+  "prep-a.hands-take-turns",
+  "prep-a.dotted-half",
+  "prep-a.treble-g",
+  "prep-a.d-e-f",
+  "prep-a.bass-b",
+  "prep-a.three-four",
+  "prep-a.bass-a",
+  "prep-a.bass-g",
+  "prep-a.bass-d",
+  "prep-a.bass-c-scale",
+  "level-1.treble-a-b",
+  "level-1.sharps",
+  "level-1.other-five-finger-scales"
+ ],
+ "skillId": "level-1.other-five-finger-scales",
+ "skillMeasures": {
+  "level-1.other-five-finger-scales": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "level-1.sharps": [
+   1,
+   4,
+   5,
+   7
+  ],
+  "level-1.treble-a-b": [
+   6
+  ],
+  "prep-a.bass-a": [
+   3
+  ],
+  "prep-a.bass-b": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "prep-a.bass-c-scale": [
+   1
+  ],
+  "prep-a.bass-d": [
+   1
+  ],
+  "prep-a.bass-g": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "prep-a.d-e-f": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.dotted-half": [
+   2,
+   4,
+   8
+  ],
+  "prep-a.half-note": [
+   3,
+   6
+  ],
+  "prep-a.hands-take-turns": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.sitting": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.three-four": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.treble-g": [
+   6,
+   7
+  ]
+ },
+ "song": "climbing-in-d",
+ "songTitle": "Wild Horses",
+ "title": "Wild Horses",
+ "version": null
+}

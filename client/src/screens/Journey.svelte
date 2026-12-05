@@ -151,6 +151,16 @@
     }
     return out;
   });
+  // each level's name before its first column (v0.58: Level 1 follows Level 0 on the same map)
+  const chapters = $derived.by(() => {
+    const out: { level: string; x: number }[] = [];
+    for (const m of content?.map.maps ?? []) {
+      const xs = placed.filter((p) => p.skill.level === m.level).map((p) => p.x);
+      if (xs.length) out.push({ level: m.level, x: Math.min(...xs) });
+    }
+    if (!out.length && content?.map.maps[0]) out.push({ level: content.map.maps[0].level, x: X0 });
+    return out.sort((a, b) => a.x - b.x).map((c, i) => ({ ...c, left: i === 0 ? 0 : c.x - 135 }));
+  });
   const width = $derived(Math.max(...placed.map((p) => p.x), 0) + COL);
   const height = $derived(Math.max(...placed.map((p) => p.y), 0) + ROW);
   const links = $derived.by(() => {
@@ -201,7 +211,7 @@
       <p class="muted note">Parent mode: every bubble opens.</p>
     {/if}
     <div class="map" style:width="{width}px" style:height="{height}px">
-      <div class="chapter">{content?.map.maps[0]?.level ?? ""}</div>
+      {#each chapters as c (c.level)}<div class="chapter" style:left="{c.left}px">{c.level}</div>{/each}
       <svg class="paths" width={width} height={height} aria-hidden="true">
         {#each links as l, i (i)}
           <path d={curve(l.from, l.to)} class:done={isPassed(progress.get(l.from.skill.id))} />
@@ -237,7 +247,7 @@
         <button class="quiet" onclick={() => { openId = null; }}>Close</button>
       </div>
       <p class="muted"><span class="type" style:background={conceptType(open.track).color}>{conceptType(open.track).label}</span>
-        {statusText[st]}{open.unit ? ` · ${open.unit}` : ""}</p>
+        {statusText[st]}{open.unit ? ` · ${(content?.map.maps.length ?? 0) > 1 && open.level ? `${open.level}, ` : ""}${open.unit}` : ""}</p>
       {#if open.unit && !app.parentMode}
         {@const u = unitTally(open)}
         <p class="unitline">

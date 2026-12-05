@@ -10267,6 +10267,12615 @@
    "words": "Go, go, go! Go, go, go! Stop! Stop! Stop! Stop! Red light, stop! Green light, go! Look both ways, go!"
   },
   {
+   "approvedAt": "2026-12-03T22:32:07+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-11d86c3e9f",
+   "featuredSkills": [
+    "level-1.legato",
+    "prep-a.skips"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "garden-walk",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 500,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.legato"
+   ],
+   "skillId": "level-1.legato",
+   "skillMeasures": {
+    "level-1.legato": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.middle-c": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     2,
+     5
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "garden-walk",
+   "songTitle": "Garden Walk",
+   "tempo": 84,
+   "timeSig": "4/4",
+   "title": "Garden Walk",
+   "version": null,
+   "words": "Walking through the garden where the flowers grow. Little bees are humming, smoothly on they go."
+  },
+  {
+   "approvedAt": "2026-12-03T22:28:12+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-fb6f908d29",
+   "featuredSkills": [
+    "level-1.legato",
+    "prep-a.bass-c-scale"
+   ],
+   "genre": "studies",
+   "hands": "L",
+   "hasMedia": true,
+   "id": "evening-glide",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 500,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.bass-f",
+    "prep-a.bass-b",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.legato"
+   ],
+   "skillId": "level-1.legato",
+   "skillMeasures": {
+    "level-1.legato": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-b": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-c": [
+     2,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-d": [
+     1,
+     3,
+     6,
+     7
+    ],
+    "prep-a.bass-f": [
+     1,
+     3,
+     5
+    ],
+    "prep-a.bass-g": [
+     1,
+     3,
+     5
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "evening-glide",
+   "songTitle": "Evening Glide",
+   "tempo": 84,
+   "timeSig": "4/4",
+   "title": "Evening Glide",
+   "version": null,
+   "words": "Evening breezes gliding over fields so green. Stars come out to twinkle softly as can be."
+  },
+  {
+   "approvedAt": "2026-12-03T22:29:52+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 4,
+    "3": 5,
+    "4": 2,
+    "5": 4,
+    "6": 4,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Antonín Dvořák",
+   "contentVersion": "lib-64b8131b59",
+   "featuredSkills": [
+    "level-1.legato",
+    "prep-a.bass-c"
+   ],
+   "genre": "classical",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "goin-home",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 500,
+   "measures": 8,
+   "phrases": 2,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.legato"
+   ],
+   "skillId": "level-1.legato",
+   "skillMeasures": {
+    "level-1.legato": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     3,
+     4,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     1,
+     3,
+     5
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "goin-home",
+   "songTitle": "Going Home",
+   "tempo": 66,
+   "timeSig": "4/4",
+   "title": "Going Home",
+   "version": null,
+   "words": "Going home, going home, I am going home; quiet now, end of day, I am going home."
+  },
+  {
+   "approvedAt": "2026-12-04T20:39:18+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 2,
+    "3": 2,
+    "4": 1,
+    "5": 3,
+    "6": 2,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-6435cfccd6",
+   "featuredSkills": [
+    "level-1.slur",
+    "prep-a.skips"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "paper-boats",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 510,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.skips",
+    "level-1.slur"
+   ],
+   "skillId": "level-1.slur",
+   "skillMeasures": {
+    "level-1.slur": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     4,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     3,
+     6
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     4,
+     5
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     5
+    ]
+   },
+   "song": "paper-boats",
+   "songTitle": "Paper Boats",
+   "tempo": 92,
+   "timeSig": "3/4",
+   "title": "Paper Boats",
+   "version": null,
+   "words": "Little boats of paper floating, sailing down the stream and out to sea."
+  },
+  {
+   "approvedAt": "2026-12-04T05:37:26+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 3,
+    "4": 1,
+    "5": 4,
+    "6": 3,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-96e26fc804",
+   "featuredSkills": [
+    "level-1.slur",
+    "prep-a.bass-c-scale"
+   ],
+   "genre": "studies",
+   "hands": "L",
+   "hasMedia": true,
+   "id": "sleepy-cat",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 510,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.bass-f",
+    "prep-a.bass-b",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.slur"
+   ],
+   "skillId": "level-1.slur",
+   "skillMeasures": {
+    "level-1.slur": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-b": [
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-c": [
+     1,
+     4,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-d": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "prep-a.bass-f": [
+     2,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     5,
+     6
+    ],
+    "prep-a.half-note": [
+     2,
+     3,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     4,
+     8
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "sleepy-cat",
+   "songTitle": "Sleepy Cat",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Sleepy Cat",
+   "version": null,
+   "words": "Sleepy cat curled on a chair, yawning wide, purring softly, dreaming sweetly all the day long."
+  },
+  {
+   "approvedAt": "2026-12-03T22:30:22+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 3,
+    "3": 4,
+    "4": 3,
+    "5": 4,
+    "6": 3,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-8081746214",
+   "featuredSkills": [
+    "level-1.staccato",
+    "prep-a.quarter-rest"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "popcorn-pops",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 520,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "prep-a.quarter-rest",
+    "level-1.staccato"
+   ],
+   "skillId": "level-1.staccato",
+   "skillMeasures": {
+    "level-1.staccato": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.quarter-rest": [
+     1,
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     2,
+     3,
+     5
+    ]
+   },
+   "song": "popcorn-pops",
+   "songTitle": "Popcorn Pops",
+   "tempo": 92,
+   "timeSig": "4/4",
+   "title": "Popcorn Pops",
+   "version": null,
+   "words": "Pop! Pop! Pop! Popcorn hops! Jumping in the pan it pops! Hot and happy, up they go, bouncing high and low."
+  },
+  {
+   "approvedAt": "2026-12-03T22:31:04+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 2,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-d5bd23dd07",
+   "featuredSkills": [
+    "level-1.staccato",
+    "prep-a.quarter-rest"
+   ],
+   "genre": "studies",
+   "hands": "L",
+   "hasMedia": true,
+   "id": "raindrop-hop",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 520,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.middle-c",
+    "prep-a.bass-f",
+    "prep-a.bass-b",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "prep-a.quarter-rest",
+    "level-1.staccato"
+   ],
+   "skillId": "level-1.staccato",
+   "skillMeasures": {
+    "level-1.staccato": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-b": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "prep-a.bass-d": [
+     2,
+     3,
+     4,
+     6,
+     7
+    ],
+    "prep-a.bass-f": [
+     2,
+     6
+    ],
+    "prep-a.bass-g": [
+     1,
+     5
+    ],
+    "prep-a.half-note": [
+     8
+    ],
+    "prep-a.middle-c": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.quarter-rest": [
+     4,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     5,
+     6
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "raindrop-hop",
+   "songTitle": "Raindrop Hop",
+   "tempo": 96,
+   "timeSig": "3/4",
+   "title": "Raindrop Hop",
+   "version": null,
+   "words": "Drip, drop, drip, on the roof, on the street, hop, hop! Little drops, hop around, all the way down."
+  },
+  {
+   "approvedAt": "2026-12-04T19:47:17+00:00",
+   "barNotes": {
+    "1": 2,
+    "2": 2,
+    "3": 3,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 3,
+    "8": 2
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-5ed8e315f8",
+   "featuredSkills": [
+    "level-1.damper-pedal",
+    "prep-a.bass-c"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "bells-in-the-valley",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 530,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.damper-pedal"
+   ],
+   "skillId": "level-1.damper-pedal",
+   "skillMeasures": {
+    "level-1.damper-pedal": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     3,
+     7
+    ],
+    "prep-a.d-e-f": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     3,
+     7
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     5,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     5
+    ]
+   },
+   "song": "bells-in-the-valley",
+   "songTitle": "Bells in the Valley",
+   "tempo": 80,
+   "timeSig": "3/4",
+   "title": "Bells in the Valley",
+   "version": null,
+   "words": "Ding, dong, echo bells. Hear them ringing low."
+  },
+  {
+   "approvedAt": "2026-12-04T16:20:35+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 2,
+    "5": 3,
+    "6": 3,
+    "7": 4,
+    "8": 2
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-dcb2ced76d",
+   "featuredSkills": [
+    "level-1.damper-pedal",
+    "prep-a.bass-c"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "starlight-waltz",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 530,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.damper-pedal"
+   ],
+   "skillId": "level-1.damper-pedal",
+   "skillMeasures": {
+    "level-1.damper-pedal": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     3,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     5,
+     6
+    ]
+   },
+   "song": "starlight-waltz",
+   "songTitle": "Starlight Waltz",
+   "tempo": 88,
+   "timeSig": "3/4",
+   "title": "Starlight Waltz",
+   "version": null,
+   "words": "Starlight shining over me, waltzing softly through the night sky."
+  },
+  {
+   "approvedAt": "2026-12-04T16:14:20+00:00",
+   "barNotes": {
+    "1": 8,
+    "2": 4,
+    "3": 8,
+    "4": 2,
+    "5": 8,
+    "6": 6,
+    "7": 8,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-7593149743",
+   "featuredSkills": [
+    "level-1.hands-together",
+    "prep-a.bass-c-scale"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "twin-trains",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 540,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.hands-together"
+   ],
+   "skillId": "level-1.hands-together",
+   "skillMeasures": {
+    "level-1.hands-together": [
+     1,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-b": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-d": [
+     1,
+     3,
+     4,
+     6,
+     7
+    ],
+    "prep-a.bass-f": [
+     1,
+     3,
+     5
+    ],
+    "prep-a.bass-g": [
+     2,
+     5
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2
+    ],
+    "prep-a.treble-g": [
+     2,
+     5
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "twin-trains",
+   "songTitle": "Twin Trains",
+   "tempo": 80,
+   "timeSig": "4/4",
+   "title": "Twin Trains",
+   "version": null,
+   "words": "Two little trains side by side together go. Chugga, chugga, up the hill, down the other side!"
+  },
+  {
+   "approvedAt": "2026-12-03T22:31:30+00:00",
+   "barNotes": {
+    "1": 6,
+    "2": 4,
+    "3": 6,
+    "4": 2,
+    "5": 6,
+    "6": 6,
+    "7": 6,
+    "8": 2
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-ea3ebef974",
+   "featuredSkills": [
+    "level-1.hands-together",
+    "prep-a.bass-c-scale"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "side-by-side",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 540,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.hands-together"
+   ],
+   "skillId": "level-1.hands-together",
+   "skillMeasures": {
+    "level-1.hands-together": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-b": [
+     1,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     2,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-d": [
+     3,
+     4,
+     7
+    ],
+    "prep-a.bass-f": [
+     1,
+     3,
+     5,
+     6
+    ],
+    "prep-a.bass-g": [
+     1,
+     5,
+     6
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     4,
+     8
+    ],
+    "prep-a.half-note": [
+     2
+    ],
+    "prep-a.hands-at-once": [
+     2,
+     4,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     5,
+     6
+    ]
+   },
+   "song": "side-by-side",
+   "songTitle": "Side by Side",
+   "tempo": 88,
+   "timeSig": "3/4",
+   "title": "Side by Side",
+   "version": null,
+   "words": "Hand in hand, side by side, off we go. Happy friends, walking on, side by side, home."
+  },
+  {
+   "approvedAt": "2026-12-03T22:32:42+00:00",
+   "barNotes": {
+    "1": 8,
+    "2": 4,
+    "3": 8,
+    "4": 2,
+    "5": 8,
+    "6": 4,
+    "7": 8,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-20d33bc373",
+   "featuredSkills": [
+    "level-1.hands-together",
+    "prep-a.bass-c-scale"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "mirror-march",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 540,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.hands-together"
+   ],
+   "skillId": "level-1.hands-together",
+   "skillMeasures": {
+    "level-1.hands-together": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.bass-b": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     2,
+     5
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.bass-d": [
+     1,
+     3,
+     6
+    ],
+    "prep-a.bass-f": [
+     1,
+     3,
+     6,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     4,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     2,
+     5
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "mirror-march",
+   "songTitle": "Mirror March",
+   "tempo": 84,
+   "timeSig": "4/4",
+   "title": "Mirror March",
+   "version": null,
+   "words": "Marching, marching, left, right, out and back again. One hand goes up, one goes down, like a mirror."
+  },
+  {
+   "approvedAt": "2026-12-04T05:37:54+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 3,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-5c53627676",
+   "featuredSkills": [
+    "level-1.treble-a-b"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "kitten-asleep",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 550,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.treble-a-b"
+   ],
+   "skillId": "level-1.treble-a-b",
+   "skillMeasures": {
+    "level-1.treble-a-b": [
+     1,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.d-e-f": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     3,
+     5,
+     8
+    ],
+    "prep-a.treble-g": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "kitten-asleep",
+   "songTitle": "Kitten Asleep",
+   "tempo": 92,
+   "timeSig": "4/4",
+   "title": "Kitten Asleep",
+   "version": null,
+   "words": "Kitten sleeping in the sun, curled up on the mat. Whiskers twitching, dreaming sweetly of a ball."
+  },
+  {
+   "approvedAt": "2026-12-03T22:33:16+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 1,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 3,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-3d75902d9b",
+   "featuredSkills": [
+    "level-1.treble-a-b"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "up-from-g",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 550,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.treble-a-b"
+   ],
+   "skillId": "level-1.treble-a-b",
+   "skillMeasures": {
+    "level-1.treble-a-b": [
+     1,
+     5,
+     6
+    ],
+    "prep-a.bass-b": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     3,
+     7
+    ],
+    "prep-a.bass-d": [
+     3,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.half-note": [
+     6
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     5
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     7
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.whole-note": [
+     2,
+     4,
+     8
+    ]
+   },
+   "song": "up-from-g",
+   "songTitle": "Up from G",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Up from G",
+   "version": null,
+   "words": "G, A, B, A, G, C, D, E, D, C, Climb to B and back to A Down we go to C."
+  },
+  {
+   "approvedAt": "2026-12-04T05:38:21+00:00",
+   "barNotes": {
+    "1": 2,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 2,
+    "6": 1,
+    "7": 2,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-841e95269d",
+   "featuredSkills": [
+    "level-1.treble-spaces",
+    "level-1.treble-a-b"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "floating-clouds",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 560,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.skips",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces"
+   ],
+   "skillId": "level-1.treble-spaces",
+   "skillMeasures": {
+    "level-1.treble-a-b": [
+     1,
+     3,
+     6,
+     7
+    ],
+    "level-1.treble-spaces": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     8
+    ],
+    "prep-a.dotted-half": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.middle-c": [
+     5
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "floating-clouds",
+   "songTitle": "Floating Clouds",
+   "tempo": 88,
+   "timeSig": "3/4",
+   "title": "Floating Clouds",
+   "version": null,
+   "words": "Floating high in the sky, past the birds on we fly."
+  },
+  {
+   "approvedAt": "2026-12-04T16:38:57+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 3,
+    "3": 5,
+    "4": 2,
+    "5": 5,
+    "6": 3,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-9f9911976c",
+   "featuredSkills": [
+    "level-1.treble-spaces",
+    "level-1.treble-a-b"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "moon-face",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 560,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-a",
+    "prep-a.skips",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces"
+   ],
+   "skillId": "level-1.treble-spaces",
+   "skillMeasures": {
+    "level-1.treble-a-b": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "level-1.treble-spaces": [
+     1,
+     3,
+     4,
+     5,
+     7
+    ],
+    "prep-a.bass-a": [
+     3,
+     5
+    ],
+    "prep-a.bass-f": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     7
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.treble-g": [
+     7
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "moon-face",
+   "songTitle": "Big Moon",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Big Moon",
+   "version": null,
+   "words": "Big moon, big moon, shining silver in the sky. Smiling at me as I close my eyes to sleep."
+  },
+  {
+   "approvedAt": "2026-12-04T15:48:16+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 1,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 1,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-3f5a953b9d",
+   "featuredSkills": [
+    "level-1.treble-spaces"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "four-spaces",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 560,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.bass-f",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces"
+   ],
+   "skillId": "level-1.treble-spaces",
+   "skillMeasures": {
+    "level-1.treble-a-b": [
+     1,
+     5,
+     6
+    ],
+    "level-1.treble-spaces": [
+     1,
+     2,
+     5
+    ],
+    "prep-a.bass-c": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     3,
+     7
+    ],
+    "prep-a.bass-f": [
+     7
+    ],
+    "prep-a.bass-g": [
+     3,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     5
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.whole-note": [
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   "song": "four-spaces",
+   "songTitle": "Four Spaces",
+   "tempo": 92,
+   "timeSig": "4/4",
+   "title": "Four Spaces",
+   "version": null,
+   "words": "F, A, C, E, FACE! Count the spaces up. E, C, A, F, down. Spaces in the staff."
+  },
+  {
+   "approvedAt": "2026-12-04T19:46:16+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 3,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 3,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-0698ba96d5",
+   "featuredSkills": [
+    "level-1.mezzo-piano",
+    "level-1.treble-a-b"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "quiet-library",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 570,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.treble-a-b",
+    "level-1.mezzo-piano"
+   ],
+   "skillId": "level-1.mezzo-piano",
+   "skillMeasures": {
+    "level-1.mezzo-piano": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-a-b": [
+     3,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.middle-c": [
+     1,
+     5,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "quiet-library",
+   "songTitle": "Quiet Library",
+   "tempo": 84,
+   "timeSig": "4/4",
+   "title": "Quiet Library",
+   "version": null,
+   "words": "Quiet in the library, turning pages slow. Whisper, whisper, stories old, reading ev'ry page."
+  },
+  {
+   "approvedAt": "2026-12-04T04:32:05+00:00",
+   "barNotes": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-8cf6141095",
+   "featuredSkills": [
+    "level-1.mezzo-piano",
+    "prep-a.bass-c-scale"
+   ],
+   "genre": "studies",
+   "hands": "L",
+   "hasMedia": true,
+   "id": "garden-snail",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 570,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.dotted-half",
+    "prep-a.bass-f",
+    "prep-a.bass-b",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.mezzo-piano"
+   ],
+   "skillId": "level-1.mezzo-piano",
+   "skillMeasures": {
+    "level-1.mezzo-piano": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-b": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     3,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     2,
+     4,
+     6,
+     7
+    ],
+    "prep-a.bass-d": [
+     2,
+     3,
+     6,
+     7
+    ],
+    "prep-a.bass-f": [
+     1,
+     5
+    ],
+    "prep-a.bass-g": [
+     1,
+     5
+    ],
+    "prep-a.dotted-half": [
+     4,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     5
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "garden-snail",
+   "songTitle": "Garden Snail",
+   "tempo": 80,
+   "timeSig": "3/4",
+   "title": "Garden Snail",
+   "version": null,
+   "words": "Garden snail so slow and low, leaving silver on the way."
+  },
+  {
+   "approvedAt": "2026-12-04T04:32:39+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 1,
+    "3": 3,
+    "4": 1,
+    "5": 3,
+    "6": 1,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-72e1bb0dd9",
+   "featuredSkills": [
+    "level-1.crossing"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "leapfrog",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 580,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.crossing"
+   ],
+   "skillId": "level-1.crossing",
+   "skillMeasures": {
+    "level-1.crossing": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.bass-c": [
+     4,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.half-note": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.treble-g": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.whole-note": [
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   "song": "leapfrog",
+   "songTitle": "Leapfrog",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Leapfrog",
+   "version": null,
+   "words": "Little frog leaps! over you splash! Now it's back leaps! over me splash!"
+  },
+  {
+   "approvedAt": "2026-12-04T20:40:49+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 1,
+    "3": 3,
+    "4": 1,
+    "5": 3,
+    "6": 1,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-712bed9e4e",
+   "featuredSkills": [
+    "level-1.crossing"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "higher-and-higher",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 580,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.skips",
+    "level-1.treble-a-b",
+    "level-1.crossing"
+   ],
+   "skillId": "level-1.crossing",
+   "skillMeasures": {
+    "level-1.crossing": [
+     2,
+     4,
+     6,
+     7
+    ],
+    "level-1.treble-a-b": [
+     5
+    ],
+    "prep-a.d-e-f": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.dotted-half": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ]
+   },
+   "song": "higher-and-higher",
+   "songTitle": "Higher and Higher",
+   "tempo": 92,
+   "timeSig": "3/4",
+   "title": "Higher and Higher",
+   "version": null,
+   "words": "Up, up, up high, over the trees, up through the clouds, into the sky."
+  },
+  {
+   "approvedAt": "2026-12-05T01:25:50+00:00",
+   "barNotes": {
+    "1": 3,
+    "10": 3,
+    "11": 4,
+    "12": 2,
+    "13": 2,
+    "14": 3,
+    "15": 2,
+    "16": 2,
+    "2": 3,
+    "3": 4,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 2,
+    "8": 2,
+    "9": 3
+   },
+   "beats": 48.0,
+   "beyondMap": [],
+   "composer": "Traditional",
+   "contentVersion": "lib-99bb9cb89b",
+   "featuredSkills": [
+    "level-1.crossing"
+   ],
+   "genre": "kids",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "weasel-pop",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 580,
+   "measures": 16,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.three-four",
+    "prep-a.bass-a",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.crossing"
+   ],
+   "skillId": "level-1.crossing",
+   "skillMeasures": {
+    "level-1.crossing": [
+     13
+    ],
+    "level-1.treble-a-b": [
+     13
+    ],
+    "prep-a.bass-a": [
+     13
+    ],
+    "prep-a.bass-b": [
+     14
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     11,
+     12,
+     15,
+     16
+    ],
+    "prep-a.bass-f": [
+     2,
+     3,
+     6,
+     7,
+     10,
+     11,
+     15
+    ],
+    "prep-a.bass-g": [
+     2,
+     6,
+     10,
+     14
+    ],
+    "prep-a.d-e-f": [
+     2,
+     3,
+     6,
+     7,
+     10,
+     11,
+     14,
+     15
+    ],
+    "prep-a.dotted-half": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     9,
+     10,
+     14
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     12,
+     16
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.skips": [
+     3,
+     4,
+     8,
+     11,
+     12,
+     14,
+     16
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.treble-g": [
+     3,
+     11,
+     14
+    ]
+   },
+   "song": "weasel-pop",
+   "songTitle": "Pop! Goes the Weasel",
+   "tempo": 200,
+   "timeSig": "3/4",
+   "title": "Pop! Goes the Weasel",
+   "version": null,
+   "words": "All around the mulberry bush the monkey chased the weasel; the monkey thought 'twas all in fun, Pop! goes the weasel."
+  },
+  {
+   "approvedAt": "2026-12-04T19:45:09+00:00",
+   "barNotes": {
+    "1": 2,
+    "2": 3,
+    "3": 3,
+    "4": 1,
+    "5": 4,
+    "6": 4,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-c3bc96be13",
+   "featuredSkills": [
+    "level-1.three-cs",
+    "level-1.treble-spaces"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "c-is-for-climb",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 590,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "prep-a.octave",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.three-cs"
+   ],
+   "skillId": "level-1.three-cs",
+   "skillMeasures": {
+    "level-1.three-cs": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-a-b": [
+     5
+    ],
+    "level-1.treble-spaces": [
+     3,
+     4,
+     5
+    ],
+    "prep-a.bass-c": [
+     1,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     7
+    ],
+    "prep-a.bass-f": [
+     7
+    ],
+    "prep-a.bass-g": [
+     7
+    ],
+    "prep-a.d-e-f": [
+     5,
+     6
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     3
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "prep-a.octave": [
+     3
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     5
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "c-is-for-climb",
+   "songTitle": "Mountain Climbers",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Mountain Climbers",
+   "version": null,
+   "words": "Climb, climb, up we go, reaching the peak! Carefully now, climbing back down, down the mountain, home."
+  },
+  {
+   "approvedAt": "2026-12-04T04:33:37+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 3,
+    "3": 4,
+    "4": 3,
+    "5": 2,
+    "6": 2,
+    "7": 4,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-9de9560ea1",
+   "featuredSkills": [
+    "level-1.three-cs",
+    "level-1.treble-spaces"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "bouncing-cs",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 590,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.middle-c",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "prep-a.octave",
+    "prep-a.quarter-rest",
+    "level-1.hands-together",
+    "level-1.treble-spaces",
+    "level-1.three-cs"
+   ],
+   "skillId": "level-1.three-cs",
+   "skillMeasures": {
+    "level-1.hands-together": [
+     8
+    ],
+    "level-1.three-cs": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-spaces": [
+     2,
+     6
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     3,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     3,
+     7
+    ],
+    "prep-a.half-note": [
+     5,
+     6
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.octave": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.quarter-rest": [
+     2,
+     4,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ]
+   },
+   "song": "bouncing-cs",
+   "songTitle": "Bouncing C's",
+   "tempo": 104,
+   "timeSig": "4/4",
+   "title": "Bouncing C's",
+   "version": null,
+   "words": "Bouncing on the Treble C! Bouncing, bouncing Middle C! Leaping up, down, bouncing all the way!"
+  },
+  {
+   "approvedAt": "2026-12-04T19:46:52+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-a37d3f4494",
+   "featuredSkills": [
+    "level-1.treble-d",
+    "level-1.treble-spaces"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "high-c-d-e",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 600,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.treble-spaces",
+    "level-1.treble-d"
+   ],
+   "skillId": "level-1.treble-d",
+   "skillMeasures": {
+    "level-1.treble-d": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "level-1.treble-spaces": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.middle-c": [
+     6,
+     7
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4,
+     5
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "high-c-d-e",
+   "songTitle": "Shooting Star",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Shooting Star",
+   "version": null,
+   "words": "Shooting star, so high up in the nighttime sky, zooming, zooming, make a wish upon the star."
+  },
+  {
+   "approvedAt": "2026-12-04T06:54:03+00:00",
+   "barNotes": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-275c93bdb5",
+   "featuredSkills": [
+    "level-1.treble-d",
+    "level-1.treble-spaces"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "treetop-birds",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 600,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.treble-spaces",
+    "level-1.treble-d"
+   ],
+   "skillId": "level-1.treble-d",
+   "skillMeasures": {
+    "level-1.treble-d": [
+     1,
+     5
+    ],
+    "level-1.treble-spaces": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.bass-b": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     4,
+     7
+    ],
+    "prep-a.bass-d": [
+     3,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.whole-note": [
+     8
+    ]
+   },
+   "song": "treetop-birds",
+   "songTitle": "Treetop Birds",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Treetop Birds",
+   "version": null,
+   "words": "Birds sing up high, Frogs sing down low, chirping in the treetops, croaking in the pond."
+  },
+  {
+   "approvedAt": "2026-12-04T06:53:23+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 3,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-ca51e06d54",
+   "featuredSkills": [
+    "level-1.treble-c-position",
+    "level-1.treble-d"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "folded-glider",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 610,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.treble-c-position"
+   ],
+   "skillId": "level-1.treble-c-position",
+   "skillMeasures": {
+    "level-1.treble-c-position": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "level-1.treble-d": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "level-1.treble-spaces": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4,
+     8
+    ],
+    "prep-a.treble-g": [
+     5
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "folded-glider",
+   "songTitle": "The Glider",
+   "tempo": 96,
+   "timeSig": "4/4",
+   "title": "The Glider",
+   "version": null,
+   "words": "Fold a little glider, send it through the air. See it sailing, floating down, landing on the grass."
+  },
+  {
+   "approvedAt": "2026-12-04T15:38:55+00:00",
+   "barNotes": {
+    "1": 6,
+    "2": 6,
+    "3": 6,
+    "4": 3,
+    "5": 4,
+    "6": 1,
+    "7": 4,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-e50f22267d",
+   "featuredSkills": [
+    "level-1.treble-c-position"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "ping-pong-match",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 610,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.bass-b",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.skips-together",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "prep-a.quarter-rest",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.treble-c-position"
+   ],
+   "skillId": "level-1.treble-c-position",
+   "skillMeasures": {
+    "level-1.treble-c-position": [
+     2,
+     3,
+     7
+    ],
+    "level-1.treble-d": [
+     2
+    ],
+    "level-1.treble-spaces": [
+     1,
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.bass-b": [
+     5,
+     6
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     4,
+     5,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     5
+    ],
+    "prep-a.bass-d": [
+     5
+    ],
+    "prep-a.bass-f": [
+     2,
+     3,
+     5,
+     8
+    ],
+    "prep-a.bass-g": [
+     2,
+     6
+    ],
+    "prep-a.half-note": [
+     4,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     4,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "prep-a.quarter-rest": [
+     4,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     7,
+     8
+    ],
+    "prep-a.skips-together": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "prep-a.whole-note": [
+     8
+    ]
+   },
+   "song": "ping-pong-match",
+   "songTitle": "Ping-Pong Match",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Ping-Pong Match",
+   "version": null,
+   "words": "Ping, pong, ping, pong, faster now! back and forth it goes. Suddenly I win!"
+  },
+  {
+   "approvedAt": "2026-12-04T06:43:41+00:00",
+   "barNotes": {
+    "1": 2,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 2,
+    "6": 1,
+    "7": 2,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-14b7c02acf",
+   "featuredSkills": [
+    "level-1.treble-lines",
+    "level-1.treble-c-position"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "every-good-bird",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 620,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.skips",
+    "level-1.treble-a-b",
+    "level-1.treble-d",
+    "level-1.treble-c-position",
+    "level-1.treble-lines"
+   ],
+   "skillId": "level-1.treble-lines",
+   "skillMeasures": {
+    "level-1.treble-a-b": [
+     2,
+     6
+    ],
+    "level-1.treble-c-position": [
+     3,
+     4,
+     5
+    ],
+    "level-1.treble-d": [
+     3,
+     5
+    ],
+    "level-1.treble-lines": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.middle-c": [
+     4,
+     5,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     7
+    ]
+   },
+   "song": "every-good-bird",
+   "songTitle": "Every Good Bird",
+   "tempo": 88,
+   "timeSig": "3/4",
+   "title": "Every Good Bird",
+   "version": null,
+   "words": "Ev'ry good bird does fly. Down the lines, back we go!"
+  },
+  {
+   "approvedAt": "2026-12-05T00:00:07+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 3,
+    "3": 5,
+    "4": 2,
+    "5": 5,
+    "6": 3,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-0a42fa7d6f",
+   "featuredSkills": [
+    "level-1.treble-lines",
+    "level-1.treble-c-position"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "line-by-line",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 620,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.treble-d",
+    "level-1.treble-c-position",
+    "level-1.treble-lines"
+   ],
+   "skillId": "level-1.treble-lines",
+   "skillMeasures": {
+    "level-1.treble-a-b": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "level-1.treble-c-position": [
+     3,
+     5
+    ],
+    "level-1.treble-d": [
+     3,
+     4,
+     5
+    ],
+    "level-1.treble-lines": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     3,
+     4,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     4,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "line-by-line",
+   "songTitle": "Jellyfish Ride",
+   "tempo": 92,
+   "timeSig": "4/4",
+   "title": "Jellyfish Ride",
+   "version": null,
+   "words": "Little jellyfish rides on the big blue wave, bobbing up and down, and riding on the wave."
+  },
+  {
+   "approvedAt": "2026-12-04T04:34:11+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 1,
+    "5": 6,
+    "6": 6,
+    "7": 6,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-c1ee32d3c5",
+   "featuredSkills": [
+    "level-1.seconds"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "buzzing-bees",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 630,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.quarter-rest",
+    "level-1.seconds"
+   ],
+   "skillId": "level-1.seconds",
+   "skillMeasures": {
+    "level-1.seconds": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     4,
+     5,
+     8
+    ],
+    "prep-a.quarter-rest": [
+     5,
+     6,
+     7
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     2
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "buzzing-bees",
+   "songTitle": "Buzzing Bees",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Buzzing Bees",
+   "version": null,
+   "words": "Bees are buzzing in the garden flowers round and round. Buzz! Buzz! Buzz! Zip! Zip! Zip! Hum! Hum! Hum! Home!"
+  },
+  {
+   "approvedAt": "2026-12-04T04:34:52+00:00",
+   "barNotes": {
+    "1": 6,
+    "2": 3,
+    "3": 6,
+    "4": 3,
+    "5": 6,
+    "6": 3,
+    "7": 2,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-8fe405f845",
+   "featuredSkills": [
+    "level-1.seconds"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "crunchy-snow",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 630,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "prep-a.quarter-rest",
+    "level-1.seconds"
+   ],
+   "skillId": "level-1.seconds",
+   "skillMeasures": {
+    "level-1.seconds": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.bass-c": [
+     7
+    ],
+    "prep-a.bass-c-scale": [
+     3,
+     5
+    ],
+    "prep-a.bass-d": [
+     5,
+     7
+    ],
+    "prep-a.bass-f": [
+     1,
+     3
+    ],
+    "prep-a.bass-g": [
+     1
+    ],
+    "prep-a.d-e-f": [
+     2,
+     4,
+     6
+    ],
+    "prep-a.half-note": [
+     7
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     8
+    ],
+    "prep-a.quarter-rest": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     6,
+     8
+    ],
+    "prep-a.whole-note": [
+     8
+    ]
+   },
+   "song": "crunchy-snow",
+   "songTitle": "Crunchy Snow",
+   "tempo": 96,
+   "timeSig": "4/4",
+   "title": "Crunchy Snow",
+   "version": null,
+   "words": "Crunch, crunch, crunch! boots in snow, Crunch, crunch, crunch! on we go, Crunch, crunch, crunch! falling flakes, Brr! Home!"
+  },
+  {
+   "approvedAt": "2026-12-05T03:58:57+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 2,
+    "3": 3,
+    "4": 1,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-0875747c62",
+   "featuredSkills": [
+    "level-1.thirds",
+    "prep-a.skips"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "skipping-song",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 640,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.skips",
+    "level-1.thirds"
+   ],
+   "skillId": "level-1.thirds",
+   "skillMeasures": {
+    "level-1.thirds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     4,
+     8
+    ],
+    "prep-a.half-note": [
+     2
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     5,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     5
+    ]
+   },
+   "song": "skipping-song",
+   "songTitle": "Skipping Song",
+   "tempo": 96,
+   "timeSig": "3/4",
+   "title": "Skipping Song",
+   "version": null,
+   "words": "Skip, skip, skip along, hop through the town, over lines and over spaces we go."
+  },
+  {
+   "approvedAt": "2026-12-04T15:29:58+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 5,
+    "3": 10,
+    "4": 3,
+    "5": 6,
+    "6": 4,
+    "7": 8,
+    "8": 3
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-f51e029bf7",
+   "featuredSkills": [
+    "level-1.thirds",
+    "prep-a.bass-c-scale"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "sweet-thirds",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 640,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.skips-together",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.thirds"
+   ],
+   "skillId": "level-1.thirds",
+   "skillMeasures": {
+    "level-1.thirds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-d": [
+     6,
+     7
+    ],
+    "prep-a.bass-f": [
+     2,
+     3,
+     4,
+     6,
+     7
+    ],
+    "prep-a.bass-g": [
+     2,
+     3
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     3,
+     6,
+     7
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     5
+    ],
+    "prep-a.skips-together": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     2,
+     3,
+     5
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   "song": "sweet-thirds",
+   "songTitle": "Sweet Thirds",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Sweet Thirds",
+   "version": null,
+   "words": "Crunchy candy, crack it with a crunch! Lollipops and sweet treats, crunchy, crunchy, yum!"
+  },
+  {
+   "approvedAt": "2026-12-04T15:44:46+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 2,
+    "5": 8,
+    "6": 4,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-e51aeeadde",
+   "featuredSkills": [
+    "level-1.fourths"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "up-a-fourth",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 650,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.fourths"
+   ],
+   "skillId": "level-1.fourths",
+   "skillMeasures": {
+    "level-1.fourths": [
+     1,
+     3,
+     5,
+     6
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.half-note": [
+     2,
+     4,
+     6
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.whole-note": [
+     8
+    ]
+   },
+   "song": "up-a-fourth",
+   "songTitle": "Bouncing Fireflies",
+   "tempo": 96,
+   "timeSig": "4/4",
+   "title": "Bouncing Fireflies",
+   "version": null,
+   "words": "Fireflies bounce up so high, blinking in the dark night, bouncing, bouncing, yellow lights across the sky."
+  },
+  {
+   "approvedAt": "2026-12-04T06:44:39+00:00",
+   "barNotes": {
+    "1": 6,
+    "2": 4,
+    "3": 6,
+    "4": 4,
+    "5": 6,
+    "6": 4,
+    "7": 6,
+    "8": 3
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-e604d0d112",
+   "featuredSkills": [
+    "level-1.fourths"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "mountain-morning",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 650,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.fourths"
+   ],
+   "skillId": "level-1.fourths",
+   "skillMeasures": {
+    "level-1.fourths": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "level-1.treble-a-b": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "level-1.treble-d": [
+     3,
+     6
+    ],
+    "level-1.treble-spaces": [
+     1,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     4,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "mountain-morning",
+   "songTitle": "Mountain Morning",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Mountain Morning",
+   "version": null,
+   "words": "High on the mountain the morning bells are ringing, echoing over the green valley below."
+  },
+  {
+   "approvedAt": "2026-12-04T16:01:22+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 6,
+    "3": 5,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 5,
+    "8": 3
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Traditional",
+   "contentVersion": "lib-b90a42c339",
+   "featuredSkills": [
+    "level-1.fourths"
+   ],
+   "genre": "kids",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "yankee-doodle",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 650,
+   "measures": 8,
+   "phrases": 2,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.crossing",
+    "level-1.fourths"
+   ],
+   "skillId": "level-1.fourths",
+   "skillMeasures": {
+    "level-1.crossing": [
+     2,
+     4,
+     7
+    ],
+    "level-1.fourths": [
+     3,
+     6
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     2,
+     4,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4,
+     7
+    ],
+    "prep-a.treble-g": [
+     2
+    ],
+    "prep-a.whole-note": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ]
+   },
+   "song": "yankee-doodle",
+   "songTitle": "Yankee Doodle",
+   "tempo": 112,
+   "timeSig": "4/4",
+   "title": "Yankee Doodle",
+   "version": null,
+   "words": "Yankee Doodle went to town ariding on a pony, stuck a feather in his cap and called it macaroni."
+  },
+  {
+   "approvedAt": "2026-12-04T04:42:32+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-0a233040c2",
+   "featuredSkills": [
+    "level-1.fermata",
+    "level-1.fourths"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "hold-it-long",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 660,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.fourths",
+    "level-1.fermata"
+   ],
+   "skillId": "level-1.fermata",
+   "skillMeasures": {
+    "level-1.fermata": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.fourths": [
+     1,
+     2
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.treble-g": [
+     2,
+     5
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "hold-it-long",
+   "songTitle": "Hold It Long",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Hold It Long",
+   "version": null,
+   "words": "Sing a song and hold it long, then wait a while. Counting, counting, how long? on and on and on."
+  },
+  {
+   "approvedAt": "2026-12-04T04:43:06+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 2,
+    "3": 5,
+    "4": 2,
+    "5": 5,
+    "6": 3,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-588c47cf53",
+   "featuredSkills": [
+    "level-1.fermata",
+    "level-1.fourths"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "wait-for-it",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 660,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.fourths",
+    "level-1.fermata"
+   ],
+   "skillId": "level-1.fermata",
+   "skillMeasures": {
+    "level-1.fermata": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.fourths": [
+     6
+    ],
+    "level-1.treble-a-b": [
+     6
+    ],
+    "prep-a.bass-b": [
+     7
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prep-a.bass-f": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-g": [
+     2,
+     4,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     5,
+     7
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "wait-for-it",
+   "songTitle": "Wait for It",
+   "tempo": 92,
+   "timeSig": "4/4",
+   "title": "Wait for It",
+   "version": null,
+   "words": "Count to three, and wait! Hold it longer now! Then we play again, and hold the last one out!"
+  },
+  {
+   "approvedAt": "2026-12-04T16:13:45+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 2,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-8866f1a27e",
+   "featuredSkills": [
+    "level-1.fifths",
+    "level-1.fourths"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "summer-storm",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 670,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.treble-a-b",
+    "level-1.fourths",
+    "level-1.fifths"
+   ],
+   "skillId": "level-1.fifths",
+   "skillMeasures": {
+    "level-1.fifths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.fourths": [
+     3
+    ],
+    "level-1.treble-a-b": [
+     3,
+     4,
+     5
+    ],
+    "prep-a.d-e-f": [
+     1,
+     3,
+     4,
+     5,
+     7
+    ],
+    "prep-a.half-note": [
+     2,
+     4,
+     5
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     3,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.two-notes-together": [
+     5,
+     6
+    ],
+    "prep-a.whole-note": [
+     6,
+     8
+    ]
+   },
+   "song": "summer-storm",
+   "songTitle": "Summer Storm",
+   "tempo": 84,
+   "timeSig": "4/4",
+   "title": "Summer Storm",
+   "version": null,
+   "words": "Rain is falling, drip, drop, on the green leaves, drip, drop, thunder rolls, then the forest sleeps."
+  },
+  {
+   "approvedAt": "2026-12-05T00:50:40+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 4,
+    "3": 5,
+    "4": 3,
+    "5": 5,
+    "6": 4,
+    "7": 5,
+    "8": 3
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-57152441c0",
+   "featuredSkills": [
+    "level-1.fifths",
+    "level-1.treble-a-b"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "open-fifths",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 670,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.fifths"
+   ],
+   "skillId": "level-1.fifths",
+   "skillMeasures": {
+    "level-1.fifths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-a-b": [
+     6
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     5,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "open-fifths",
+   "songTitle": "Open Fifths",
+   "tempo": 96,
+   "timeSig": "3/4",
+   "title": "Open Fifths",
+   "version": null,
+   "words": "Low notes hum softly while the tune sings, C and G ringing like a deep bell."
+  },
+  {
+   "approvedAt": "2026-12-04T04:43:34+00:00",
+   "barNotes": {
+    "1": 2,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-d143bde4e8",
+   "featuredSkills": [
+    "level-1.half-rest",
+    "prep-a.quarter-rest"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "raking-leaves",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 680,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "prep-a.quarter-rest",
+    "level-1.half-rest"
+   ],
+   "skillId": "level-1.half-rest",
+   "skillMeasures": {
+    "level-1.half-rest": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     4,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     7,
+     8
+    ],
+    "prep-a.quarter-rest": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     2,
+     5
+    ]
+   },
+   "song": "raking-leaves",
+   "songTitle": "Raking Leaves",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Raking Leaves",
+   "version": null,
+   "words": "Raking, raking, leaves fall all around. Jump into the pile, then rake them up."
+  },
+  {
+   "approvedAt": "2026-12-04T16:14:53+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 2,
+    "3": 3,
+    "4": 2,
+    "5": 3,
+    "6": 2,
+    "7": 3,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-43c6cf1b14",
+   "featuredSkills": [
+    "level-1.half-rest",
+    "prep-a.bass-c"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "hat-on-a-line",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 680,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.half-rest"
+   ],
+   "skillId": "level-1.half-rest",
+   "skillMeasures": {
+    "level-1.half-rest": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     2,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     4,
+     6
+    ],
+    "prep-a.bass-g": [
+     4
+    ],
+    "prep-a.d-e-f": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     4,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     2,
+     5
+    ]
+   },
+   "song": "hat-on-a-line",
+   "songTitle": "A Hat on the Line",
+   "tempo": 96,
+   "timeSig": "4/4",
+   "title": "A Hat on the Line",
+   "version": null,
+   "words": "Little black hat sits upon three, two beats of rest, quiet for me."
+  },
+  {
+   "approvedAt": "2026-12-04T07:36:39+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 1,
+    "3": 3,
+    "4": 1,
+    "5": 3,
+    "6": 1,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-b39daa7e88",
+   "featuredSkills": [
+    "level-1.whole-rest",
+    "level-1.fourths"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "where-is-the-sun",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 690,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.fourths",
+    "level-1.whole-rest"
+   ],
+   "skillId": "level-1.whole-rest",
+   "skillMeasures": {
+    "level-1.fourths": [
+     7
+    ],
+    "level-1.treble-a-b": [
+     1,
+     5
+    ],
+    "level-1.treble-spaces": [
+     6
+    ],
+    "level-1.whole-rest": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-b": [
+     4,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     3,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     3,
+     7
+    ],
+    "prep-a.bass-d": [
+     4,
+     7
+    ],
+    "prep-a.bass-g": [
+     3,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     5
+    ],
+    "prep-a.dotted-half": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     5
+    ]
+   },
+   "song": "where-is-the-sun",
+   "songTitle": "Where Is the Sun?",
+   "tempo": 88,
+   "timeSig": "3/4",
+   "title": "Where Is the Sun?",
+   "version": null,
+   "words": "Where is the sun? Behind a cloud. Raindrops come down, splashing around."
+  },
+  {
+   "approvedAt": "2026-12-04T04:44:06+00:00",
+   "barNotes": {
+    "1": 2,
+    "2": 2,
+    "3": 3,
+    "4": 3,
+    "5": 4,
+    "6": 1,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-9c9deaec79",
+   "featuredSkills": [
+    "level-1.whole-rest",
+    "prep-a.quarter-rest"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "giant-steps",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 690,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "prep-a.quarter-rest",
+    "level-1.whole-rest"
+   ],
+   "skillId": "level-1.whole-rest",
+   "skillMeasures": {
+    "level-1.whole-rest": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-b": [
+     5,
+     6
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     5
+    ],
+    "prep-a.bass-c-scale": [
+     5
+    ],
+    "prep-a.bass-d": [
+     5
+    ],
+    "prep-a.bass-f": [
+     1,
+     2,
+     5
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     6
+    ],
+    "prep-a.d-e-f": [
+     3,
+     4,
+     7
+    ],
+    "prep-a.half-note": [
+     1,
+     2
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.quarter-rest": [
+     3,
+     4,
+     7
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     3,
+     4,
+     7
+    ],
+    "prep-a.treble-g": [
+     3,
+     7
+    ],
+    "prep-a.whole-note": [
+     6,
+     8
+    ]
+   },
+   "song": "giant-steps",
+   "songTitle": "The Giant's Footsteps",
+   "tempo": 96,
+   "timeSig": "4/4",
+   "title": "The Giant's Footsteps",
+   "version": null,
+   "words": "Big, big giant stomp, stomp, stomp, who's around? Fee, fie, foe, fum, Boom! run away home!"
+  },
+  {
+   "approvedAt": "2026-12-04T16:38:25+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-bada98bba4",
+   "featuredSkills": [
+    "level-1.half-steps",
+    "level-1.treble-spaces"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "tiny-steps",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 700,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.half-steps"
+   ],
+   "skillId": "level-1.half-steps",
+   "skillMeasures": {
+    "level-1.half-steps": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-a-b": [
+     5,
+     6,
+     7
+    ],
+    "level-1.treble-spaces": [
+     5,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.middle-c": [
+     2
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     3,
+     6
+    ],
+    "prep-a.treble-g": [
+     3,
+     5,
+     6
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "tiny-steps",
+   "songTitle": "Tiny Steps",
+   "tempo": 92,
+   "timeSig": "4/4",
+   "title": "Tiny Steps",
+   "version": null,
+   "words": "Tiny centipede feet taking tiny steps. Hundreds of feet marching, tiptoe, tiptoe, home."
+  },
+  {
+   "approvedAt": "2026-12-04T15:35:36+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 1,
+    "3": 3,
+    "4": 1,
+    "5": 3,
+    "6": 2,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-d8b38b9ab2",
+   "featuredSkills": [
+    "level-1.half-steps",
+    "prep-a.three-four"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "e-f-shuffle",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 700,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.three-four",
+    "level-1.half-steps"
+   ],
+   "skillId": "level-1.half-steps",
+   "skillMeasures": {
+    "level-1.half-steps": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-b": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.dotted-half": [
+     2,
+     4,
+     8
+    ],
+    "prep-a.half-note": [
+     6
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     5
+    ]
+   },
+   "song": "e-f-shuffle",
+   "songTitle": "Flamingo Shuffle",
+   "tempo": 96,
+   "timeSig": "3/4",
+   "title": "Flamingo Shuffle",
+   "version": null,
+   "words": "Pink flamingos, Swishy, swishy, dancing on one leg, twirling around."
+  },
+  {
+   "approvedAt": "2026-12-04T15:36:08+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 3,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-adfabc01f9",
+   "featuredSkills": [
+    "level-1.sharps",
+    "prep-a.d-e-f"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "spooky-stairs",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 710,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "level-1.sharps"
+   ],
+   "skillId": "level-1.sharps",
+   "skillMeasures": {
+    "level-1.sharps": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     6,
+     7
+    ],
+    "prep-a.middle-c": [
+     3,
+     5
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     4,
+     5
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "spooky-stairs",
+   "songTitle": "Swaying Trees",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Swaying Trees",
+   "version": null,
+   "words": "Tall trees sway, to and fro, in the windy breeze. Swishing, swaying, treetops reach for the sky."
+  },
+  {
+   "approvedAt": "2026-12-04T15:45:24+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 3,
+    "3": 4,
+    "4": 2,
+    "5": 4,
+    "6": 3,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-fd94845fe5",
+   "featuredSkills": [
+    "level-1.sharps"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "bouncing-ball",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 710,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.bass-a",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c-scale",
+    "prep-a.quarter-rest",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.fourths",
+    "level-1.sharps"
+   ],
+   "skillId": "level-1.sharps",
+   "skillMeasures": {
+    "level-1.fourths": [
+     5
+    ],
+    "level-1.sharps": [
+     2,
+     4,
+     6
+    ],
+    "level-1.treble-a-b": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "level-1.treble-d": [
+     7
+    ],
+    "level-1.treble-spaces": [
+     3,
+     7
+    ],
+    "prep-a.bass-a": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.bass-b": [
+     2,
+     6
+    ],
+    "prep-a.bass-c-scale": [
+     5
+    ],
+    "prep-a.bass-g": [
+     2,
+     6
+    ],
+    "prep-a.d-e-f": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     4
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.quarter-rest": [
+     2,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     3
+    ],
+    "prep-a.treble-g": [
+     7
+    ],
+    "prep-a.whole-note": [
+     8
+    ]
+   },
+   "song": "bouncing-ball",
+   "songTitle": "Bouncing Ball",
+   "tempo": 104,
+   "timeSig": "4/4",
+   "title": "Bouncing Ball",
+   "version": null,
+   "words": "Bouncing, bouncing, ball goes high! over the fence it flies, Bouncing, bouncing, down the street, in the ditch it stops."
+  },
+  {
+   "approvedAt": "2026-12-04T07:33:59+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 3,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-84944e0ea4",
+   "featuredSkills": [
+    "level-1.flats"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "midnight-owl",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 720,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "prep-a.quarter-rest",
+    "level-1.sharps",
+    "level-1.flats"
+   ],
+   "skillId": "level-1.flats",
+   "skillMeasures": {
+    "level-1.flats": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "level-1.sharps": [
+     5
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.half-note": [
+     4,
+     6
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     4,
+     7,
+     8
+    ],
+    "prep-a.quarter-rest": [
+     1,
+     2,
+     4
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     3,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     3,
+     5,
+     6
+    ],
+    "prep-a.whole-note": [
+     8
+    ]
+   },
+   "song": "midnight-owl",
+   "songTitle": "Midnight Owl",
+   "tempo": 84,
+   "timeSig": "4/4",
+   "title": "Midnight Owl",
+   "version": null,
+   "words": "Little owl is flying through the darkest night. Who is in the forest? Hooting in the trees."
+  },
+  {
+   "approvedAt": "2026-12-04T04:56:51+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 3,
+    "3": 5,
+    "4": 2,
+    "5": 5,
+    "6": 3,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-c8d3bc83de",
+   "featuredSkills": [
+    "level-1.flats"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "birthday-fun",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 720,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.fourths",
+    "level-1.sharps",
+    "level-1.flats"
+   ],
+   "skillId": "level-1.flats",
+   "skillMeasures": {
+    "level-1.flats": [
+     1,
+     5
+    ],
+    "level-1.fourths": [
+     2,
+     3,
+     6
+    ],
+    "level-1.sharps": [
+     1,
+     5
+    ],
+    "level-1.treble-a-b": [
+     2,
+     6
+    ],
+    "prep-a.bass-b": [
+     7
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prep-a.bass-f": [
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-g": [
+     4,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "birthday-fun",
+   "songTitle": "Birthday Fun",
+   "tempo": 104,
+   "timeSig": "4/4",
+   "title": "Birthday Fun",
+   "version": null,
+   "words": "Happy, happy birthday, we will dance and play! Balloons, presents, cake and games for ev'ryone."
+  },
+  {
+   "approvedAt": "2026-12-04T15:36:40+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 3,
+    "3": 5,
+    "4": 2,
+    "5": 5,
+    "6": 3,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-64b1a9539a",
+   "featuredSkills": [
+    "level-1.flats"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "city-lights",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 720,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.fourths",
+    "level-1.sharps",
+    "level-1.flats"
+   ],
+   "skillId": "level-1.flats",
+   "skillMeasures": {
+    "level-1.flats": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "level-1.fourths": [
+     2,
+     3,
+     6
+    ],
+    "level-1.sharps": [
+     7
+    ],
+    "level-1.treble-a-b": [
+     2,
+     7
+    ],
+    "level-1.treble-spaces": [
+     6
+    ],
+    "prep-a.bass-b": [
+     7
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prep-a.bass-f": [
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-g": [
+     4,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     3,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     2,
+     3,
+     6,
+     7
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "city-lights",
+   "songTitle": "Slow Slug Blues",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Slow Slug Blues",
+   "version": null,
+   "words": "Slow, slow, slimy slugs go sliding down the road, looking for some supper, munching on a leaf."
+  },
+  {
+   "approvedAt": "2026-12-05T00:49:04+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 1,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-97f4b2dedf",
+   "featuredSkills": [
+    "level-1.tonic-dominant",
+    "prep-a.bass-c-scale"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "home-and-away",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 730,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.tonic-dominant"
+   ],
+   "skillId": "level-1.tonic-dominant",
+   "skillMeasures": {
+    "level-1.tonic-dominant": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     6,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     7
+    ],
+    "prep-a.bass-f": [
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     5,
+     7
+    ],
+    "prep-a.d-e-f": [
+     3
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     3,
+     7
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "home-and-away",
+   "songTitle": "Home and Away",
+   "tempo": 92,
+   "timeSig": "4/4",
+   "title": "Home and Away",
+   "version": null,
+   "words": "Far away, now come home, off again, home! Deep and low, back at home, out and back, home!"
+  },
+  {
+   "approvedAt": "2026-12-04T07:34:29+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 2,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-e3674c0d0e",
+   "featuredSkills": [
+    "level-1.tonic-dominant",
+    "prep-a.bass-c"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "scooter-ride",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 730,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.tonic-dominant"
+   ],
+   "skillId": "level-1.tonic-dominant",
+   "skillMeasures": {
+    "level-1.tonic-dominant": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     4,
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     3
+    ],
+    "prep-a.treble-g": [
+     2,
+     3,
+     6
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "scooter-ride",
+   "songTitle": "Scooter Ride",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Scooter Ride",
+   "version": null,
+   "words": "Riding on my scooter all around the block and back. Pushing fast and pushing slow, I ride the whole day long."
+  },
+  {
+   "approvedAt": "2026-12-04T21:22:28+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 3,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Traditional",
+   "contentVersion": "lib-a3be250fb8",
+   "featuredSkills": [
+    "level-1.tonic-dominant",
+    "level-1.fourths"
+   ],
+   "genre": "kids",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "old-macdonald",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 730,
+   "measures": 8,
+   "phrases": 2,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.bass-c",
+    "level-1.crossing",
+    "level-1.fourths",
+    "level-1.tonic-dominant"
+   ],
+   "skillId": "level-1.tonic-dominant",
+   "skillMeasures": {
+    "level-1.crossing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "level-1.fourths": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "level-1.tonic-dominant": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     3,
+     7
+    ],
+    "prep-a.d-e-f": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     4
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   "song": "old-macdonald",
+   "songTitle": "Old MacDonald Had a Farm",
+   "tempo": 108,
+   "timeSig": "4/4",
+   "title": "Old MacDonald Had a Farm",
+   "version": null,
+   "words": "Old MacDonald had a farm, EIEIO, And on that farm he had a cow, EIEIO."
+  },
+  {
+   "approvedAt": "2026-12-04T15:37:11+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 6,
+    "3": 4,
+    "4": 3,
+    "5": 4,
+    "6": 6,
+    "7": 4,
+    "8": 3
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-33039c8c49",
+   "featuredSkills": [
+    "level-1.c-chord"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "stack-a-chord",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 740,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.c-chord"
+   ],
+   "skillId": "level-1.c-chord",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.two-notes-together": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "stack-a-chord",
+   "songTitle": "Red Roses",
+   "tempo": 92,
+   "timeSig": "4/4",
+   "title": "Red Roses",
+   "version": null,
+   "words": "Red, red roses growing up, up to the sky. Petals open in the sunshine, reaching high!"
+  },
+  {
+   "approvedAt": "2026-12-04T15:37:46+00:00",
+   "barNotes": {
+    "1": 9,
+    "2": 4,
+    "3": 9,
+    "4": 4,
+    "5": 9,
+    "6": 4,
+    "7": 6,
+    "8": 3
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-7cb011f18c",
+   "featuredSkills": [
+    "level-1.c-chord"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "clap-and-dance",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 740,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "prep-a.quarter-rest",
+    "level-1.c-chord"
+   ],
+   "skillId": "level-1.c-chord",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "prep-a.d-e-f": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.half-note": [
+     7
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     6,
+     8
+    ],
+    "prep-a.quarter-rest": [
+     1,
+     3,
+     5
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     4,
+     8
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.whole-note": [
+     8
+    ]
+   },
+   "song": "clap-and-dance",
+   "songTitle": "Clap and Dance",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Clap and Dance",
+   "version": null,
+   "words": "Clap, clap, clap, dancing round the room, clap, clap, chords go boom, boom! Clap your hands! clap, clap your hands, dance around!"
+  },
+  {
+   "approvedAt": "2026-12-04T16:13:05+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 1,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 4
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-f234cb8113",
+   "featuredSkills": [
+    "level-1.broken-chord",
+    "level-1.c-chord"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "otters-at-play",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 750,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.c-chord",
+    "level-1.broken-chord"
+   ],
+   "skillId": "level-1.broken-chord",
+   "skillMeasures": {
+    "level-1.broken-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.c-chord": [
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     6,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     3,
+     6
+    ],
+    "prep-a.bass-f": [
+     3
+    ],
+    "prep-a.bass-g": [
+     1,
+     3,
+     6
+    ],
+    "prep-a.d-e-f": [
+     2,
+     5,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     4,
+     8
+    ],
+    "prep-a.hands-at-once": [
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     2,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.two-notes-together": [
+     8
+    ]
+   },
+   "song": "otters-at-play",
+   "songTitle": "Otters at Play",
+   "tempo": 92,
+   "timeSig": "3/4",
+   "title": "Otters at Play",
+   "version": null,
+   "words": "Otters play, rolling round, in the sea, splash! down they dive, deep, deep, down, up they jump, high!"
+  },
+  {
+   "approvedAt": "2026-12-04T07:34:56+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 2,
+    "5": 4,
+    "6": 4,
+    "7": 4,
+    "8": 2
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-12aaaa8875",
+   "featuredSkills": [
+    "level-1.broken-chord",
+    "prep-a.bass-c"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "rolling-waves",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 750,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "level-1.broken-chord"
+   ],
+   "skillId": "level-1.broken-chord",
+   "skillMeasures": {
+    "level-1.broken-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     7
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     3,
+     5,
+     6
+    ]
+   },
+   "song": "rolling-waves",
+   "songTitle": "Rolling Waves",
+   "tempo": 96,
+   "timeSig": "3/4",
+   "title": "Rolling Waves",
+   "version": null,
+   "words": "Waves come rolling in to the sandy shore, then they roll away to the sea once more."
+  },
+  {
+   "approvedAt": "2026-12-04T20:39:50+00:00",
+   "barNotes": {
+    "1": 8,
+    "2": 8,
+    "3": 9,
+    "4": 7,
+    "5": 8,
+    "6": 8,
+    "7": 9,
+    "8": 4
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-2d133bf87c",
+   "featuredSkills": [
+    "level-1.i-chord",
+    "level-1.c-chord"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "flower-waltz",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 760,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.hands-together",
+    "level-1.treble-spaces",
+    "level-1.fourths",
+    "level-1.c-chord",
+    "level-1.i-chord"
+   ],
+   "skillId": "level-1.i-chord",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.fourths": [
+     6
+    ],
+    "level-1.hands-together": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "level-1.i-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-spaces": [
+     6
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     4,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     4,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     5
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "flower-waltz",
+   "songTitle": "Flower Waltz",
+   "tempo": 100,
+   "timeSig": "3/4",
+   "title": "Flower Waltz",
+   "version": null,
+   "words": "Roses, daisies, in the garden, swaying, swaying, all the day long."
+  },
+  {
+   "approvedAt": "2026-12-04T07:35:26+00:00",
+   "barNotes": {
+    "1": 10,
+    "2": 5,
+    "3": 10,
+    "4": 5,
+    "5": 10,
+    "6": 5,
+    "7": 10,
+    "8": 4
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-8a75f64b00",
+   "featuredSkills": [
+    "level-1.i-chord",
+    "level-1.c-chord"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "little-duckling",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 760,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.hands-together",
+    "level-1.treble-spaces",
+    "level-1.fourths",
+    "level-1.c-chord",
+    "level-1.i-chord"
+   ],
+   "skillId": "level-1.i-chord",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.fourths": [
+     6,
+     7
+    ],
+    "level-1.hands-together": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "level-1.i-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-spaces": [
+     6
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     4,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     2,
+     6,
+     7
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.whole-note": [
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   "song": "little-duckling",
+   "songTitle": "Little Duckling",
+   "tempo": 104,
+   "timeSig": "4/4",
+   "title": "Little Duckling",
+   "version": null,
+   "words": "Quack, quack, quack, quack, duckling, waddle to the water. Quack, quack, quack, quack, in we go and off we swim."
+  },
+  {
+   "approvedAt": "2026-12-05T04:21:13+00:00",
+   "barNotes": {
+    "1": 4,
+    "10": 6,
+    "11": 6,
+    "12": 6,
+    "13": 5,
+    "14": 5,
+    "15": 4,
+    "16": 4,
+    "2": 4,
+    "3": 5,
+    "4": 4,
+    "5": 5,
+    "6": 5,
+    "7": 4,
+    "8": 4,
+    "9": 6
+   },
+   "beats": 48.0,
+   "beyondMap": [],
+   "composer": "Traditional",
+   "contentVersion": "lib-b1e30a2ba4",
+   "featuredSkills": [
+    "level-1.i-chord",
+    "level-1.c-chord"
+   ],
+   "genre": "kids",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "row-your-boat-chords",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 760,
+   "measures": 16,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "prep-a.tie",
+    "level-1.treble-spaces",
+    "level-1.fourths",
+    "level-1.c-chord",
+    "level-1.i-chord"
+   ],
+   "skillId": "level-1.i-chord",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "level-1.fourths": [
+     9,
+     10
+    ],
+    "level-1.i-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "level-1.treble-spaces": [
+     9
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.d-e-f": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     13,
+     14,
+     15
+    ],
+    "prep-a.dotted-half": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.half-note": [
+     3,
+     5,
+     6,
+     13,
+     14
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     16
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.skips": [
+     11,
+     12
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.tie": [
+     7,
+     15
+    ],
+    "prep-a.treble-g": [
+     7,
+     8,
+     10,
+     13
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "song": "row-row-row-your-boat",
+   "songTitle": "Row, Row, Row Your Boat",
+   "tempo": 180,
+   "timeSig": "3/4",
+   "title": "Row, Row, Row Your Boat (with the C chord)",
+   "version": "With the C chord (Level 1)",
+   "words": "Row, row, row your boat gently down the stream, merrily, merrily, merrily, merrily, life is but a dream."
+  },
+  {
+   "approvedAt": "2026-12-04T15:38:17+00:00",
+   "barNotes": {
+    "1": 6,
+    "2": 5,
+    "3": 7,
+    "4": 3,
+    "5": 6,
+    "6": 5,
+    "7": 9,
+    "8": 4
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-57d0836fe2",
+   "featuredSkills": [
+    "level-1.v7-chord",
+    "level-1.c-chord"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "step-and-skip",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 770,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.seconds",
+    "level-1.fourths",
+    "level-1.c-chord",
+    "level-1.v7-chord"
+   ],
+   "skillId": "level-1.v7-chord",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "level-1.fourths": [
+     5
+    ],
+    "level-1.seconds": [
+     2,
+     4,
+     6,
+     7
+    ],
+    "level-1.v7-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-f": [
+     2,
+     4,
+     6,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     5,
+     6,
+     7
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     3
+    ],
+    "prep-a.treble-g": [
+     1,
+     3,
+     5
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   "song": "step-and-skip",
+   "songTitle": "Fairy Tree",
+   "tempo": 96,
+   "timeSig": "4/4",
+   "title": "Fairy Tree",
+   "version": null,
+   "words": "Fairies fly, fluttering all around their tree. Pretty wings glittering, dancing in the leaves."
+  },
+  {
+   "approvedAt": "2026-12-04T05:34:50+00:00",
+   "barNotes": {
+    "1": 7,
+    "2": 6,
+    "3": 6,
+    "4": 5,
+    "5": 7,
+    "6": 6,
+    "7": 6,
+    "8": 10
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Joseph Haydn",
+   "contentVersion": "lib-35624a5ab4",
+   "featuredSkills": [
+    "level-1.v7-chord",
+    "level-1.c-chord"
+   ],
+   "genre": "classical",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "surprise-theme",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 770,
+   "measures": 8,
+   "phrases": 2,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.crossing",
+    "level-1.seconds",
+    "level-1.fourths",
+    "level-1.c-chord",
+    "level-1.v7-chord"
+   ],
+   "skillId": "level-1.v7-chord",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "level-1.crossing": [
+     4
+    ],
+    "level-1.fourths": [
+     5
+    ],
+    "level-1.seconds": [
+     3,
+     4,
+     7
+    ],
+    "level-1.v7-chord": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     3,
+     4,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.treble-g": [
+     2,
+     6,
+     8
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "song": "surprise-theme",
+   "songTitle": "The Surprise",
+   "tempo": 104,
+   "timeSig": "4/4",
+   "title": "The Surprise",
+   "version": null,
+   "words": "Tiptoe, tiptoe, quiet now, ev'rybody's sleeping still, softly, softly, not a sound, all is quiet, then BOOM!"
+  },
+  {
+   "approvedAt": "2026-12-04T15:46:29+00:00",
+   "barNotes": {
+    "1": 7,
+    "2": 7,
+    "3": 6,
+    "4": 7,
+    "5": 7,
+    "6": 4,
+    "7": 6,
+    "8": 4
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-04fdc398aa",
+   "featuredSkills": [
+    "level-1.i-v7",
+    "level-1.c-chord"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "alley-cat-swing",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 780,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.seconds",
+    "level-1.fourths",
+    "level-1.c-chord",
+    "level-1.i-v7"
+   ],
+   "skillId": "level-1.i-v7",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    "level-1.fourths": [
+     6
+    ],
+    "level-1.i-v7": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.seconds": [
+     2,
+     3,
+     4,
+     6,
+     7
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    "prep-a.bass-f": [
+     2,
+     3,
+     4,
+     6,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     4,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     3,
+     5
+    ],
+    "prep-a.treble-g": [
+     5,
+     6
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     3,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "alley-cat-swing",
+   "songTitle": "Alley Cat Swing",
+   "tempo": 104,
+   "timeSig": "4/4",
+   "title": "Alley Cat Swing",
+   "version": null,
+   "words": "Alley cat is swinging down the alley late at night, he snaps his fingers, taps his foot and sings!"
+  },
+  {
+   "approvedAt": "2026-12-04T05:35:21+00:00",
+   "barNotes": {
+    "1": 7,
+    "2": 6,
+    "3": 5,
+    "4": 6,
+    "5": 7,
+    "6": 7,
+    "7": 6,
+    "8": 4
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Traditional",
+   "contentVersion": "lib-4aec02681e",
+   "featuredSkills": [
+    "level-1.i-v7",
+    "level-1.c-chord"
+   ],
+   "genre": "kids",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "mary-chords",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 780,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.seconds",
+    "level-1.c-chord",
+    "level-1.i-v7"
+   ],
+   "skillId": "level-1.i-v7",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "level-1.i-v7": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.seconds": [
+     3,
+     7
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     3,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     3,
+     4
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     4,
+     5
+    ],
+    "prep-a.treble-g": [
+     4
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "mary-had-a-little-lamb",
+   "songTitle": "Mary Had a Little Lamb",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Mary Had a Little Lamb (with I and V7)",
+   "version": "With I and V7 (Level 1)",
+   "words": "Mary had a little lamb, little lamb, little lamb, Mary had a little lamb, its fleece was white as snow."
+  },
+  {
+   "approvedAt": "2026-12-04T05:36:55+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 5,
+    "3": 4,
+    "4": 4,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 4
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-e90a25d428",
+   "featuredSkills": [
+    "level-1.ritardando",
+    "level-1.c-chord"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "evening-song",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 790,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.treble-spaces",
+    "level-1.seconds",
+    "level-1.fourths",
+    "level-1.c-chord",
+    "level-1.ritardando"
+   ],
+   "skillId": "level-1.ritardando",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "level-1.fourths": [
+     6
+    ],
+    "level-1.ritardando": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.seconds": [
+     3,
+     7
+    ],
+    "level-1.treble-spaces": [
+     6
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     3,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     5,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   "song": "evening-song",
+   "songTitle": "Evening Song",
+   "tempo": 88,
+   "timeSig": "3/4",
+   "title": "Evening Song",
+   "version": null,
+   "words": "Birds are resting, sun is low, hear the evening song slowing down."
+  },
+  {
+   "approvedAt": "2026-12-04T19:45:35+00:00",
+   "barNotes": {
+    "1": 7,
+    "2": 7,
+    "3": 6,
+    "4": 6,
+    "5": 7,
+    "6": 7,
+    "7": 6,
+    "8": 4
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-332dc2bcb6",
+   "featuredSkills": [
+    "level-1.ritardando",
+    "level-1.c-chord"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "slowing-train",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 790,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-g",
+    "prep-a.skips",
+    "prep-a.bass-c",
+    "prep-a.bass-c-scale",
+    "level-1.treble-spaces",
+    "level-1.seconds",
+    "level-1.fourths",
+    "level-1.c-chord",
+    "level-1.ritardando"
+   ],
+   "skillId": "level-1.ritardando",
+   "skillMeasures": {
+    "level-1.c-chord": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "level-1.fourths": [
+     6,
+     7
+    ],
+    "level-1.ritardando": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.seconds": [
+     3,
+     7
+    ],
+    "level-1.treble-spaces": [
+     6
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-c-scale": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-f": [
+     3,
+     7
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     4
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     2,
+     6,
+     7
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "slowing-train",
+   "songTitle": "The Slowing Train",
+   "tempo": 108,
+   "timeSig": "4/4",
+   "title": "The Slowing Train",
+   "version": null,
+   "words": "Chuga chuga down the railway on the track we speed along, now the station's coming near, as we gently slow down."
+  },
+  {
+   "approvedAt": "2026-12-04T15:45:56+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-c6384d973a",
+   "featuredSkills": [
+    "level-1.bass-g"
+   ],
+   "genre": "studies",
+   "hands": "L",
+   "hasMedia": true,
+   "id": "low-drum",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 800,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.bass-b",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "level-1.bass-g"
+   ],
+   "skillId": "level-1.bass-g",
+   "skillMeasures": {
+    "level-1.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "prep-a.bass-b": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "prep-a.bass-c": [
+     3,
+     5,
+     7
+    ],
+    "prep-a.bass-d": [
+     2,
+     6
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.middle-c": [
+     1,
+     3,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5,
+     8
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "low-drum",
+   "songTitle": "Low Drum",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Low Drum",
+   "version": null,
+   "words": "Booma, booma, beat the drum down low on G. On the bottom line, that's where you will find G."
+  },
+  {
+   "approvedAt": "2026-12-04T16:03:06+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 1,
+    "3": 3,
+    "4": 1,
+    "5": 3,
+    "6": 1,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-96a4f98c97",
+   "featuredSkills": [
+    "level-1.bass-g"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "low-g-walk",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 800,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.three-four",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.bass-g"
+   ],
+   "skillId": "level-1.bass-g",
+   "skillMeasures": {
+    "level-1.bass-g": [
+     1,
+     5,
+     6,
+     8
+    ],
+    "level-1.treble-a-b": [
+     3,
+     7
+    ],
+    "level-1.treble-spaces": [
+     4
+    ],
+    "prep-a.bass-b": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.bass-c": [
+     2,
+     5
+    ],
+    "prep-a.bass-d": [
+     5
+    ],
+    "prep-a.d-e-f": [
+     3,
+     4,
+     7
+    ],
+    "prep-a.dotted-half": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     3,
+     7
+    ]
+   },
+   "song": "low-g-walk",
+   "songTitle": "Two G's Walking",
+   "tempo": 92,
+   "timeSig": "3/4",
+   "title": "Two G's Walking",
+   "version": null,
+   "words": "Bass G steps up Treble G too, then stepping down both G's call home."
+  },
+  {
+   "approvedAt": "2026-12-04T16:39:34+00:00",
+   "barNotes": {
+    "1": 8,
+    "2": 8,
+    "3": 8,
+    "4": 2,
+    "5": 4,
+    "6": 4,
+    "7": 8,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-c6ad94d561",
+   "featuredSkills": [
+    "level-1.g-position",
+    "level-1.bass-g"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "g-scale-climb",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 810,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "level-1.hands-together",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.bass-g",
+    "level-1.g-position"
+   ],
+   "skillId": "level-1.g-position",
+   "skillMeasures": {
+    "level-1.bass-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.g-position": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.hands-together": [
+     1,
+     2,
+     3,
+     7
+    ],
+    "level-1.treble-a-b": [
+     1,
+     2,
+     3,
+     6,
+     7
+    ],
+    "level-1.treble-d": [
+     2,
+     3,
+     5
+    ],
+    "level-1.treble-spaces": [
+     1,
+     2,
+     7
+    ],
+    "prep-a.bass-b": [
+     1,
+     2,
+     3,
+     7
+    ],
+    "prep-a.bass-c": [
+     1,
+     2,
+     7
+    ],
+    "prep-a.bass-d": [
+     2,
+     3,
+     5
+    ],
+    "prep-a.bass-f": [
+     5
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     7
+    ],
+    "prep-a.half-note": [
+     5,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     5
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     3,
+     4,
+     6,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "g-scale-climb",
+   "songTitle": "A Day in Tripoli",
+   "tempo": 92,
+   "timeSig": "4/4",
+   "title": "A Day in Tripoli",
+   "version": null,
+   "words": "Beautiful day, sunshine on the sea in Tripoli! Blue skies, warm breeze, what a lovely day!"
+  },
+  {
+   "approvedAt": "2026-12-04T15:42:43+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 3,
+    "3": 5,
+    "4": 3,
+    "5": 5,
+    "6": 3,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-51a6a0a1e5",
+   "featuredSkills": [
+    "level-1.g-position",
+    "level-1.bass-g"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "elephant-dance",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 810,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.bass-g",
+    "level-1.g-position"
+   ],
+   "skillId": "level-1.g-position",
+   "skillMeasures": {
+    "level-1.bass-g": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "level-1.g-position": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-a-b": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "level-1.treble-d": [
+     2,
+     6
+    ],
+    "level-1.treble-spaces": [
+     3,
+     5
+    ],
+    "prep-a.bass-d": [
+     3,
+     7
+    ],
+    "prep-a.bass-f": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     4,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "prep-a.treble-g": [
+     1,
+     4,
+     5,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "elephant-dance",
+   "songTitle": "Elephant Dance",
+   "tempo": 96,
+   "timeSig": "4/4",
+   "title": "Elephant Dance",
+   "version": null,
+   "words": "Elephant is dancing, stomping on the green ground. Swinging trunk and shaking, what a silly sight!"
+  },
+  {
+   "approvedAt": "2026-12-04T19:44:36+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 5,
+    "3": 4,
+    "4": 4,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 4
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-7414c22a22",
+   "featuredSkills": [
+    "level-1.chords-in-g",
+    "level-1.bass-g"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "g-chord-song",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 820,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.three-four",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.seconds",
+    "level-1.c-chord",
+    "level-1.bass-g",
+    "level-1.chords-in-g"
+   ],
+   "skillId": "level-1.chords-in-g",
+   "skillMeasures": {
+    "level-1.bass-g": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "level-1.c-chord": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "level-1.chords-in-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.seconds": [
+     3,
+     7
+    ],
+    "level-1.treble-a-b": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "level-1.treble-d": [
+     2,
+     6
+    ],
+    "level-1.treble-spaces": [
+     3
+    ],
+    "prep-a.bass-c": [
+     3,
+     7
+    ],
+    "prep-a.bass-d": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     5
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   "song": "g-chord-song",
+   "songTitle": "I Miss You",
+   "tempo": 96,
+   "timeSig": "3/4",
+   "title": "I Miss You",
+   "version": null,
+   "words": "Oh, I miss you, oh, I do, ev'ry day and night I miss you."
+  },
+  {
+   "approvedAt": "2026-12-04T15:50:17+00:00",
+   "barNotes": {
+    "1": 6,
+    "10": 5,
+    "11": 7,
+    "12": 6,
+    "13": 6,
+    "14": 5,
+    "15": 7,
+    "16": 4,
+    "2": 5,
+    "3": 7,
+    "4": 6,
+    "5": 6,
+    "6": 5,
+    "7": 7,
+    "8": 4,
+    "9": 6
+   },
+   "beats": 64.0,
+   "beyondMap": [],
+   "composer": "Traditional (German folk tune)",
+   "contentVersion": "lib-54421c2c4b",
+   "featuredSkills": [
+    "level-1.chords-in-g",
+    "level-1.bass-g"
+   ],
+   "genre": "kids",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "lightly-row-in-g",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 820,
+   "measures": 16,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.seconds",
+    "level-1.c-chord",
+    "level-1.bass-g",
+    "level-1.chords-in-g"
+   ],
+   "skillId": "level-1.chords-in-g",
+   "skillMeasures": {
+    "level-1.bass-g": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     11,
+     12,
+     13,
+     15,
+     16
+    ],
+    "level-1.c-chord": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     11,
+     12,
+     13,
+     15,
+     16
+    ],
+    "level-1.chords-in-g": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "level-1.seconds": [
+     2,
+     6,
+     9,
+     10,
+     14
+    ],
+    "level-1.treble-a-b": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "level-1.treble-d": [
+     1,
+     4,
+     5,
+     7,
+     12,
+     13,
+     15
+    ],
+    "level-1.treble-spaces": [
+     2,
+     3,
+     6,
+     10,
+     12,
+     14
+    ],
+    "prep-a.bass-c": [
+     2,
+     6,
+     9,
+     10,
+     14
+    ],
+    "prep-a.bass-d": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.d-e-f": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     14,
+     15
+    ],
+    "prep-a.half-note": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     10,
+     12,
+     13,
+     14
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     13,
+     14,
+     15
+    ],
+    "prep-a.treble-g": [
+     3,
+     7,
+     8,
+     15,
+     16
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     11,
+     12,
+     13,
+     15,
+     16
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "song": "lightly-row",
+   "songTitle": "Lightly Row",
+   "tempo": 116,
+   "timeSig": "4/4",
+   "title": "Lightly Row (in G)",
+   "version": "In G (Level 1)",
+   "words": "Lightly row, lightly row, o'er the glassy waves we go; smoothly glide, smoothly glide, on the silent tide. Let the winds and waters be mingled with our melody; sing and float, sing and float, in our little boat."
+  },
+  {
+   "approvedAt": "2026-12-04T15:47:29+00:00",
+   "barNotes": {
+    "1": 2,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-f94774a9d7",
+   "featuredSkills": [
+    "level-1.accent",
+    "level-1.bass-g"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "big-brown-bear",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 830,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "prep-a.quarter-rest",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.bass-g",
+    "level-1.accent"
+   ],
+   "skillId": "level-1.accent",
+   "skillMeasures": {
+    "level-1.accent": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.bass-g": [
+     1,
+     2,
+     3,
+     8
+    ],
+    "level-1.treble-a-b": [
+     5,
+     6,
+     7
+    ],
+    "level-1.treble-d": [
+     5,
+     7
+    ],
+    "level-1.treble-spaces": [
+     5
+    ],
+    "prep-a.bass-b": [
+     3,
+     4
+    ],
+    "prep-a.bass-c": [
+     3
+    ],
+    "prep-a.bass-d": [
+     2,
+     4
+    ],
+    "prep-a.bass-f": [
+     8
+    ],
+    "prep-a.d-e-f": [
+     5,
+     6,
+     7
+    ],
+    "prep-a.half-note": [
+     6
+    ],
+    "prep-a.hands-at-once": [
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.quarter-rest": [
+     1,
+     2
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     6,
+     8
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "big-brown-bear",
+   "songTitle": "Big Brown Bear",
+   "tempo": 88,
+   "timeSig": "4/4",
+   "title": "Big Brown Bear",
+   "version": null,
+   "words": "Stomp! Stomp! Thump! Thump! here he comes again! Roaring, roaring, loud and shaking all the ground!"
+  },
+  {
+   "approvedAt": "2026-12-04T15:46:57+00:00",
+   "barNotes": {
+    "1": 5,
+    "2": 4,
+    "3": 5,
+    "4": 2,
+    "5": 5,
+    "6": 4,
+    "7": 5,
+    "8": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-9491eb094d",
+   "featuredSkills": [
+    "level-1.accent",
+    "level-1.bass-g"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "drum-accents",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 830,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.bass-g",
+    "level-1.accent"
+   ],
+   "skillId": "level-1.accent",
+   "skillMeasures": {
+    "level-1.accent": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.bass-g": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "level-1.treble-a-b": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "level-1.treble-d": [
+     5,
+     6
+    ],
+    "level-1.treble-spaces": [
+     3,
+     5,
+     7
+    ],
+    "prep-a.bass-d": [
+     3,
+     7
+    ],
+    "prep-a.bass-f": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     2,
+     5,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     4,
+     6,
+     8
+    ],
+    "prep-a.treble-g": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "drum-accents",
+   "songTitle": "Beat the Drum",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Beat the Drum",
+   "version": null,
+   "words": "Beat the drum and play it loud, accent on the one. Lean into the first beat now, marching to the drum."
+  },
+  {
+   "approvedAt": "2026-12-04T15:43:40+00:00",
+   "barNotes": {
+    "1": 1,
+    "10": 5,
+    "11": 4,
+    "12": 5,
+    "13": 3,
+    "14": 5,
+    "15": 4,
+    "16": 5,
+    "17": 2,
+    "2": 5,
+    "3": 4,
+    "4": 5,
+    "5": 3,
+    "6": 5,
+    "7": 4,
+    "8": 5,
+    "9": 3
+   },
+   "beats": 64.0,
+   "beyondMap": [],
+   "composer": "Samuel E. Goldfarb",
+   "contentVersion": "lib-62191bcb16",
+   "featuredSkills": [
+    "level-1.upbeat",
+    "level-1.bass-g"
+   ],
+   "genre": "kids",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "dreidel-song",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 840,
+   "measures": 17,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.fourths",
+    "level-1.bass-g",
+    "level-1.upbeat"
+   ],
+   "skillId": "level-1.upbeat",
+   "skillMeasures": {
+    "level-1.bass-g": [
+     2,
+     3,
+     4,
+     9,
+     10,
+     11,
+     12,
+     17
+    ],
+    "level-1.fourths": [
+     5,
+     6,
+     8,
+     16
+    ],
+    "level-1.treble-a-b": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "level-1.treble-d": [
+     1,
+     4,
+     5,
+     8,
+     10,
+     11,
+     12,
+     16
+    ],
+    "level-1.treble-spaces": [
+     4,
+     7,
+     8,
+     12,
+     14,
+     15,
+     16
+    ],
+    "level-1.upbeat": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "prep-a.bass-d": [
+     5,
+     6,
+     7,
+     8,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.bass-f": [
+     5,
+     9,
+     13,
+     17
+    ],
+    "prep-a.d-e-f": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12,
+     13,
+     16,
+     17
+    ],
+    "prep-a.dotted-half": [
+     5,
+     9,
+     13,
+     17
+    ],
+    "prep-a.half-note": [
+     3,
+     7,
+     11,
+     15
+    ],
+    "prep-a.hands-at-once": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "prep-a.middle-c": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "prep-a.skips": [
+     3,
+     4,
+     7,
+     9,
+     10,
+     11,
+     12,
+     14,
+     15
+    ],
+    "prep-a.treble-g": [
+     2,
+     3,
+     9,
+     17
+    ],
+    "prep-a.whole-note": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "song": "dreidel-song",
+   "songTitle": "I Have a Little Dreidel",
+   "tempo": 112,
+   "timeSig": "4/4",
+   "title": "I Have a Little Dreidel",
+   "version": null,
+   "words": "I have a little dreidel, I made it out of clay, and when it's dry and ready, then dreidel I shall play. Oh dreidel, dreidel, dreidel, I made it out of clay; and when it's dry and ready, then dreidel I shall play."
+  },
+  {
+   "approvedAt": "2026-12-04T15:44:10+00:00",
+   "barNotes": {
+    "1": 1,
+    "2": 5,
+    "3": 3,
+    "4": 5,
+    "5": 3,
+    "6": 5,
+    "7": 3,
+    "8": 5,
+    "9": 2
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-fd2fd741ac",
+   "featuredSkills": [
+    "level-1.upbeat",
+    "level-1.bass-g"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "soap-bubbles",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 840,
+   "measures": 9,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.dotted-half",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.bass-f",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "prep-a.bass-d",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.fourths",
+    "level-1.bass-g",
+    "level-1.upbeat"
+   ],
+   "skillId": "level-1.upbeat",
+   "skillMeasures": {
+    "level-1.bass-g": [
+     2,
+     3,
+     6,
+     7,
+     9
+    ],
+    "level-1.fourths": [
+     5
+    ],
+    "level-1.treble-a-b": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-d": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "level-1.treble-spaces": [
+     2,
+     4,
+     6
+    ],
+    "level-1.upbeat": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "prep-a.bass-d": [
+     4,
+     5,
+     8
+    ],
+    "prep-a.bass-f": [
+     4,
+     6,
+     8,
+     9
+    ],
+    "prep-a.d-e-f": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "prep-a.dotted-half": [
+     9
+    ],
+    "prep-a.half-note": [
+     3,
+     5,
+     7
+    ],
+    "prep-a.hands-at-once": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "prep-a.middle-c": [
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "prep-a.skips": [
+     3,
+     7
+    ],
+    "prep-a.treble-g": [
+     2,
+     4,
+     6,
+     9
+    ],
+    "prep-a.whole-note": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "song": "soap-bubbles",
+   "songTitle": "Soap Bubbles",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Soap Bubbles",
+   "version": null,
+   "words": "I blow a soapy bubble, floating up above, then POP! it bursts and sprinkles on my nose and chin!"
+  },
+  {
+   "approvedAt": "2026-12-04T15:48:53+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-f0e737bbaf",
+   "featuredSkills": [
+    "level-1.transposing",
+    "level-1.treble-d"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "garden-walk-in-g",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 850,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.transposing"
+   ],
+   "skillId": "level-1.transposing",
+   "skillMeasures": {
+    "level-1.transposing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-a-b": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "level-1.treble-d": [
+     2,
+     5
+    ],
+    "level-1.treble-spaces": [
+     1,
+     3,
+     5,
+     6
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "prep-a.treble-g": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "garden-walk",
+   "songTitle": "Garden Walk",
+   "tempo": 84,
+   "timeSig": "4/4",
+   "title": "Garden Walk (in G)",
+   "version": "In G",
+   "words": "Walking through the garden where the flowers grow. Little bees are humming, smoothly on they go."
+  },
+  {
+   "approvedAt": "2026-12-04T20:30:56+00:00",
+   "barNotes": {
+    "1": 7,
+    "2": 6,
+    "3": 7,
+    "4": 5,
+    "5": 7,
+    "6": 6,
+    "7": 7,
+    "8": 8
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Ludwig van Beethoven",
+   "contentVersion": "lib-a9649b4873",
+   "featuredSkills": [
+    "level-1.transposing",
+    "level-1.bass-g"
+   ],
+   "genre": "classical",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "joyful-in-g",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 850,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.two-notes-together",
+    "prep-a.hands-at-once",
+    "prep-a.d-e-f",
+    "prep-a.bass-d",
+    "prep-a.bass-c",
+    "level-1.treble-a-b",
+    "level-1.treble-spaces",
+    "level-1.treble-d",
+    "level-1.seconds",
+    "level-1.c-chord",
+    "level-1.bass-g",
+    "level-1.transposing"
+   ],
+   "skillId": "level-1.transposing",
+   "skillMeasures": {
+    "level-1.bass-g": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "level-1.c-chord": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "level-1.seconds": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "level-1.transposing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-a-b": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.treble-d": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "level-1.treble-spaces": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "prep-a.bass-c": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "prep-a.bass-d": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     4,
+     8
+    ],
+    "prep-a.hands-at-once": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.middle-c": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     3,
+     7,
+     8
+    ],
+    "prep-a.two-notes-together": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ],
+    "prep-a.whole-note": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "song": "joyful-joyful",
+   "songTitle": "Joyful, Joyful",
+   "tempo": 100,
+   "timeSig": "4/4",
+   "title": "Joyful, Joyful (in G)",
+   "version": "In G (Level 1)",
+   "words": "Joyful, joyful, we adore Thee, God of glory, Lord of love; hearts unfold like flow'rs before Thee, op'ning to the sun above."
+  },
+  {
+   "approvedAt": "2026-12-04T16:26:06+00:00",
+   "barNotes": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 4,
+    "6": 3,
+    "7": 4,
+    "8": 1
+   },
+   "beats": 32.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-968149bf19",
+   "featuredSkills": [
+    "level-1.other-five-finger-scales",
+    "level-1.sharps"
+   ],
+   "genre": "studies",
+   "hands": "R",
+   "hasMedia": true,
+   "id": "d-position-dance",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 860,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.whole-note",
+    "prep-a.middle-c",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.skips",
+    "level-1.treble-a-b",
+    "level-1.sharps",
+    "level-1.other-five-finger-scales"
+   ],
+   "skillId": "level-1.other-five-finger-scales",
+   "skillMeasures": {
+    "level-1.other-five-finger-scales": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.sharps": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ],
+    "level-1.treble-a-b": [
+     2,
+     5,
+     6
+    ],
+    "prep-a.d-e-f": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.half-note": [
+     2,
+     6
+    ],
+    "prep-a.middle-c": [
+     7
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.skips": [
+     2,
+     4
+    ],
+    "prep-a.treble-g": [
+     1,
+     3,
+     5,
+     6,
+     7
+    ],
+    "prep-a.whole-note": [
+     4,
+     8
+    ]
+   },
+   "song": "d-position-dance",
+   "songTitle": "Dancing in D",
+   "tempo": 96,
+   "timeSig": "4/4",
+   "title": "Dancing in D",
+   "version": null,
+   "words": "Dancing in the key of D with F sharp too. Up and down, the pattern's the same in ev'ry key."
+  },
+  {
+   "approvedAt": "2026-12-04T20:38:49+00:00",
+   "barNotes": {
+    "1": 3,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 3,
+    "6": 2,
+    "7": 3,
+    "8": 1
+   },
+   "beats": 24.0,
+   "beyondMap": [],
+   "composer": "Piano-Master",
+   "contentVersion": "lib-4527b43f63",
+   "featuredSkills": [
+    "level-1.other-five-finger-scales",
+    "level-1.sharps"
+   ],
+   "genre": "studies",
+   "hands": "RL",
+   "hasMedia": true,
+   "id": "climbing-in-d",
+   "keyboardSize": 61,
+   "kind": "song",
+   "level": "Level 1",
+   "mapPoint": 860,
+   "measures": 8,
+   "phrases": 4,
+   "requiredSkills": [
+    "prep-a.sitting",
+    "prep-a.half-note",
+    "prep-a.hands-take-turns",
+    "prep-a.dotted-half",
+    "prep-a.treble-g",
+    "prep-a.d-e-f",
+    "prep-a.bass-b",
+    "prep-a.three-four",
+    "prep-a.bass-a",
+    "prep-a.bass-g",
+    "prep-a.bass-d",
+    "prep-a.bass-c-scale",
+    "level-1.treble-a-b",
+    "level-1.sharps",
+    "level-1.other-five-finger-scales"
+   ],
+   "skillId": "level-1.other-five-finger-scales",
+   "skillMeasures": {
+    "level-1.other-five-finger-scales": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "level-1.sharps": [
+     1,
+     4,
+     5,
+     7
+    ],
+    "level-1.treble-a-b": [
+     6
+    ],
+    "prep-a.bass-a": [
+     3
+    ],
+    "prep-a.bass-b": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "prep-a.bass-c-scale": [
+     1
+    ],
+    "prep-a.bass-d": [
+     1
+    ],
+    "prep-a.bass-g": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "prep-a.d-e-f": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.dotted-half": [
+     2,
+     4,
+     8
+    ],
+    "prep-a.half-note": [
+     3,
+     6
+    ],
+    "prep-a.hands-take-turns": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.sitting": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.three-four": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "prep-a.treble-g": [
+     6,
+     7
+    ]
+   },
+   "song": "climbing-in-d",
+   "songTitle": "Wild Horses",
+   "tempo": 92,
+   "timeSig": "3/4",
+   "title": "Wild Horses",
+   "version": null,
+   "words": "Wild horses run far and free, galloping over the hills and plains."
+  },
+  {
    "approvedAt": "2026-10-01T05:25:41+00:00",
    "barNotes": {
     "1": 2,
@@ -10289,15 +22898,13 @@
    },
    "beats": 96.0,
    "beyondMap": [
-    "right hand A4 to D5",
-    "right hand intervals of 4ths",
     "note lengths 0.5, 1.5 beats",
     "key signature +1"
    ],
    "composer": "Traditional (New Britain)",
    "contentVersion": "lib-b991cb869e",
    "featuredSkills": [
-    "prep-a.tie"
+    "level-1.fourths"
    ],
    "genre": "hymns",
    "hands": "R",
@@ -10306,7 +22913,7 @@
    "keyboardSize": 61,
    "kind": "song",
    "level": "test",
-   "mapPoint": 450,
+   "mapPoint": 650,
    "measures": 34,
    "phrases": 8,
    "requiredSkills": [
@@ -10318,11 +22925,36 @@
     "prep-a.d-e-f",
     "prep-a.three-four",
     "prep-a.skips",
-    "prep-a.tie"
+    "prep-a.tie",
+    "level-1.treble-a-b",
+    "level-1.treble-d",
+    "level-1.fourths"
    ],
    "seeded": true,
    "skillId": null,
    "skillMeasures": {
+    "level-1.fourths": [
+     2,
+     6,
+     8,
+     11,
+     14
+    ],
+    "level-1.treble-a-b": [
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     14,
+     15
+    ],
+    "level-1.treble-d": [
+     8,
+     9,
+     10
+    ],
     "prep-a.d-e-f": [
      1,
      3,

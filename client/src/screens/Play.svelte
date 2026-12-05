@@ -94,6 +94,19 @@
   const chordsOn = $derived(app.prefs.chords ?? false);
   const running = $derived(uiState === "countin" || uiState === "playing" || uiState === "gliding");
   const needPiano = $derived(mode !== "listen" && app.inputStatus !== "connected");
+  // why the song stopped by itself (v0.58): the audio stopped, or the piano disconnected mid-play
+  let stopNotice = $state("");
+  let wasConnected = untrack(() => app.inputStatus === "connected");
+  $effect(() => {
+    const connected = app.inputStatus === "connected";
+    if (wasConnected && !connected && !app.micMode) {
+      if (player && mode === "play" && running) player.pause();
+      stopNotice = "The piano disconnected. Check that it's switched on and its USB cable is plugged in; play carries on when you tap Play.";
+    } else if (connected && !wasConnected && stopNotice.startsWith("The piano disconnected")) {
+      stopNotice = "";
+    }
+    wasConnected = connected;
+  });
   const sectionLabel = $derived(section && tl && piece ? barsOf(section[0], section[1]) : "All bars");
   const flats = $derived((piece?.notation.header.keySig ?? 0) < 0);
   // In a Guided session, "Next" moves on after the result (arch §8.5); a reward pick counts too.
@@ -169,6 +182,7 @@
       player = new Player(p, tl, app.audio, () => app.settings, {
         state: (s) => {
           uiState = s;
+          if (s === "countin" || s === "gliding") stopNotice = "";
           if (s === "playing") clearGlow();
           // a stop, a start, a resume after a pause, a rewind or a loop: the marks of keys as played
           // go (a pause and the end keep them, to look at)
@@ -240,6 +254,10 @@
         },
         loading: (f) => { loadingFrac = f; },
         error: (m) => { error = m; api.log("error", "play screen: " + m, { piece: id }); },
+        stalled: (state) => {
+          stopNotice = "The sound stopped: the iPad paused its audio, which can happen when the piano is switched on or plugged in. Tap Play or Listen to carry on.";
+          api.log("warning", "play screen: the audio stopped while playing", { piece: id, audioState: state, input: app.pianoName });
+        },
       }, preset);
       if (opened?.bars) itemSection = phrasesFor(opened.bars);
       else if (sectionItem && opened!.section! < tl.phrases.length) itemSection = [opened!.section!, opened!.section!];
@@ -701,6 +719,8 @@
     {/if}
     {#if error}
       <div class="message error">{error}</div>
+    {:else if stopNotice && !running && !result}
+      <div class="message stop-notice">{stopNotice}</div>
     {:else if needPiano && !running && !result}
       <div class="message">{app.micMode ? "The microphone isn't on: see Config › Device settings, or choose Listen." : "Connect the piano to play along, or choose Listen."}</div>
     {/if}
@@ -905,6 +925,7 @@
   @keyframes mark-in { from { opacity: 0; } }
   .message { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); background: #fff4d6; border: 1px solid #efd58a; border-radius: 12px; padding: 10px 16px; }
   .message.error { background: #fde8e6; border-color: #f0b3ac; }
+  .message.stop-notice { max-width: 80%; text-align: center; font-weight: 700; }
   .octave-hint {
     position: absolute; left: 50%; top: 10px; transform: translateX(-50%); max-width: 80%; text-align: center;
     background: #fff4d6; border: 1px solid #efd58a; border-radius: 12px; padding: 8px 16px; font-weight: 700;

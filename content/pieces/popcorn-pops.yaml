@@ -1,0 +1,24 @@
+# Curriculum song (Level 1, level-1.staccato). Original music and words for this app.
+title: "Popcorn Pops"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: R
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/popcorn-pops.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Popcorn Pops
+  M:4/4
+  L:1/4
+  Q:1/4=92
+  K:C
+  !1!.C .D .E z | .E .F .G z | .G .F .E .D | .C .C .C z | .E .E .G .G | .F .F .D z | .E .D .C .D | C3 z |]
+  w: Pop! Pop! Pop! Pop-corn hops! Jump-ing in the pan it pops! Hot and hap-py, up they go, bounc-ing high and low.

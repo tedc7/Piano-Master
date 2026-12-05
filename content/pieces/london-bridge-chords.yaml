@@ -1,0 +1,34 @@
+# Curriculum song (Level 1, level-1.i-v7). London Bridge Is Falling Down, an English nursery rhyme printed from the 1700s; public domain. Our own arrangement.
+title: "London Bridge (with I and V7)"
+composer: Traditional
+song: london-bridge
+songTitle: "London Bridge"
+version: "With I and V7 (Level 1)"
+genre: kids
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/london-bridge-chords.yaml
+license:
+  composition: public-domain
+  edition: original (our own arrangement)
+  evidence: "traditional English nursery rhyme, printed from the 18th century (Wikipedia, London Bridge Is Falling Down); public domain"
+tempoSource: "a children's song tempo, about 104 a minute"
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:London Bridge (with I and V7)
+  M:4/4
+  L:1/4
+  Q:1/4=104
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] "C"!5!G3/2 A/ G F | E F G2 | "G7"D E F2 | "C"E F G2 | G3/2 A/ G F | E F G2 | "G7"D2 G2 | "C"E C3 |]
+  w: Lon-don Bridge is fall-ing down, fall-ing down, fall-ing down, Lon-don Bridge is fall-ing down, my fair la-dy.
+  [V:LH] !5!!3!!1![C,E,G,]4 | [C,E,G,]4 | !2!!1![F,G,]4 | [C,E,G,]4 | [C,E,G,]4 | [C,E,G,]4 | [F,G,]4 | [C,E,G,]4 |]

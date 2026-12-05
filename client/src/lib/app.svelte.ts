@@ -97,6 +97,14 @@ class AppState {
     this.mic = new MicInput(this.audio, () => this.device.micSensitivity, () => this.device.micVoiceProcessing,
                             () => this.device.keyboardSize);
     this.input = new PianoInput(this.midi, this.mic, () => this.device.inputMode);
+    // the audio's state in the logs (v0.58): iPadOS stops it when the audio route changes (a USB
+    // piano switched on, a call), and a stopped audio clock froze the Play screen; a new context
+    // replaces a stopped one, and the microphone, which listens through it, starts again
+    this.audio.onStateChange((state, rebuilt) => {
+      api.log(state === "running" && !rebuilt ? "info" : "warning", rebuilt ? "audio restarted (a new audio context)" : `audio ${state}`,
+              { input: this.input.inputName, hidden: document.hidden });
+      if (rebuilt && this.micMode) void this.mic.restart();
+    });
     this.input.onChange(() => {
       if (this.input.status !== this.inputStatus || this.input.inputName !== this.pianoName) {
         api.log("info", `${this.device.inputMode === "mic" ? "Microphone" : "MIDI"} ${this.input.status}`,

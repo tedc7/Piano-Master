@@ -17,6 +17,7 @@ from __future__ import annotations
 import copy
 import json
 import math
+import re
 import shutil
 import subprocess
 import sys
@@ -37,6 +38,7 @@ MAJOR_KEYS = ["Cb", "Gb", "Db", "Ab", "Eb", "Bb", "F", "C", "G", "D", "A", "E", 
 MINOR_KEYS = ["Abm", "Ebm", "Bbm", "Fm", "Cm", "Gm", "Dm", "Am", "Em", "Bm", "F#m", "C#m", "G#m", "D#m", "A#m"]
 KEYS_FIFTHS = {**{k: i - 7 for i, k in enumerate(MAJOR_KEYS)}, **{k: i - 7 for i, k in enumerate(MINOR_KEYS)}}
 SEEDS = tuple(831001 + i for i in range(24))
+DUET = 100       # a duet's second voice: its takes are numbered from 101 (v0.58)
 
 HOLD = "\u2011"            # a syllable YuE2 would skip inside a word: a hyphen in YuE2's lyrics, none for the aligner
 
@@ -88,6 +90,15 @@ def pc(name: str) -> int:
 
 
 SING_LOW, SING_HIGH = 57, 77      # A3..F5: where the vocal is asked to sing
+# a man's voice (its style says so) a few notes lower, G3..C5 written: YuE2 sings an octave below the
+# ABC, and a man's tune lifted to sing near middle C was heard as a woman's (Yankee Doodle, Old
+# MacDonald, Low Drum and Bouncing Ball, 41-60% male; every man's take sung at 135-195 Hz passed, Dec 4, 2026)
+MAN_LOW, MAN_HIGH = 55, 72
+
+
+def man_voice(style: str | None) -> bool:
+    s = (style or "").lower()
+    return "female" not in s and "woman" not in s and ("male" in s or " man" in s)
 
 
 def move(ns: list[dict], k: int) -> None:
@@ -113,7 +124,7 @@ def line_as_written(mel: list[dict]) -> list[dict]:
              "songBeat": "0", "notes": len(mel)}]
 
 
-def singable(mel: list[dict], phrases: list) -> list[dict]:
+def singable(mel: list[dict], phrases: list, low: int = SING_LOW, high: int = SING_HIGH) -> list[dict]:
     """Move each hand's passage (its notes until the other hand takes over) by whole octaves so most
     of them lie in SING_LOW..SING_HIGH, the smallest move first: a left hand written two octaves down
     is sung where a voice can sing it. A whole passage moves together, so a leap the song makes
@@ -131,7 +142,7 @@ def singable(mel: list[dict], phrases: list) -> list[dict]:
         passages[-1].append(n)
     groups: list[list[dict]] = []
     for ns in passages:
-        if max(n["pitch"] for n in ns) - min(n["pitch"] for n in ns) <= SING_HIGH - SING_LOW:
+        if max(n["pitch"] for n in ns) - min(n["pitch"] for n in ns) <= high - low:
             groups.append(ns)
             continue
         for n in ns:                         # too wide to sing as one: phrase by phrase
@@ -140,7 +151,7 @@ def singable(mel: list[dict], phrases: list) -> list[dict]:
             groups[-1].append(n)
     changes = []
     for ns in groups:
-        k = min(range(-3, 4), key=lambda k: (sum(not SING_LOW <= n["pitch"] + 12 * k <= SING_HIGH for n in ns), abs(k)))
+        k = min(range(-3, 4), key=lambda k: (sum(not low <= n["pitch"] + 12 * k <= high for n in ns), abs(k)))
         if not k:
             continue
         move(ns, k)
@@ -246,7 +257,7 @@ def felt(nota: dict) -> tuple[dict, Fraction]:
     return out, k
 
 
-def export(nota: dict, denom: int = 32, octave: int = 0, line: str | None = None) -> tuple[str, str, dict]:
+def export(nota: dict, denom: int = 32, octave: int = 0, line: str | None = None, man: bool = False) -> tuple[str, str, dict]:
     """(native ABC, lyrics, abcmap) for YuE2: one attack per syllable, chords, the "Oh" lead-in.
     abcmap's beats are ABC beats; `songPadBeats` is the lead-in in the song's own beats."""
     nota, scale = felt(nota)
@@ -257,7 +268,8 @@ def export(nota: dict, denom: int = 32, octave: int = 0, line: str | None = None
     mel, changes = syllabic_melody(merged_melody(unrolled))
     if not mel:
         raise ValueError("no sung syllables: the vocal needs lyrics under the melody")
-    changes += line_as_written(mel) if line == "as-written" else singable(mel, nota["phrases"])
+    changes += (line_as_written(mel) if line == "as-written"
+                else singable(mel, nota["phrases"], *((MAN_LOW, MAN_HIGH) if man else (SING_LOW, SING_HIGH))))
     if octave:      # the piece's `media: {vocal_octave: N}`: the whole vocal N octaves away, leaps kept
         move(mel, octave)
         changes.append({"change": f"the whole vocal {abs(octave)} octave{'s' if abs(octave) > 1 else ''} "
@@ -400,15 +412,46 @@ def export(nota: dict, denom: int = 32, octave: int = 0, line: str | None = None
     return abc, "\n".join(lyrics).strip() + "\n", abcmap
 
 
+def respelled(lyrics: str, rows: list[dict], sing: dict | None) -> tuple[str, list[dict]]:
+    """The singer's spelling of a word YuE2 says wrong (`media: {sing: {centipede: cen-ti-peed}}`): in
+    the lyrics it reads and the syllables timing them, never in the song's own words or the checks.
+    The sung spelling has the word's syllables, split by hyphens (joined in the lyrics) or spaces. Tiny Steps' "centipede" ended in "ped"
+    and Big Moon's "shin-ing" was heard as other syllables (the parent, Dec 4, 2026)."""
+    if not sing:
+        return lyrics, rows
+    rows = [dict(r) for r in rows]
+    bare = lambda t: re.sub(r"[^\w']", "", t).lower()
+    for word, sung in sing.items():
+        # the lyrics hold a word's syllables joined ("Chug-a" reads "Chuga"); the sung spelling's
+        # hyphens join syllables there too, its spaces keep them apart ("ee eye ee eye oh" for E-I-E-I-O)
+        parts = re.split(r"[-\s]+", str(sung).strip())
+        text = str(sung).strip().replace("-", "")
+        joined = re.sub(r"[-\s]", "", word)
+        lyrics = re.sub(rf"(?<![\w']){re.escape(joined)}(?![\w'])", lambda m: text if not m.group(0)[0].isupper()
+                        else text[0].upper() + text[1:], lyrics, flags=re.IGNORECASE)
+        n, found = len(parts), 0
+        for i in range(len(rows) - n + 1):
+            if "".join(bare(r["syllable"]) for r in rows[i:i + n]) == bare(word):
+                for j, (r, part) in enumerate(zip(rows[i:i + n], parts)):
+                    tail = re.sub(r"^[\w']+", "", r["syllable"])          # keep the punctuation after it
+                    r["syllable"] = (part.capitalize() if j == 0 and r["syllable"][:1].isupper() else part.lower()) + tail
+                found += 1
+        if not found:
+            raise ValueError(f"sing: {word!r} isn't sung in this song, as {n} syllables")
+    return lyrics, rows
+
+
 def write_inputs(piece: Piece) -> Path:
     """build the YuE2 inputs in the piece's work folder; returns the folder."""
     out = piece.work / "yue2"
     out.mkdir(parents=True, exist_ok=True)
-    abc, lyrics, abcmap = export(piece.nota, octave=int(piece.spec.get("vocal_octave", 0)), line=piece.spec.get("vocal_line"))
+    abc, lyrics, abcmap = export(piece.nota, octave=int(piece.spec.get("vocal_octave", 0)), line=piece.spec.get("vocal_line"),
+                                 man=man_voice(piece.spec.get("vocal_style")))
+    rows = [{"syllable": "Oh", "beat": "0"}] + [{"syllable": r["syllable"], "beat": r["beat"]} for r in abcmap["syllables"]]
+    lyrics, rows = respelled(lyrics, rows, piece.spec.get("sing"))
     (out / "score.abc").write_text(abc)
     (out / "lyrics.txt").write_text(lyrics)
     (out / "abcmap.json").write_text(json.dumps(abcmap, indent=1, ensure_ascii=False) + "\n")
-    rows = [{"syllable": "Oh", "beat": "0"}] + [{"syllable": r["syllable"], "beat": r["beat"]} for r in abcmap["syllables"]]
     (out / "syllables.json").write_text(json.dumps({"syllables": rows}, ensure_ascii=False, indent=0) + "\n")
     spec = piece.spec
     meter = abc.split("\nM:")[1].split("\n")[0]
@@ -420,6 +463,26 @@ def write_inputs(piece: Piece) -> Path:
             if spec.get(k):
                 req[k] = spec[k]
         (out / f"request-s{i}.json").write_text(json.dumps(req, indent=1) + "\n")
+    duet = spec.get("duet")
+    if duet:
+        # the second voice (v0.58): the same words and beats in its own style and octave, its own
+        # inputs and takes (101, 102...), joined with the first voice's where it sings
+        d = piece.work / "yue2-duet"
+        d.mkdir(parents=True, exist_ok=True)
+        abc2, lyrics2, abcmap2 = export(piece.nota, octave=int(duet.get("vocal_octave", 0)), line=spec.get("vocal_line"),
+                                        man=man_voice(duet.get("vocal_style")))
+        if abcmap2["words"] != abcmap["words"] or abcmap2["padBeats"] != abcmap["padBeats"]:
+            raise ValueError(f"{piece.pid}: the duet's second voice doesn't line up with the first")
+        (d / "score.abc").write_text(abc2)
+        (d / "lyrics.txt").write_text(lyrics)          # the first voice's, with any `sing:` spelling
+        (d / "abcmap.json").write_text(json.dumps(abcmap2, indent=1, ensure_ascii=False) + "\n")
+        (d / "syllables.json").write_text((out / "syllables.json").read_text())
+        for i, seed in enumerate(SEEDS, 1):
+            req = {"id": f"{piece.pid}-s{DUET + i}", "title": piece.title, "profile": "piano-master", "genre": piece.genre[0],
+                   "language": "English", "key": abcmap2["key"], "meter": meter, "tempo_bpm": abcmap2["bpm"], "score_abc_path": "score.abc",
+                   "lyrics_path": "lyrics.txt", "syllables_path": "syllables.json", "seed": seed, "formats": ["flac"],
+                   "vocal_style": duet["vocal_style"]}
+            (d / f"request-s{DUET + i}.json").write_text(json.dumps(req, indent=1) + "\n")
     return out
 
 
@@ -439,10 +502,11 @@ def stale(folder: Path, inputs: Path, request: dict | None = None) -> bool:
 
 def render(piece: Piece, take: int, dry_run: bool = False) -> dict:
     """Render take `take` (1-3: the seed) into work/<pid>/renders/<pid>-s<take>/, unless it's there."""
-    req = piece.work / "yue2" / f"request-s{take}.json"
+    inputs = piece.work / ("yue2-duet" if take > DUET else "yue2")     # a duet's second voice (v0.58)
+    req = inputs / f"request-s{take}.json"
     renders = piece.work / "renders"
     folder = renders / f"{piece.pid}-s{take}"
-    if folder.exists() and (stale(folder, piece.work / "yue2", json.loads(req.read_text()) if req.exists() else None)
+    if folder.exists() and (stale(folder, inputs, json.loads(req.read_text()) if req.exists() else None)
                             or not (folder / "report.json").exists()):
         shutil.rmtree(folder)          # made from other inputs (the piece changed), or cut off: render again
     if (folder / "report.json").exists() and not dry_run:

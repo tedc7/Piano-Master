@@ -1,0 +1,696 @@
+{
+ "barNotes": {
+  "1": 2,
+  "2": 2,
+  "3": 2,
+  "4": 1,
+  "5": 2,
+  "6": 2,
+  "7": 2,
+  "8": 1
+ },
+ "beyondMap": [],
+ "composer": "Piano-Master",
+ "contentVersion": "lib-8cf6141095",
+ "display": {
+  "fingers": null,
+  "letters": null
+ },
+ "featuredSkills": [
+  "level-1.mezzo-piano",
+  "prep-a.bass-c-scale"
+ ],
+ "fingeringSource": "mixed",
+ "genre": "studies",
+ "hands": "L",
+ "id": "garden-snail",
+ "info": {
+  "checks": {
+   "bleedDb": -34.1,
+   "firstWordSung": true,
+   "flags": [],
+   "grid100": {
+    "median_ms": 11.4,
+    "p95_ms": 82.9,
+    "share_over_50ms": 0.071,
+    "windows": 28
+   },
+   "grid50": {
+    "median_ms": 33.9,
+    "p95_ms": 229.8,
+    "share_over_50ms": 0.346,
+    "windows": 26
+   },
+   "heard": "Oh, garden snails so slow and low, leaving silver on the way.",
+   "melodyStretches": [],
+   "notesOnPitch": 1.0,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -1.5,
+   "voice": {
+    "asked": "male",
+    "female": 0.001,
+    "male": 0.999
+   },
+   "wordStretches": [],
+   "wordsHeard": 1.0,
+   "wordsOff": 0.273,
+   "worstPhraseMs": 4.5
+  },
+  "engine": "YuE2 vocal",
+  "hands": "L",
+  "level": "Level 1",
+  "license": {
+   "composition": "original",
+   "edition": "original"
+  },
+  "lyrics": "1. Garden snail so slow and low, leaving silver on the way.",
+  "notes": [
+   "Curriculum song (Level 1, level-1.mezzo-piano). Original music and words for this app."
+  ],
+  "source": {
+   "site": "Piano-Master",
+   "url": "https://github.com/tedc7/Piano-Master/blob/main/content/pieces/garden-snail.yaml"
+  },
+  "sourceIds": []
+ },
+ "keyboardSize": 61,
+ "kind": "song",
+ "level": "Level 1",
+ "mapPoint": 570,
+ "media": {
+  "bpm": 80.0,
+  "check": {
+   "bleedDb": -34.1,
+   "firstWordSung": true,
+   "flags": [],
+   "grid100": {
+    "median_ms": 11.4,
+    "p95_ms": 82.9,
+    "share_over_50ms": 0.071,
+    "windows": 28
+   },
+   "grid50": {
+    "median_ms": 33.9,
+    "p95_ms": 229.8,
+    "share_over_50ms": 0.346,
+    "windows": 26
+   },
+   "heard": "Oh, garden snails so slow and low, leaving silver on the way.",
+   "melodyStretches": [],
+   "notesOnPitch": 1.0,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -1.5,
+   "voice": {
+    "asked": "male",
+    "female": 0.001,
+    "male": 0.999
+   },
+   "wordStretches": [],
+   "wordsHeard": 1.0,
+   "wordsOff": 0.273,
+   "worstPhraseMs": 4.5
+  },
+  "engine": "YuE2 vocal",
+  "padBeats": 3.0,
+  "presets": {
+   "100": {
+    "ratio": 1.0,
+    "vocals": {
+     "bytes": 491040,
+     "url": "/api/library/media/garden-snail/vocals_100.mp3"
+    }
+   },
+   "50": {
+    "ratio": 0.5,
+    "vocals": {
+     "bytes": 980640,
+     "url": "/api/library/media/garden-snail/vocals_50.mp3"
+    }
+   },
+   "75": {
+    "ratio": 0.75,
+    "vocals": {
+     "bytes": 654240,
+     "url": "/api/library/media/garden-snail/vocals_75.mp3"
+    }
+   },
+   "90": {
+    "ratio": 0.9,
+    "vocals": {
+     "bytes": 545280,
+     "url": "/api/library/media/garden-snail/vocals_90.mp3"
+    }
+   }
+  },
+  "take": "garden-snail-s3 (dtw)"
+ },
+ "notation": {
+  "chordSymbols": [],
+  "dynamics": [
+   {
+    "beat": 0.0,
+    "mark": "mp"
+   },
+   {
+    "beat": 12.0,
+    "mark": "p"
+   },
+   {
+    "beat": 18.0,
+    "mark": "mp"
+   }
+  ],
+  "graces": [],
+  "header": {
+   "barLength": 3.0,
+   "keySig": 0,
+   "pickupBeats": 0.0,
+   "range": [
+    48,
+    55
+   ],
+   "staves": [
+    "bass"
+   ],
+   "tempo": 80,
+   "timeSig": "3/4"
+  },
+  "length": 24.0,
+  "lyrics": [
+   {
+    "note": 0,
+    "syllabic": "begin",
+    "text": "Gar",
+    "verse": 1
+   },
+   {
+    "note": 1,
+    "syllabic": "end",
+    "text": "den",
+    "verse": 1
+   },
+   {
+    "note": 2,
+    "syllabic": "single",
+    "text": "snail",
+    "verse": 1
+   },
+   {
+    "note": 3,
+    "syllabic": "single",
+    "text": "so",
+    "verse": 1
+   },
+   {
+    "note": 4,
+    "syllabic": "single",
+    "text": "slow",
+    "verse": 1
+   },
+   {
+    "note": 5,
+    "syllabic": "single",
+    "text": "and",
+    "verse": 1
+   },
+   {
+    "note": 6,
+    "syllabic": "single",
+    "text": "low,",
+    "verse": 1
+   },
+   {
+    "note": 7,
+    "syllabic": "begin",
+    "text": "leav",
+    "verse": 1
+   },
+   {
+    "note": 8,
+    "syllabic": "end",
+    "text": "ing",
+    "verse": 1
+   },
+   {
+    "note": 9,
+    "syllabic": "begin",
+    "text": "sil",
+    "verse": 1
+   },
+   {
+    "note": 10,
+    "syllabic": "end",
+    "text": "ver",
+    "verse": 1
+   },
+   {
+    "note": 11,
+    "syllabic": "single",
+    "text": "on",
+    "verse": 1
+   },
+   {
+    "note": 12,
+    "syllabic": "single",
+    "text": "the",
+    "verse": 1
+   },
+   {
+    "note": 13,
+    "syllabic": "single",
+    "text": "way.",
+    "verse": 1
+   }
+  ],
+  "measures": [
+   {
+    "duration": 3.0,
+    "number": 1,
+    "start": 0.0
+   },
+   {
+    "duration": 3.0,
+    "number": 2,
+    "start": 3.0
+   },
+   {
+    "duration": 3.0,
+    "number": 3,
+    "start": 6.0
+   },
+   {
+    "duration": 3.0,
+    "number": 4,
+    "start": 9.0
+   },
+   {
+    "duration": 3.0,
+    "number": 5,
+    "start": 12.0
+   },
+   {
+    "duration": 3.0,
+    "number": 6,
+    "start": 15.0
+   },
+   {
+    "duration": 3.0,
+    "number": 7,
+    "start": 18.0
+   },
+   {
+    "duration": 3.0,
+    "number": 8,
+    "start": 21.0
+   }
+  ],
+  "notes": [
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 0.0,
+    "velocity": 60,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 53,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "F"
+    },
+    "staff": 0,
+    "start": 2.0,
+    "velocity": 60,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 52,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 3.0,
+    "velocity": 60,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 5.0,
+    "velocity": 60,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 5,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 6.0,
+    "velocity": 60,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 8.0,
+    "velocity": 60,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 52,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 9.0,
+    "velocity": 60,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 12.0,
+    "velocity": 45,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 53,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "F"
+    },
+    "staff": 0,
+    "start": 14.0,
+    "velocity": 45,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 52,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 15.0,
+    "velocity": 45,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 17.0,
+    "velocity": 45,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 52,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 18.0,
+    "velocity": 60,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 20.0,
+    "velocity": 60,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 21.0,
+    "velocity": 60,
+    "voice": 1
+   }
+  ],
+  "phrases": [
+   0.0,
+   6.0,
+   12.0,
+   18.0
+  ],
+  "playbackOrder": [
+   {
+    "measure": 0,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 1,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 2,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 3,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 4,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 5,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 6,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 7,
+    "pass": 1,
+    "verse": 1
+   }
+  ],
+  "slurs": [
+   {
+    "from": 0,
+    "to": 6
+   },
+   {
+    "from": 7,
+    "to": 13
+   }
+  ],
+  "units": "start and duration are in quarter notes, in the written score"
+ },
+ "requiredSkills": [
+  "prep-a.sitting",
+  "prep-a.half-note",
+  "prep-a.dotted-half",
+  "prep-a.bass-f",
+  "prep-a.bass-b",
+  "prep-a.three-four",
+  "prep-a.bass-g",
+  "prep-a.skips",
+  "prep-a.bass-d",
+  "prep-a.bass-c",
+  "prep-a.bass-c-scale",
+  "level-1.mezzo-piano"
+ ],
+ "skillId": "level-1.mezzo-piano",
+ "skillMeasures": {
+  "level-1.mezzo-piano": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.bass-b": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.bass-c": [
+   3,
+   8
+  ],
+  "prep-a.bass-c-scale": [
+   2,
+   4,
+   6,
+   7
+  ],
+  "prep-a.bass-d": [
+   2,
+   3,
+   6,
+   7
+  ],
+  "prep-a.bass-f": [
+   1,
+   5
+  ],
+  "prep-a.bass-g": [
+   1,
+   5
+  ],
+  "prep-a.dotted-half": [
+   4,
+   8
+  ],
+  "prep-a.half-note": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "prep-a.sitting": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.skips": [
+   5
+  ],
+  "prep-a.three-four": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "song": "garden-snail",
+ "songTitle": "Garden Snail",
+ "title": "Garden Snail",
+ "version": null
+}

@@ -1,0 +1,33 @@
+# Curriculum song (Level 1, level-1.fourths). Yankee Doodle, an American song of the 1700s; public domain. Our own arrangement.
+# The verse only, in C, with the right hand reaching down to G and B below Middle C; the left hand
+# holds the chords' roots. The melody was written from memory, not checked against a printed score:
+# listen for a wrong note.
+title: "Yankee Doodle"
+composer: Traditional
+genre: kids
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/yankee-doodle.yaml
+license:
+  composition: public-domain
+  edition: original (our own arrangement)
+  evidence: "the tune and the 'Yankee Doodle went to town' verse are traditional, sung from the American Revolution on (Wikipedia, Yankee Doodle); public domain"
+tempoSource: "a march: about 112 to 120 a minute when sung"
+phraseBars: 4
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Yankee Doodle
+  M:4/4
+  L:1/4
+  Q:1/4=112
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] "C"!1!C C D E | C E "G"D G, | "C"C C D E | C2 "G"B,2 | "C"C C D E | "F"F E "C"D C | "G"B, G, A, B, | "C"C2 C2 |]
+  w: Yan-kee Doo-dle went to town a-rid-ing on a po-ny, stuck a feath-er in his cap and called it ma-ca-ro-ni.
+  [V:LH] !5!C,4 | C,2 G,2 | C,4 | C,2 G,2 | C,4 | F,2 C,2 | G,4 | C,4 |]

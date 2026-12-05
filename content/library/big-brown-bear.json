@@ -1,0 +1,824 @@
+{
+ "barNotes": {
+  "1": 2,
+  "2": 2,
+  "3": 4,
+  "4": 1,
+  "5": 4,
+  "6": 2,
+  "7": 4,
+  "8": 2
+ },
+ "beyondMap": [],
+ "composer": "Piano-Master",
+ "contentVersion": "lib-f94774a9d7",
+ "display": {
+  "fingers": null,
+  "letters": null
+ },
+ "featuredSkills": [
+  "level-1.accent",
+  "level-1.bass-g"
+ ],
+ "fingeringSource": "mixed",
+ "genre": "studies",
+ "hands": "RL",
+ "id": "big-brown-bear",
+ "info": {
+  "checks": {
+   "bleedDb": -28.6,
+   "firstWordSung": true,
+   "flags": [
+    "two voices, joined from big-brown-bear-s1 (words), then big-brown-bear-s103 (words) from 13.6 s: listen at 13.3 s for the change of voice"
+   ],
+   "grid100": {
+    "median_ms": 11.6,
+    "p95_ms": 80.1,
+    "share_over_50ms": 0.114,
+    "windows": 35
+   },
+   "grid50": {
+    "median_ms": 26.8,
+    "p95_ms": 177.9,
+    "share_over_50ms": 0.194,
+    "windows": 36
+   },
+   "heard": "Stomp, stomp, stomp, stomp. Here he comes again. And roaring, roaring loud and shaking all the ground.",
+   "melodyStretches": [],
+   "notesOnPitch": 0.95,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -1.0,
+   "voice": null,
+   "wordStretches": [],
+   "wordsHeard": 0.947,
+   "wordsOff": 0.25,
+   "worstPhraseMs": 16.7
+  },
+  "engine": "YuE2 vocal",
+  "hands": "RL",
+  "level": "Level 1",
+  "license": {
+   "composition": "original",
+   "edition": "original"
+  },
+  "lyrics": "1. Stomp! Stomp! Thump! Thump! here he comes again! Roaring, roaring, loud and shaking all the ground!",
+  "notes": [
+   "Curriculum song (Level 1, level-1.accent). Original music and words for this app."
+  ],
+  "source": {
+   "site": "Piano-Master",
+   "url": "https://github.com/tedc7/Piano-Master/blob/main/content/pieces/big-brown-bear.yaml"
+  },
+  "sourceIds": []
+ },
+ "keyboardSize": 61,
+ "kind": "song",
+ "level": "Level 1",
+ "mapPoint": 830,
+ "media": {
+  "bpm": 88.0,
+  "check": {
+   "bleedDb": -28.6,
+   "firstWordSung": true,
+   "flags": [
+    "two voices, joined from big-brown-bear-s1 (words), then big-brown-bear-s103 (words) from 13.6 s: listen at 13.3 s for the change of voice"
+   ],
+   "grid100": {
+    "median_ms": 11.6,
+    "p95_ms": 80.1,
+    "share_over_50ms": 0.114,
+    "windows": 35
+   },
+   "grid50": {
+    "median_ms": 26.8,
+    "p95_ms": 177.9,
+    "share_over_50ms": 0.194,
+    "windows": 36
+   },
+   "heard": "Stomp, stomp, stomp, stomp. Here he comes again. And roaring, roaring loud and shaking all the ground.",
+   "melodyStretches": [],
+   "notesOnPitch": 0.95,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -1.0,
+   "voice": null,
+   "wordStretches": [],
+   "wordsHeard": 0.947,
+   "wordsOff": 0.25,
+   "worstPhraseMs": 16.7
+  },
+  "engine": "YuE2 vocal",
+  "padBeats": 4.0,
+  "presets": {
+   "100": {
+    "ratio": 1.0,
+    "vocals": {
+     "bytes": 592320,
+     "url": "/api/library/media/big-brown-bear/vocals_100.mp3"
+    }
+   },
+   "50": {
+    "ratio": 0.5,
+    "vocals": {
+     "bytes": 1183200,
+     "url": "/api/library/media/big-brown-bear/vocals_50.mp3"
+    }
+   },
+   "75": {
+    "ratio": 0.75,
+    "vocals": {
+     "bytes": 789120,
+     "url": "/api/library/media/big-brown-bear/vocals_75.mp3"
+    }
+   },
+   "90": {
+    "ratio": 0.9,
+    "vocals": {
+     "bytes": 657600,
+     "url": "/api/library/media/big-brown-bear/vocals_90.mp3"
+    }
+   }
+  },
+  "take": "big-brown-bear-s1 (words), then big-brown-bear-s103 (words) from 13.6 s (joined)"
+ },
+ "notation": {
+  "chordSymbols": [],
+  "graces": [],
+  "header": {
+   "barLength": 4.0,
+   "keySig": 0,
+   "pickupBeats": 0.0,
+   "range": [
+    43,
+    74
+   ],
+   "staves": [
+    "treble",
+    "bass"
+   ],
+   "tempo": 88,
+   "timeSig": "4/4"
+  },
+  "length": 32.0,
+  "lyrics": [
+   {
+    "note": 9,
+    "syllabic": "begin",
+    "text": "Roar",
+    "verse": 1
+   },
+   {
+    "note": 10,
+    "syllabic": "end",
+    "text": "ing,",
+    "verse": 1
+   },
+   {
+    "note": 11,
+    "syllabic": "begin",
+    "text": "roar",
+    "verse": 1
+   },
+   {
+    "note": 12,
+    "syllabic": "end",
+    "text": "ing,",
+    "verse": 1
+   },
+   {
+    "note": 13,
+    "syllabic": "single",
+    "text": "loud",
+    "verse": 1
+   },
+   {
+    "note": 14,
+    "syllabic": "single",
+    "text": "and",
+    "verse": 1
+   },
+   {
+    "note": 15,
+    "syllabic": "begin",
+    "text": "shak",
+    "verse": 1
+   },
+   {
+    "note": 16,
+    "syllabic": "end",
+    "text": "ing",
+    "verse": 1
+   },
+   {
+    "note": 17,
+    "syllabic": "single",
+    "text": "all",
+    "verse": 1
+   },
+   {
+    "note": 18,
+    "syllabic": "single",
+    "text": "the",
+    "verse": 1
+   },
+   {
+    "note": 19,
+    "syllabic": "single",
+    "text": "ground!",
+    "verse": 1
+   },
+   {
+    "note": 0,
+    "syllabic": "single",
+    "text": "Stomp!",
+    "verse": 1
+   },
+   {
+    "note": 1,
+    "syllabic": "single",
+    "text": "Stomp!",
+    "verse": 1
+   },
+   {
+    "note": 2,
+    "syllabic": "single",
+    "text": "Thump!",
+    "verse": 1
+   },
+   {
+    "note": 3,
+    "syllabic": "single",
+    "text": "Thump!",
+    "verse": 1
+   },
+   {
+    "note": 4,
+    "syllabic": "single",
+    "text": "here",
+    "verse": 1
+   },
+   {
+    "note": 5,
+    "syllabic": "single",
+    "text": "he",
+    "verse": 1
+   },
+   {
+    "note": 6,
+    "syllabic": "single",
+    "text": "comes",
+    "verse": 1
+   },
+   {
+    "note": 7,
+    "syllabic": "begin",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 8,
+    "syllabic": "end",
+    "text": "gain!",
+    "verse": 1
+   }
+  ],
+  "measures": [
+   {
+    "duration": 4.0,
+    "number": 1,
+    "start": 0.0
+   },
+   {
+    "duration": 4.0,
+    "number": 2,
+    "start": 4.0
+   },
+   {
+    "duration": 4.0,
+    "number": 3,
+    "start": 8.0
+   },
+   {
+    "duration": 4.0,
+    "number": 4,
+    "start": 12.0
+   },
+   {
+    "duration": 4.0,
+    "number": 5,
+    "start": 16.0
+   },
+   {
+    "duration": 4.0,
+    "number": 6,
+    "start": 20.0
+   },
+   {
+    "duration": 4.0,
+    "number": 7,
+    "start": 24.0
+   },
+   {
+    "duration": 4.0,
+    "number": 8,
+    "start": 28.0
+   }
+  ],
+  "notes": [
+   {
+    "accent": true,
+    "duration": 1.0,
+    "finger": 5,
+    "fingerWritten": true,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "accent": true,
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 47,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 2.0,
+    "voice": 1
+   },
+   {
+    "accent": true,
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 4.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 47,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 6.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 45,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "A"
+    },
+    "staff": 1,
+    "start": 9.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 47,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 10.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 11.0,
+    "voice": 1
+   },
+   {
+    "accent": true,
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "accent": true,
+    "duration": 1.0,
+    "finger": 5,
+    "fingerWritten": true,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 16.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 17.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 18.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 19.0,
+    "voice": 1
+   },
+   {
+    "accent": true,
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 22.0,
+    "voice": 1
+   },
+   {
+    "accent": true,
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 24.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 25.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 26.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 27.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 28.0,
+    "voice": 1
+   },
+   {
+    "accent": true,
+    "duration": 4.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 28.0,
+    "voice": 1
+   }
+  ],
+  "phrases": [
+   0.0,
+   8.0,
+   16.0,
+   24.0
+  ],
+  "playbackOrder": [
+   {
+    "measure": 0,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 1,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 2,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 3,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 4,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 5,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 6,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 7,
+    "pass": 1,
+    "verse": 1
+   }
+  ],
+  "units": "start and duration are in quarter notes, in the written score"
+ },
+ "requiredSkills": [
+  "prep-a.sitting",
+  "prep-a.half-note",
+  "prep-a.hands-take-turns",
+  "prep-a.whole-note",
+  "prep-a.treble-g",
+  "prep-a.bass-f",
+  "prep-a.hands-at-once",
+  "prep-a.d-e-f",
+  "prep-a.bass-b",
+  "prep-a.skips",
+  "prep-a.bass-d",
+  "prep-a.bass-c",
+  "prep-a.quarter-rest",
+  "level-1.treble-a-b",
+  "level-1.treble-spaces",
+  "level-1.treble-d",
+  "level-1.bass-g",
+  "level-1.accent"
+ ],
+ "skillId": "level-1.accent",
+ "skillMeasures": {
+  "level-1.accent": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "level-1.bass-g": [
+   1,
+   2,
+   3,
+   8
+  ],
+  "level-1.treble-a-b": [
+   5,
+   6,
+   7
+  ],
+  "level-1.treble-d": [
+   5,
+   7
+  ],
+  "level-1.treble-spaces": [
+   5
+  ],
+  "prep-a.bass-b": [
+   3,
+   4
+  ],
+  "prep-a.bass-c": [
+   3
+  ],
+  "prep-a.bass-d": [
+   2,
+   4
+  ],
+  "prep-a.bass-f": [
+   8
+  ],
+  "prep-a.d-e-f": [
+   5,
+   6,
+   7
+  ],
+  "prep-a.half-note": [
+   6
+  ],
+  "prep-a.hands-at-once": [
+   8
+  ],
+  "prep-a.hands-take-turns": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.quarter-rest": [
+   1,
+   2
+  ],
+  "prep-a.sitting": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.skips": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8
+  ],
+  "prep-a.treble-g": [
+   6,
+   8
+  ],
+  "prep-a.whole-note": [
+   4,
+   8
+  ]
+ },
+ "song": "big-brown-bear",
+ "songTitle": "Big Brown Bear",
+ "title": "Big Brown Bear",
+ "version": null
+}

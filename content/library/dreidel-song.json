@@ -1,0 +1,2003 @@
+{
+ "barNotes": {
+  "1": 1,
+  "10": 5,
+  "11": 4,
+  "12": 5,
+  "13": 3,
+  "14": 5,
+  "15": 4,
+  "16": 5,
+  "17": 2,
+  "2": 5,
+  "3": 4,
+  "4": 5,
+  "5": 3,
+  "6": 5,
+  "7": 4,
+  "8": 5,
+  "9": 3
+ },
+ "beyondMap": [],
+ "composer": "Samuel E. Goldfarb",
+ "contentVersion": "lib-62191bcb16",
+ "display": {
+  "fingers": null,
+  "letters": null
+ },
+ "featuredSkills": [
+  "level-1.upbeat",
+  "level-1.bass-g"
+ ],
+ "fingeringSource": "mixed",
+ "genre": "kids",
+ "hands": "RL",
+ "id": "dreidel-song",
+ "info": {
+  "backing": {
+   "leadMs": {
+    "Glockenspiel": 0,
+    "Pizzicato bass": 42,
+    "Strings, soft pad": 105
+   },
+   "parts": [
+    {
+     "name": "Strings, soft pad",
+     "notes": 48,
+     "program": 48
+    },
+    {
+     "name": "Pizzicato bass",
+     "notes": 32,
+     "program": 45
+    },
+    {
+     "name": "Glockenspiel",
+     "notes": 31,
+     "program": 9
+    }
+   ],
+   "style": "kids",
+   "timing": {
+    "pass": true,
+    "worstPartMedianMs": 6.6
+   }
+  },
+  "checks": {
+   "bleedDb": -38.4,
+   "firstWordSung": true,
+   "flags": [
+    "6 one-letter words (letter names, \"O\") the word check can't place: listen to them"
+   ],
+   "grid100": {
+    "median_ms": 11.6,
+    "p95_ms": 56.6,
+    "share_over_50ms": 0.072,
+    "windows": 69
+   },
+   "grid50": {
+    "median_ms": 21.8,
+    "p95_ms": 93.0,
+    "share_over_50ms": 0.188,
+    "windows": 69
+   },
+   "heard": "I have a little dreidel, I made it out of clay And when it's dry and ready, then dreidel I shall play Oh dreidel, dreidel, dreidel, I made it out of clay And when it's dry and ready, then dreidel I shall play",
+   "melodyStretches": [],
+   "notesOnPitch": 0.981,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": 1.5,
+   "voice": {
+    "asked": "female",
+    "female": 0.999,
+    "male": 0.001
+   },
+   "wordStretches": [],
+   "wordsHeard": 1.0,
+   "wordsOff": 0.027,
+   "worstPhraseMs": 13.5
+  },
+  "engine": "YuE2 vocal + FluidSynth backing (kids, MuseScore General)",
+  "hands": "RL",
+  "level": "Level 1",
+  "license": {
+   "composition": "public-domain",
+   "edition": "original (our own arrangement)",
+   "evidence": "music Samuel E. Goldfarb, words Samuel S. Grossman, published in 1927 (Wikipedia, I Have a Little Dreidel); US works published in 1927 entered the public domain on Jan 1, 2023"
+  },
+  "lyrics": "1. I have a little dreidel, I made it out of clay, and when it's dry and ready, then dreidel I shall play. Oh dreidel, dreidel, dreidel, I made it out of clay; and when it's dry and ready, then dreidel I shall play.",
+  "notes": [
+   "Curriculum song (Level 1, level-1.upbeat). I Have a Little Dreidel, words Samuel S. Grossman, music Samuel E. Goldfarb, published 1927; public domain in the US since 2023. Our own arrangement. In G position, starting on its upbeat; the verse's high E is sung as D to stay in the position."
+  ],
+  "source": {
+   "site": "Piano-Master",
+   "url": "https://github.com/tedc7/Piano-Master/blob/main/content/pieces/dreidel-song.yaml"
+  },
+  "sourceIds": [],
+  "tempoSource": "a lively children's song tempo, about 112 to 120 a minute"
+ },
+ "keyboardSize": 61,
+ "kind": "song",
+ "level": "Level 1",
+ "mapPoint": 840,
+ "media": {
+  "bpm": 112.0,
+  "check": {
+   "bleedDb": -38.4,
+   "firstWordSung": true,
+   "flags": [
+    "6 one-letter words (letter names, \"O\") the word check can't place: listen to them"
+   ],
+   "grid100": {
+    "median_ms": 11.6,
+    "p95_ms": 56.6,
+    "share_over_50ms": 0.072,
+    "windows": 69
+   },
+   "grid50": {
+    "median_ms": 21.8,
+    "p95_ms": 93.0,
+    "share_over_50ms": 0.188,
+    "windows": 69
+   },
+   "heard": "I have a little dreidel, I made it out of clay And when it's dry and ready, then dreidel I shall play Oh dreidel, dreidel, dreidel, I made it out of clay And when it's dry and ready, then dreidel I shall play",
+   "melodyStretches": [],
+   "notesOnPitch": 0.981,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": 1.5,
+   "voice": {
+    "asked": "female",
+    "female": 0.999,
+    "male": 0.001
+   },
+   "wordStretches": [],
+   "wordsHeard": 1.0,
+   "wordsOff": 0.027,
+   "worstPhraseMs": 13.5
+  },
+  "engine": "YuE2 vocal + FluidSynth backing (kids, MuseScore General)",
+  "padBeats": 7.0,
+  "presets": {
+   "100": {
+    "accompaniment": {
+     "bytes": 841920,
+     "url": "/api/library/media/dreidel-song/accompaniment_100.mp3"
+    },
+    "ratio": 1.0,
+    "vocals": {
+     "bytes": 770880,
+     "url": "/api/library/media/dreidel-song/vocals_100.mp3"
+    }
+   },
+   "50": {
+    "accompaniment": {
+     "bytes": 1586400,
+     "url": "/api/library/media/dreidel-song/accompaniment_50.mp3"
+    },
+    "ratio": 0.5,
+    "vocals": {
+     "bytes": 1540800,
+     "url": "/api/library/media/dreidel-song/vocals_50.mp3"
+    }
+   },
+   "75": {
+    "accompaniment": {
+     "bytes": 1090080,
+     "url": "/api/library/media/dreidel-song/accompaniment_75.mp3"
+    },
+    "ratio": 0.75,
+    "vocals": {
+     "bytes": 1027680,
+     "url": "/api/library/media/dreidel-song/vocals_75.mp3"
+    }
+   },
+   "90": {
+    "accompaniment": {
+     "bytes": 924480,
+     "url": "/api/library/media/dreidel-song/accompaniment_90.mp3"
+    },
+    "ratio": 0.9,
+    "vocals": {
+     "bytes": 856320,
+     "url": "/api/library/media/dreidel-song/vocals_90.mp3"
+    }
+   }
+  },
+  "take": "dreidel-song-s5 (dtw)"
+ },
+ "notation": {
+  "chordSymbols": [
+   {
+    "beat": 1.0,
+    "symbol": "G"
+   },
+   {
+    "beat": 13.0,
+    "symbol": "D7"
+   },
+   {
+    "beat": 29.0,
+    "symbol": "G"
+   },
+   {
+    "beat": 45.0,
+    "symbol": "D7"
+   },
+   {
+    "beat": 61.0,
+    "symbol": "G"
+   }
+  ],
+  "graces": [],
+  "header": {
+   "barLength": 4.0,
+   "keySig": 0,
+   "pickupBeats": 1.0,
+   "range": [
+    43,
+    74
+   ],
+   "staves": [
+    "treble",
+    "bass"
+   ],
+   "tempo": 112,
+   "timeSig": "4/4"
+  },
+  "length": 64.0,
+  "lyrics": [
+   {
+    "note": 0,
+    "syllabic": "single",
+    "text": "I",
+    "verse": 1
+   },
+   {
+    "note": 1,
+    "syllabic": "single",
+    "text": "have",
+    "verse": 1
+   },
+   {
+    "note": 3,
+    "syllabic": "single",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 4,
+    "syllabic": "begin",
+    "text": "lit",
+    "verse": 1
+   },
+   {
+    "note": 5,
+    "syllabic": "end",
+    "text": "tle",
+    "verse": 1
+   },
+   {
+    "note": 6,
+    "syllabic": "begin",
+    "text": "drei",
+    "verse": 1
+   },
+   {
+    "note": 8,
+    "syllabic": "end",
+    "text": "del,",
+    "verse": 1
+   },
+   {
+    "note": 9,
+    "syllabic": "single",
+    "text": "I",
+    "verse": 1
+   },
+   {
+    "note": 10,
+    "syllabic": "single",
+    "text": "made",
+    "verse": 1
+   },
+   {
+    "note": 12,
+    "syllabic": "single",
+    "text": "it",
+    "verse": 1
+   },
+   {
+    "note": 13,
+    "syllabic": "single",
+    "text": "out",
+    "verse": 1
+   },
+   {
+    "note": 14,
+    "syllabic": "single",
+    "text": "of",
+    "verse": 1
+   },
+   {
+    "note": 15,
+    "syllabic": "single",
+    "text": "clay,",
+    "verse": 1
+   },
+   {
+    "note": 17,
+    "syllabic": "single",
+    "text": "and",
+    "verse": 1
+   },
+   {
+    "note": 18,
+    "syllabic": "single",
+    "text": "when",
+    "verse": 1
+   },
+   {
+    "note": 20,
+    "syllabic": "single",
+    "text": "it's",
+    "verse": 1
+   },
+   {
+    "note": 21,
+    "syllabic": "single",
+    "text": "dry",
+    "verse": 1
+   },
+   {
+    "note": 22,
+    "syllabic": "single",
+    "text": "and",
+    "verse": 1
+   },
+   {
+    "note": 23,
+    "syllabic": "begin",
+    "text": "read",
+    "verse": 1
+   },
+   {
+    "note": 25,
+    "syllabic": "end",
+    "text": "y,",
+    "verse": 1
+   },
+   {
+    "note": 26,
+    "syllabic": "single",
+    "text": "then",
+    "verse": 1
+   },
+   {
+    "note": 27,
+    "syllabic": "begin",
+    "text": "drei",
+    "verse": 1
+   },
+   {
+    "note": 29,
+    "syllabic": "end",
+    "text": "del",
+    "verse": 1
+   },
+   {
+    "note": 30,
+    "syllabic": "single",
+    "text": "I",
+    "verse": 1
+   },
+   {
+    "note": 31,
+    "syllabic": "single",
+    "text": "shall",
+    "verse": 1
+   },
+   {
+    "note": 32,
+    "syllabic": "single",
+    "text": "play.",
+    "verse": 1
+   },
+   {
+    "note": 34,
+    "syllabic": "single",
+    "text": "Oh",
+    "verse": 1
+   },
+   {
+    "note": 35,
+    "syllabic": "begin",
+    "text": "drei",
+    "verse": 1
+   },
+   {
+    "note": 37,
+    "syllabic": "end",
+    "text": "del,",
+    "verse": 1
+   },
+   {
+    "note": 38,
+    "syllabic": "begin",
+    "text": "drei",
+    "verse": 1
+   },
+   {
+    "note": 39,
+    "syllabic": "end",
+    "text": "del,",
+    "verse": 1
+   },
+   {
+    "note": 40,
+    "syllabic": "begin",
+    "text": "drei",
+    "verse": 1
+   },
+   {
+    "note": 42,
+    "syllabic": "end",
+    "text": "del,",
+    "verse": 1
+   },
+   {
+    "note": 43,
+    "syllabic": "single",
+    "text": "I",
+    "verse": 1
+   },
+   {
+    "note": 44,
+    "syllabic": "single",
+    "text": "made",
+    "verse": 1
+   },
+   {
+    "note": 46,
+    "syllabic": "single",
+    "text": "it",
+    "verse": 1
+   },
+   {
+    "note": 47,
+    "syllabic": "single",
+    "text": "out",
+    "verse": 1
+   },
+   {
+    "note": 48,
+    "syllabic": "single",
+    "text": "of",
+    "verse": 1
+   },
+   {
+    "note": 49,
+    "syllabic": "single",
+    "text": "clay;",
+    "verse": 1
+   },
+   {
+    "note": 51,
+    "syllabic": "single",
+    "text": "and",
+    "verse": 1
+   },
+   {
+    "note": 52,
+    "syllabic": "single",
+    "text": "when",
+    "verse": 1
+   },
+   {
+    "note": 54,
+    "syllabic": "single",
+    "text": "it's",
+    "verse": 1
+   },
+   {
+    "note": 55,
+    "syllabic": "single",
+    "text": "dry",
+    "verse": 1
+   },
+   {
+    "note": 56,
+    "syllabic": "single",
+    "text": "and",
+    "verse": 1
+   },
+   {
+    "note": 57,
+    "syllabic": "begin",
+    "text": "read",
+    "verse": 1
+   },
+   {
+    "note": 59,
+    "syllabic": "end",
+    "text": "y,",
+    "verse": 1
+   },
+   {
+    "note": 60,
+    "syllabic": "single",
+    "text": "then",
+    "verse": 1
+   },
+   {
+    "note": 61,
+    "syllabic": "begin",
+    "text": "drei",
+    "verse": 1
+   },
+   {
+    "note": 63,
+    "syllabic": "end",
+    "text": "del",
+    "verse": 1
+   },
+   {
+    "note": 64,
+    "syllabic": "single",
+    "text": "I",
+    "verse": 1
+   },
+   {
+    "note": 65,
+    "syllabic": "single",
+    "text": "shall",
+    "verse": 1
+   },
+   {
+    "note": 66,
+    "syllabic": "single",
+    "text": "play.",
+    "verse": 1
+   }
+  ],
+  "measures": [
+   {
+    "duration": 1.0,
+    "number": 1,
+    "start": 0.0
+   },
+   {
+    "duration": 4.0,
+    "number": 2,
+    "start": 1.0
+   },
+   {
+    "duration": 4.0,
+    "number": 3,
+    "start": 5.0
+   },
+   {
+    "duration": 4.0,
+    "number": 4,
+    "start": 9.0
+   },
+   {
+    "duration": 4.0,
+    "number": 5,
+    "start": 13.0
+   },
+   {
+    "duration": 4.0,
+    "number": 6,
+    "start": 17.0
+   },
+   {
+    "duration": 4.0,
+    "number": 7,
+    "start": 21.0
+   },
+   {
+    "duration": 4.0,
+    "number": 8,
+    "start": 25.0
+   },
+   {
+    "duration": 4.0,
+    "number": 9,
+    "start": 29.0
+   },
+   {
+    "duration": 4.0,
+    "number": 10,
+    "start": 33.0
+   },
+   {
+    "duration": 4.0,
+    "number": 11,
+    "start": 37.0
+   },
+   {
+    "duration": 4.0,
+    "number": 12,
+    "start": 41.0
+   },
+   {
+    "duration": 4.0,
+    "number": 13,
+    "start": 45.0
+   },
+   {
+    "duration": 4.0,
+    "number": 14,
+    "start": 49.0
+   },
+   {
+    "duration": 4.0,
+    "number": 15,
+    "start": 53.0
+   },
+   {
+    "duration": 4.0,
+    "number": 16,
+    "start": 57.0
+   },
+   {
+    "duration": 3.0,
+    "number": 17,
+    "start": 61.0
+   }
+  ],
+  "notes": [
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "fingerWritten": true,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 1.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 1.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 2.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 3.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 4.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 5.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 5.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 6.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 9.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 9.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 10.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 11.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 13.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 13.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 16.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 17.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 17.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 18.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 19.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 21.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 21.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 22.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 24.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 25.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 25.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 26.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 27.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 28.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 29.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 29.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 32.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 33.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 33.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 34.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 35.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 36.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 37.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 37.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 38.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 40.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 41.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 5,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 41.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 42.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 43.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 44.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 45.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 45.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 48.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 49.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 49.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 50.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 51.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 52.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 53.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 53.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 54.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 56.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 74,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "D"
+    },
+    "staff": 0,
+    "start": 57.0,
+    "voice": 1
+   },
+   {
+    "duration": 4.0,
+    "finger": 1,
+    "hand": "L",
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 57.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 58.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 71,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "B"
+    },
+    "staff": 0,
+    "start": 59.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 60.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 61.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 5,
+    "fingerWritten": true,
+    "hand": "L",
+    "pitch": 43,
+    "spelled": {
+     "alter": 0,
+     "octave": 2,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 61.0,
+    "voice": 1
+   }
+  ],
+  "phrases": [
+   0.0,
+   16.0,
+   32.0,
+   48.0
+  ],
+  "playbackOrder": [
+   {
+    "measure": 0,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 1,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 2,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 3,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 4,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 5,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 6,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 7,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 8,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 9,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 10,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 11,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 12,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 13,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 14,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 15,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 16,
+    "pass": 1,
+    "verse": 1
+   }
+  ],
+  "units": "start and duration are in quarter notes, in the written score"
+ },
+ "requiredSkills": [
+  "prep-a.sitting",
+  "prep-a.half-note",
+  "prep-a.hands-take-turns",
+  "prep-a.whole-note",
+  "prep-a.dotted-half",
+  "prep-a.middle-c",
+  "prep-a.treble-g",
+  "prep-a.bass-f",
+  "prep-a.hands-at-once",
+  "prep-a.d-e-f",
+  "prep-a.skips",
+  "prep-a.bass-d",
+  "level-1.treble-a-b",
+  "level-1.treble-spaces",
+  "level-1.treble-d",
+  "level-1.fourths",
+  "level-1.bass-g",
+  "level-1.upbeat"
+ ],
+ "skillId": "level-1.upbeat",
+ "skillMeasures": {
+  "level-1.bass-g": [
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12,
+   17
+  ],
+  "level-1.fourths": [
+   5,
+   6,
+   8,
+   16
+  ],
+  "level-1.treble-a-b": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "level-1.treble-d": [
+   1,
+   4,
+   5,
+   8,
+   10,
+   11,
+   12,
+   16
+  ],
+  "level-1.treble-spaces": [
+   4,
+   7,
+   8,
+   12,
+   14,
+   15,
+   16
+  ],
+  "level-1.upbeat": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "prep-a.bass-d": [
+   5,
+   6,
+   7,
+   8,
+   13,
+   14,
+   15,
+   16
+  ],
+  "prep-a.bass-f": [
+   5,
+   9,
+   13,
+   17
+  ],
+  "prep-a.d-e-f": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   13,
+   16,
+   17
+  ],
+  "prep-a.dotted-half": [
+   5,
+   9,
+   13,
+   17
+  ],
+  "prep-a.half-note": [
+   3,
+   7,
+   11,
+   15
+  ],
+  "prep-a.hands-at-once": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "prep-a.hands-take-turns": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "prep-a.middle-c": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "prep-a.sitting": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "prep-a.skips": [
+   3,
+   4,
+   7,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15
+  ],
+  "prep-a.treble-g": [
+   2,
+   3,
+   9,
+   17
+  ],
+  "prep-a.whole-note": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ]
+ },
+ "song": "dreidel-song",
+ "songTitle": "I Have a Little Dreidel",
+ "title": "I Have a Little Dreidel",
+ "version": null
+}

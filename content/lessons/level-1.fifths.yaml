@@ -1,0 +1,38 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.fifths, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.fifths
+title: The 5th
+cards:
+- kind: explain
+  text: A 5th spans five letters, like C up to G. On the staff it goes from a line to the line after next, or a
+    space to the space after next. In a 5-finger position it's thumb to little finger.
+- kind: show
+  text: 'C to G: a 5th.'
+  notes: C4 G4
+  fingers:
+  - 1
+  - 5
+  hand: R
+- kind: hear
+  text: 5ths, one after the other and together.
+  play: C4 G4 D4 A4 [C4,G4]:2
+  tempo: 90
+- kind: try
+  text: Play C and G together with fingers 1 and 5.
+  notes: '[C4,G4] [C4,G4]'
+  fingers:
+  - 1
+  - 1
+  hand: R
+- kind: check
+  questions:
+  - text: Play a 5th up from C.
+    answer: G4
+  - text: Play a 5th up from D.
+    answer: A4
+  - text: Which interval is bigger?
+    choices:
+    - 4th
+    - 5th
+    answer: 5th

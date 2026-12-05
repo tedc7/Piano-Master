@@ -1,0 +1,40 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.treble-lines, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.treble-lines
+title: The treble lines E, G, B, D and F
+cards:
+- kind: explain
+  text: The five lines of the treble staff, from the bottom up, are E, G, B, D and F. Remember them as Every Good
+    Bird Does Fly.
+- kind: show
+  text: The treble lines, bottom to top.
+  notes: E4 G4 B4 D5 F5
+  fingers:
+  - 1
+  - 3
+  - 5
+  - 2
+  - 4
+  hand: R
+- kind: hear
+  text: 'E, G, B, D, F: a skip each time.'
+  play: E4 G4 B4 D5 F5:2
+  tempo: 88
+- kind: check
+  questions:
+  - text: The treble lines are...
+    choices:
+    - E, G, B, D, F
+    - F, A, C, E
+    - G, B, D, F, A
+    answer: E, G, B, D, F
+  - text: Find the middle line of the treble staff.
+    answer: B4
+  - text: Find the bottom line of the treble staff.
+    answer: E4
+  - text: From one line to the next line is a...
+    choices:
+    - Skip
+    - Step
+    answer: Skip

@@ -1,0 +1,29 @@
+# Curriculum song (Level 1, level-1.treble-lines). Original music and words for this app.
+title: "Jellyfish Ride"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/line-by-line.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+  vocal_line: as-written     # a man at the written pitch (around G3); moved down an octave it sat near G2
+abc: |
+  X:1
+  T:Jellyfish Ride
+  M:4/4
+  L:1/4
+  Q:1/4=92
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] (!1!E G B G | E2 G2) | (!2!d f d B | d4) | (!4!f d B G | E2 G2) | (B G E G | E4) |]
+  w: Lit-tle jel-ly-fish rides on the big blue wave, bob-bing up and down, and rid-ing on the wave.
+  [V:LH] !5!C,4 | C,4 | G,4 | G,4 | C,4 | C,4 | G,4 | C,4 |]

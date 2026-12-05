@@ -1,0 +1,24 @@
+# Curriculum song (Level 1, level-1.half-rest). Original music and words for this app.
+title: "Raking Leaves"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: R
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/raking-leaves.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Raking Leaves
+  M:4/4
+  L:1/4
+  Q:1/4=100
+  K:C
+  !1!C E z2 | G E z2 | F E D C | D2 z2 | E G z2 | F D z2 | E D C D | C2 z2 |]
+  w: Rak-ing, rak-ing, leaves fall all a-round. Jump in-to the pile, then rake them up.

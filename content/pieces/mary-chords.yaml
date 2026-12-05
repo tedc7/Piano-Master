@@ -1,0 +1,33 @@
+# Curriculum song (Level 1, level-1.i-v7). Mary Had a Little Lamb, words Sarah Josepha Hale (1830), the tune as sung since the 1830s; public domain. Our own arrangement.
+title: "Mary Had a Little Lamb (with I and V7)"
+composer: Traditional
+song: mary-had-a-little-lamb
+songTitle: "Mary Had a Little Lamb"
+version: "With I and V7 (Level 1)"
+genre: kids
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/mary-chords.yaml
+license:
+  composition: public-domain
+  edition: original (our own arrangement)
+  evidence: "words Sarah Josepha Hale (1830), tune traditional (Lowell Mason's setting, 1830s); public domain"
+tempoSource: "a children's song tempo, about 100 a minute"
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Mary Had a Little Lamb (with I and V7)
+  M:4/4
+  L:1/4
+  Q:1/4=100
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] "C"!3!E D C D | E E E2 | "G7"D D D2 | "C"E G G2 | E D C D | E E E E | "G7"D D E D | "C"C4 |]
+  w: Ma-ry had a lit-tle lamb, lit-tle lamb, lit-tle lamb, Ma-ry had a lit-tle lamb, its fleece was white as snow.
+  [V:LH] !5!!3!!1![C,E,G,]4 | [C,E,G,]4 | !2!!1![F,G,]4 | [C,E,G,]4 | [C,E,G,]4 | [C,E,G,]4 | [F,G,]4 | [C,E,G,]4 |]

@@ -1,0 +1,31 @@
+# Curriculum song (Level 1, level-1.crossing). Original music and words for this app.
+# The left hand lifts over the right hand to play Treble C with finger 2, then goes back down to Bass
+# C.
+title: "Leapfrog"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/leapfrog.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Leapfrog
+  M:4/4
+  L:1/4
+  Q:1/4=88
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] !1!C E G2 | z4 | !5!G E C2 | z4 | !1!C E G2 | z4 | !5!G E C2 | z4 |]
+  w: Lit-tle frog o-ver you Now it's back o-ver me
+  [V:LH] z4 | !2!c4 | z4 | !5!C,4 | z4 | !2!c4 | z4 | !5!C,4 |]
+  w: leaps! splash! leaps! splash!

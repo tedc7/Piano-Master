@@ -1,0 +1,44 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.slur, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.slur
+title: The slur
+cards:
+- kind: explain
+  text: 'A slur is a curved line over or under a group of different notes. It says: play these notes legato. At
+    the end of the slur, lift your hand gently so the last note ends softly.'
+- kind: show
+  text: 'Four notes under one slur: play them smoothly, then lift.'
+  notes: C4 D4 E4 F4
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  hand: R
+- kind: hear
+  text: A slur over each two bars, with a lift at the end of each.
+  play: C4 D4 E4 F4 G4:1.6 r:0.4 G4 F4 E4 D4 C4:2
+  tempo: 90
+- kind: try
+  text: Play these four notes under one slur, then lift your hand gently.
+  notes: E4 F4 G4 E4
+  fingers:
+  - 3
+  - 4
+  - 5
+  - 3
+  hand: R
+- kind: check
+  questions:
+  - text: A slur is a curved line over notes that are...
+    choices:
+    - Different
+    - The same
+    answer: Different
+  - text: At the end of a slur, your hand...
+    choices:
+    - Lifts gently
+    - Pushes down
+    - Stays on the key
+    answer: Lifts gently

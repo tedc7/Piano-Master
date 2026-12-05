@@ -1,0 +1,31 @@
+# Curriculum song (Level 1, level-1.three-cs). Original music and words for this app.
+title: "Mountain Climbers"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/c-is-for-climb.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+  duet: {beats: [[8, 20]], vocal_octave: 1, vocal_style: 'warm female vocal, a young woman
+    singing with very clear words'}
+abc: |
+  X:1
+  T:Mountain Climbers
+  M:4/4
+  L:1/4
+  Q:1/4=88
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] z4 | !1!C C C2 | !1!c c c2 | c4 | !5!c B A G | F E D C | z4 | z4 |]
+  w: up we go, reach-ing the peak! Care-ful-ly now, climb-ing back down,
+  [V:LH] !5!C,2 C,2 | z4 | z4 | z4 | z4 | z4 | !1!G, E, C, E, | C,4 |]
+  w: Climb, climb, down the moun-tain, home.

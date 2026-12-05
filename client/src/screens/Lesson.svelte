@@ -20,6 +20,7 @@
   // card says "I'll show you" and plays its keys (Show me again says it too), and a Hear or Echo card
   // says "Here it is" and plays its tune (a contrast is read before it plays, too). Read it to me reads the
   // card again at any time, and becomes Stop reading while anything is being read.
+  import { api } from "../lib/api";
   import { onMount, tick, untrack } from "svelte";
   import Status from "../components/Status.svelte";
   import { app } from "../lib/app.svelte.js";
@@ -83,7 +84,7 @@
   let intro = 0;                               // the reading-then-action under way; a newer one, or leaving, cancels it
   let heardIn = -1;                            // the visit to a card in which its tune was last played
   let entry = 0;                               // which visit to a card this is
-  const voice = new LessonVoice(app.audio);
+  const voice = new LessonVoice(app.audio, (message, context) => api.log("warning", message, context));
   const autoRead = $derived(app.prefs.autoRead ?? true);
 
   // fixed when the screen opens, like the Play screen's session item

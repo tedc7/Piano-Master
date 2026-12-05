@@ -1,0 +1,24 @@
+# Curriculum song (Level 1, level-1.staccato). Original music and words for this app.
+title: "Raindrop Hop"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: L
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/raindrop-hop.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Raindrop Hop
+  M:3/4
+  L:1/4
+  Q:1/4=96
+  K:C clef=bass
+  !1!.G, .E, .C, | .D, .E, .F, | .E, .D, .C, | .D, .D, z | .E, .E, .G, | .F, .F, .D, | .E, .D, .D, | C,2 z |]
+  w: Drip, drop, drip, on the roof, on the street, hop, hop! Lit-tle drops, hop a-round, all the way down.

@@ -1,0 +1,44 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.damper-pedal, in our own words: one concept, one Explain.
+# Type: Technique. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.damper-pedal
+title: The damper pedal
+cards:
+- kind: explain
+  text: The damper pedal is the pedal on the right. Press it down with your right foot, keeping your heel on the
+    floor, and the notes keep ringing after you lift your fingers. Lift the pedal and they stop.
+- kind: hear
+  text: With the pedal down, the notes ring together.
+  play: '[C3,E4,G4]:4'
+  tempo: 70
+  contrast:
+    text: Without the pedal, each note stops when the finger lifts.
+    play: C3:0.8 r:0.2 E4:0.8 r:0.2 G4:0.8 r:0.2 r:1
+- kind: explain
+  text: Under the music, Ped. and a line show when the pedal is down. The line ends where you lift it.
+  say: Under the music, the letters P E D and a line show when the pedal is down. The line ends where you lift it.
+- kind: try
+  text: Hold the pedal down and play this. Listen to it ring.
+  notes: C4 E4 G4
+  fingers:
+  - 1
+  - 3
+  - 5
+  hand: R
+- kind: check
+  questions:
+  - text: The damper pedal is the pedal on the...
+    choices:
+    - Right
+    - Left
+    answer: Right
+  - text: With the damper pedal down, the notes...
+    choices:
+    - Keep ringing
+    - Stop at once
+    answer: Keep ringing
+  - text: Which foot plays the damper pedal?
+    choices:
+    - Right
+    - Left
+    answer: Right

@@ -1,0 +1,42 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.thirds, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.thirds
+title: The 3rd
+cards:
+- kind: explain
+  text: 'A skip is a 3rd: it skips over one letter, from a line to the next line or a space to the next space. Two
+    keys a 3rd apart played together sound sweet.'
+- kind: show
+  text: 'C to E: a 3rd. D is skipped.'
+  notes: C4 E4
+  fingers:
+  - 1
+  - 3
+  hand: R
+- kind: hear
+  text: 3rds up and down, then together.
+  play: C4 E4 D4 F4 E4 G4 [C4,E4]:2
+  tempo: 96
+- kind: try
+  text: Play C and E together with fingers 1 and 3.
+  notes: '[C4,E4] [D4,F4]'
+  fingers:
+  - 1
+  - 2
+  hand: R
+- kind: check
+  questions:
+  - text: A skip is called a...
+    choices:
+    - 2nd
+    - 3rd
+    - 4th
+    answer: 3rd
+  - text: Play a 3rd up from C.
+    answer: E4
+  - text: A 3rd goes from a line to the next...
+    choices:
+    - Line
+    - Space
+    answer: Line

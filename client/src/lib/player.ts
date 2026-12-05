@@ -35,6 +35,7 @@ export type Hands = "both" | "R" | "L";
 export const GLIDE_MS = 700;       // the staff glides back over 0.6-0.8 s
 export const FADE_S = 0.2;         // vocals and backing fade out over about 0.2 s
 const PREROLL_S = 0.15;            // stems fade back in just before the resume point
+const STALL_MS = 800;              // the audio clock standing still this long while a song runs: the audio stopped
 const LEAD_S = 0.12;               // scheduling margin for a fresh start
 const HORIZON_S = 0.3;             // clicks and tones are scheduled this far ahead
 const PULSE_LEVEL = 0.3;           // the soft pulse that keeps the beat through a glide
@@ -68,6 +69,7 @@ export interface PlayerHooks {
   save(r: AttemptRecord): void;                 // every attempt with notes played, finished or not
   loading(fraction: number): void;
   error(message: string): void;
+  stalled?(audioState: string): void;            // the audio stopped while playing: paused, the next tap restarts it (v0.58)
 }
 
 export interface Frame {
@@ -98,6 +100,7 @@ export class Player {
   private logicBeat: number;
   private passStart = 0;
   private resumeFrom: number | null = null;   // set by Rewind while paused
+  private ticking = { ctxTime: 0, at: 0 };     // the audio clock's last move (the stall watchdog, v0.58)
   private stems: StemBuffers | null = null;
   private nextClick = 0;
   private pulseAt: number | null = null;      // context time of the next beat on the running grid
@@ -472,6 +475,7 @@ export class Player {
       while (t0 < ctx.currentTime + 0.05) t0 += this.pulseSpb;
     }
     this.clock = { t0, beat0: beat - bar, spb };
+    this.ticking = { ctxTime: ctx.currentTime, at: performance.now() };
     this.passStart = beat;
     if (this.stems && this.piece.media) {
       const offset = (beat + this.piece.media.padBeats) * spb;
@@ -515,6 +519,18 @@ export class Player {
         }
       }
     } else if (this.clock) {
+      // the watchdog (v0.58): iPadOS can stop the audio while the page keeps drawing (the audio
+      // route changed: a USB piano switched on, a call). The song clock is the audio clock, so the
+      // staff froze with the button on Pause and nothing could start it again
+      const ct = this.audio.ctx!.currentTime;
+      if (ct !== this.ticking.ctxTime) this.ticking = { ctxTime: ct, at: now };
+      else if (now - this.ticking.at > STALL_MS) {
+        const state = this.audio.ctx!.state;
+        this.audio.markStale();
+        this.pause();
+        this.hooks.stalled?.(state);
+        return { beat: this.displayBeat, logicBeat: this.logicBeat, countIn: null };
+      }
       const s = this.settings();
       const heard = this.audio.outputTimeAt(now);
       this.displayBeat = this.beatAt(heard - s.displayOffsetMs / 1000);
@@ -613,6 +629,25 @@ export class Player {
     return this.scoring && this.hands !== "both" && this.piece.hands === "RL" && this.settings().otherHand;
   }
 
+  /** Where the damper pedal held down at playback beat `beat` comes up, or null (v0.58). */
+  private pedalEnd(beat: number): number | null {
+    for (const e of this.tl.entries) {
+      if (beat < e.start - 1e-6 || beat >= e.start + e.duration - 1e-6) continue;
+      const at = e.m.start + beat - e.start;
+      const span = (this.piece.notation.pedal ?? []).find((p) => p.start - 1e-6 <= at && at < p.end - 1e-6);
+      if (!span) return null;
+      // the pedal's end on the playback timeline: through the following entries while the span lasts
+      let end = e.start + Math.min(span.end, e.m.start + e.duration) - e.m.start;
+      for (let k = this.tl.entries.indexOf(e) + 1; k < this.tl.entries.length && span.end > this.tl.entries[k - 1].m.start + this.tl.entries[k - 1].duration + 1e-6; k++) {
+        const f = this.tl.entries[k];
+        if (Math.abs(f.m.start - (this.tl.entries[k - 1].m.start + this.tl.entries[k - 1].duration)) > 1e-6) break;
+        end = f.start + Math.min(span.end, f.m.start + f.duration) - f.m.start;
+      }
+      return end;
+    }
+    return null;
+  }
+
   /** The app's piano: every note in Listen mode, the other hand's in one-hand Play practice. */
   private scheduleTones(): void {
     const ctx = this.audio.ctx!;
@@ -634,9 +669,14 @@ export class Player {
             k = m;
           }
         }
+        // Level 1's marks (v0.58): a staccato note sounds short, an accent louder, and a note under
+        // the damper pedal rings on until the pedal comes up
+        if (n.staccato) dur = Math.min(dur, 0.5) * 0.6;
+        const pedal = this.pedalEnd(n.beat);
+        if (pedal !== null && !n.staccato) dur = Math.max(dur, pedal - n.beat);
         // a dynamic mark's velocity (100 is forte) makes the note louder or softer
         this.audio.piano(n.pitch, Math.max(t, ctx.currentTime), dur * this.clock!.spb * 0.95,
-          level * Math.min(1, (n.velocity ?? 100) / 100));
+          level * Math.min(1, ((n.velocity ?? 100) * (n.accent ? 1.3 : 1)) / 100));
       }
       this.toneCursor++;
     }

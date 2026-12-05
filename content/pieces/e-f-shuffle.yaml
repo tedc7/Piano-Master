@@ -1,0 +1,30 @@
+# Curriculum song (Level 1, level-1.half-steps). Original music and words for this app.
+title: "Flamingo Shuffle"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/e-f-shuffle.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:Flamingo Shuffle
+  M:3/4
+  L:1/4
+  Q:1/4=96
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] !3!E F E | F3 | z3 | z3 | !3!E F G | F2 E | z3 | z3 |]
+  w: Pink fla-min-gos, danc-ing on one leg,
+  [V:LH] z3 | z3 | !2!B, C B, | C3 | z3 | z3 | !2!B, C B, | C3 |]
+  w: Swish-y, swish-y, twirl-ing a-round.

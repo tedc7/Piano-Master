@@ -12,12 +12,12 @@ function voiceIndex(): Promise<Record<string, string>> {
   return index;
 }
 
-/** Waits for the audio to be running, but not for ever: before the first tap it can't start. */
+/** Waits for the audio to be running, but not for ever: before the first tap it can't start. The
+ *  context is read again after waiting: a tap meanwhile may have replaced it (v0.58). */
 async function running(audio: AudioEngine, ms: number): Promise<boolean> {
-  const ctx = audio.create();
-  if (ctx.state === "running") return true;
+  if (audio.create().state === "running") return true;
   await Promise.race([audio.ensure(), new Promise((r) => setTimeout(r, ms))]);
-  return (ctx.state as AudioContextState) === "running";   // it may have changed while waiting
+  return (audio.ctx?.state as AudioContextState | undefined) === "running";
 }
 
 export class LessonVoice {
@@ -29,7 +29,8 @@ export class LessonVoice {
   private stopClip: (() => void) | null = null;
   private ended: ((finished: boolean) => void) | null = null;
 
-  constructor(private audio: AudioEngine) {}
+  /** `report`: a line the recording couldn't play is logged (the client log), with the audio's state. */
+  constructor(private audio: AudioEngine, private report?: (message: string, context: unknown) => void) {}
 
   /** Fetch and decode these lines' recordings now, so reading starts at once. */
   async preload(texts: string[]): Promise<void> {
@@ -62,7 +63,10 @@ export class LessonVoice {
           this.log.push({ text, by: "recording" });
           return;
         }
-      } catch { /* the device's voice reads it */ }
+        this.report?.("lesson voice: the audio wasn't running, the device's voice read it", { text, audio: this.audio.ctx?.state ?? null });
+      } catch (e) {
+        this.report?.("lesson voice: a recording didn't load, the device's voice read it", { text, error: String(e).slice(0, 200) });
+      }
       if (turn !== this.turn) return;
     }
     this.device(text, turn);

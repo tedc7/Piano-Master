@@ -1,0 +1,26 @@
+# Curriculum song (Level 1, level-1.fifths). Original music and words for this app.
+title: "Summer Storm"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: R
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/summer-storm.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+pedal: [[1, 4], [5, 6], [7, 8]]
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:Summer Storm
+  M:4/4
+  L:1/4
+  Q:1/4=84
+  K:C
+  !1!C G E G | C2 G2 | !1!D A F A | D2 A2 | !1!!5![CG]2 [DA]2 | [CG]4 | !3!E F G E | C4 |]
+  w: Rain is fall-ing, drip, drop, on the green leaves, drip, drop, thun-der rolls, then the for-est sleeps.

@@ -1,0 +1,42 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.flats, in our own words: one concept, one Explain.
+# Type: Notes. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.flats
+title: The flat
+cards:
+- kind: explain
+  text: 'A flat sign means: play the key a half step lower, usually the black key just to the left. A flat also
+    lasts to the end of its measure. Every black key has two names: C sharp is also D flat.'
+- kind: show
+  text: 'E, then E flat: the black key just to the left.'
+  notes: E4 Eb4
+  fingers:
+  - 3
+  - 3
+  hand: R
+- kind: hear
+  text: 'D, E flat, E: up by half steps.'
+  play: D4 Eb4 E4:2
+  tempo: 88
+- kind: try
+  text: Play E flat, the black key to the left of E.
+  notes: Eb4 D4 Eb4
+  fingers:
+  - 3
+  - 2
+  - 3
+  hand: R
+- kind: check
+  questions:
+  - text: A flat means play the key a half step...
+    choices:
+    - Higher
+    - Lower
+    answer: Lower
+  - text: Play B flat, the black key to the left of B.
+    answer: Bb4
+  - text: C sharp and D flat are...
+    choices:
+    - The same key
+    - Different keys
+    answer: The same key

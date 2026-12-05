@@ -1,0 +1,25 @@
+# Curriculum song (Level 1, level-1.thirds). Original music and words for this app.
+title: "Skipping Song"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: R
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/skipping-song.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:Skipping Song
+  M:3/4
+  L:1/4
+  Q:1/4=96
+  K:C
+  !1!C E G | E2 C | !2!D F D | E3 | E G E | F D F | E C D | C3 |]
+  w: Skip, skip, skip a-long, hop through the town, o-ver lines and o-ver spa-ces we go.

@@ -287,6 +287,18 @@ def test_a_tune_shared_between_the_hands_is_sung_as_one_line(tmp_path):
     assert sung(yue2.export(p.nota, line="as-written")[2]) == [67, 67, 74, 74, 76, 76, 74]   # G4 up to D5, as written
 
 
+
+def test_a_mans_voice_sings_a_low_tune_where_it_lies(tmp_path):
+    yue2 = pytest.importorskip("yue2")
+    # Yankee Doodle (Dec 4, 2026): two G3s under A3 lifted the whole tune an octave, and the man sang it
+    # around middle C, heard as a woman's voice; a man's range is a few notes lower
+    low = {**SONG, "abc": "X:1\nM:4/4\nL:1/4\nQ:1/4=100\nK:C\nC C D E | C E D G, | C2 B,2 |]\nw: Yan-kee Doo-dle went to town a-rid-ing, po-ny\n"}
+    p = piece(tmp_path, low)
+    first = lambda amap: amap["syllables"][0]["pitch"]
+    assert first(yue2.export(p.nota)[2]) == 72                    # any voice: up an octave
+    assert first(yue2.export(p.nota, man=True)[2]) == 60          # a man's: as written
+    assert yue2.man_voice("bright friendly male solo voice") and not yue2.man_voice("warm female vocal")
+
 def test_words_off_on_the_last_word_fail_a_take():
     align = pytest.importorskip("align")
     # Middle C Stomp, sent back "great until the last 3 words": a short stretch at the end was only flagged
@@ -528,3 +540,15 @@ def test_one_letter_words_the_aligner_cant_place_are_left_for_the_listen(monkeyp
     assert r["shareOver300ms"] == 0.0 and r["lettersUnjudged"] == 4 and r["forced"] == 4
     placed[5]["conf"] = -99.0                     # a longer word unplaced still counts as off
     assert align.check_words(Path("unused.wav"), words, 0.0)["shareOver300ms"] == 0.25
+
+
+def test_a_word_is_sung_as_spelled_for_the_singer():
+    yue2 = pytest.importorskip("yue2")
+    # Tiny Steps (Dec 4, 2026): "centipede" ended in "ped"; the singer reads "centipeed", the song doesn't
+    rows = [{"syllable": s, "beat": str(i)} for i, s in enumerate(["Oh", "Tin", "y", "Cen", "ti", "pede,", "feet"])]
+    lyrics, out = yue2.respelled("Oh, Tiny Centipede, feet\n", rows, {"centipede": "cen-ti-peed"})
+    assert lyrics == "Oh, Tiny Centipeed, feet\n"
+    assert [r["syllable"] for r in out] == ["Oh", "Tin", "y", "Cen", "ti", "peed,", "feet"]
+    assert rows[5]["syllable"] == "pede,"                                   # the song's own words unchanged
+    with pytest.raises(ValueError):
+        yue2.respelled("Oh, feet\n", rows[:1] + rows[-1:], {"centipede": "cen-ti-peed"})

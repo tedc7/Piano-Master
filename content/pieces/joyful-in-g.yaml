@@ -1,0 +1,34 @@
+# Curriculum song (Level 1, level-1.transposing). Ode to Joy, Ludwig van Beethoven (1824); words Henry van Dyke (1907); public domain. Our own arrangement.
+# The Level 0 tune moved to G position, with the left hand's I and V7 chords in G.
+title: "Joyful, Joyful (in G)"
+composer: Ludwig van Beethoven
+song: joyful-joyful
+songTitle: "Joyful, Joyful"
+version: "In G (Level 1)"
+genre: classical
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/joyful-in-g.yaml
+license:
+  composition: public-domain
+  edition: original (our own arrangement)
+  evidence: "Beethoven (1770-1827), Symphony No. 9 (1824); words Henry van Dyke (1907); public domain"
+tempoSource: "as the Level 0 arrangement: 100 a minute"
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+abc: |
+  X:1
+  T:Joyful, Joyful (in G)
+  M:4/4
+  L:1/4
+  Q:1/4=100
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] "G"!3!B B c d | "D7"d c B A | "G"G G A B | "D7"B A A2 | "G"B B c d | "D7"d c B A | "G"G G A B | "D7"A G "G"G2 |]
+  w: Joy-ful, joy-ful, we a-dore Thee, God of glo-ry, Lord of love; hearts un-fold like flow'rs be-fore Thee, op'-ning to the sun a-bove.
+  [V:LH] !5!!3!!1![G,,B,,D,]4 | !2!!1![C,D,]4 | [G,,B,,D,]4 | [C,D,]4 | [G,,B,,D,]4 | [C,D,]4 | [G,,B,,D,]4 | [C,D,]2 [G,,B,,D,]2 |]

@@ -19,8 +19,6 @@
   "9": 4
  },
  "beyondMap": [
-  "right hand A4 to D5",
-  "right hand intervals of 4ths",
   "note lengths 0.5, 1.5 beats",
   "key signature +1"
  ],
@@ -31,7 +29,7 @@
   "letters": null
  },
  "featuredSkills": [
-  "prep-a.tie"
+  "level-1.fourths"
  ],
  "fingeringSource": "generated",
  "genre": "hymns",
@@ -53,7 +51,7 @@
  "keyboardSize": 61,
  "kind": "song",
  "level": "test",
- "mapPoint": 450,
+ "mapPoint": 650,
  "media": {
   "bpm": 100,
   "check": {
@@ -1870,10 +1868,35 @@
   "prep-a.d-e-f",
   "prep-a.three-four",
   "prep-a.skips",
-  "prep-a.tie"
+  "prep-a.tie",
+  "level-1.treble-a-b",
+  "level-1.treble-d",
+  "level-1.fourths"
  ],
  "skillId": null,
  "skillMeasures": {
+  "level-1.fourths": [
+   2,
+   6,
+   8,
+   11,
+   14
+  ],
+  "level-1.treble-a-b": [
+   2,
+   3,
+   6,
+   7,
+   9,
+   10,
+   14,
+   15
+  ],
+  "level-1.treble-d": [
+   8,
+   9,
+   10
+  ],
   "prep-a.d-e-f": [
    1,
    3,

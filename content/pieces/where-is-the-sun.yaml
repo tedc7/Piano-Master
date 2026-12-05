@@ -1,0 +1,31 @@
+# Curriculum song (Level 1, level-1.whole-rest). Original music and words for this app.
+title: "Where Is the Sun?"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/where-is-the-sun.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+  duet: {beats: [[0, 6], [12, 18]], vocal_octave: 1, vocal_style: 'warm female vocal, a young
+    woman singing with very clear words'}
+abc: |
+  X:1
+  T:Where Is the Sun?
+  M:3/4
+  L:1/4
+  Q:1/4=88
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] !1!E G A | G3 | z3 | z3 | E G A | c3 | z3 | z3 |]
+  w: Where is the sun? Rain-drops come down,
+  [V:LH] z3 | z3 | !1!G, E, C, | D,3 | z3 | z3 | G, E, D, | C,3 |]
+  w: Be-hind a cloud. splash-ing a-round.

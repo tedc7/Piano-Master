@@ -1,0 +1,31 @@
+# Curriculum song (Level 1, level-1.treble-c-position). Original music and words for this app.
+title: "Ping-Pong Match"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/ping-pong-match.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+  duet: {beats: [[0, 16], [24, 32]], vocal_style: 'warm female vocal, a young woman singing
+    with very clear words'}
+abc: |
+  X:1
+  T:Ping-Pong Match
+  M:4/4
+  L:1/4
+  Q:1/4=100
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] z !1!!3!.[ce] z .[ce] | z !2!!4!.[df] z .[df] | z !3!!5!.[eg] z .[eg] | !1!!3![ce]2 z2 | z4 | z4 | !1!c e g e | c4 |]
+  w: Ping, pong, ping, pong, fast-er now! Sud-den-ly I win!
+  [V:LH] !5!.C, z .C, z | !1!.G, z .G, z | !5!.C, z .C, z | C,2 z2 | (C, D, E, F, | G,2) z2 | z4 | C,4 |]
+  w: * * * * * * * back and forth it goes.

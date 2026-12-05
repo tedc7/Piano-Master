@@ -181,6 +181,10 @@ def build_piece(pid, meta, media_root=None):
             nota["header"]["letters"] = True
         if meta.get("dynamics"):
             add_dynamics(nota, meta["dynamics"])
+        if meta.get("pedal"):
+            add_pedal(nota, meta["pedal"])
+        if meta.get("marks"):
+            add_marks(nota, meta["marks"])
         # `_noMedia`: the media skill building the notation it makes the media for
         return nota, None if meta.get("_noMedia") else media_for(pid, nota, media_root), warnings
     if meta.get("fromLibrary"):
@@ -194,16 +198,13 @@ DYNAMIC_VELOCITY = {"pp": 30, "p": 45, "mp": 60, "mf": 75, "f": 100, "ff": 115}
 
 def add_dynamics(nota, marks):
     """`dynamics: {1: f, 5: p}` in a piece's header (the ABC reader drops !f!): each mark from the
-    start of that written bar, drawn under the music (arch §5 dynamics[]); every note from there
+    start of that written bar (or "bar:beat" from that beat, v0.58), drawn under the music (arch §5 dynamics[]); every note from there
     to the next mark gets its velocity, so Listen plays it loud or soft."""
-    starts = {m["number"]: m["start"] for m in nota["measures"]}
     out = []
     for bar, mark in marks.items():
-        if int(bar) not in starts:
-            raise ContentError(f"dynamics: there is no bar {bar}")
         if mark not in DYNAMIC_VELOCITY:
             raise ContentError(f"dynamics: {mark!r} is not one of {', '.join(DYNAMIC_VELOCITY)}")
-        out.append({"beat": starts[int(bar)], "mark": mark})
+        out.append({"beat": bar_beat(nota, bar, "dynamics"), "mark": mark})   # a bar, or "bar:beat" (v0.58)
     out.sort(key=lambda d: d["beat"])
     nota["dynamics"] = out
     for n in nota["notes"]:
@@ -212,11 +213,93 @@ def add_dynamics(nota, marks):
             n["velocity"] = DYNAMIC_VELOCITY[at[-1]["mark"]]
 
 
+def bar_beat(nota, at, what):
+    """A written place in a piece's header: a bar number (its start), or "bar:beat" (beat 1 is the
+    bar's first), as a beat of the written score."""
+    starts = {m["number"]: (m["start"], m["duration"]) for m in nota["measures"]}
+    bar, _, beat = str(at).partition(":")
+    if not bar.isdigit() or int(bar) not in starts:
+        raise ContentError(f"{what}: there is no bar {at}")
+    start, length = starts[int(bar)]
+    off = float(beat) - 1 if beat else 0.0
+    if not 0 <= off < float(length):
+        raise ContentError(f"{what}: bar {bar} has no beat {beat}")
+    return float(start) + off
+
+
+def add_pedal(nota, spans):
+    """`pedal: [[1, 4], [5, 8]]` in a piece's header (v0.58, Level 1's damper pedal): the pedal goes
+    down at the start of the first bar and comes up at the end of the last (or "bar:beat" for either
+    end, the up at that beat). Drawn under the bass staff as Ped. and a line; the app's piano lets the
+    notes ring until the pedal comes up. Nothing about it is scored (arch §7.7)."""
+    out = []
+    for span in spans:
+        if not isinstance(span, (list, tuple)) or len(span) != 2:
+            raise ContentError(f"pedal: {span!r} is not [down, up]")
+        down = bar_beat(nota, span[0], "pedal")
+        up_at = str(span[1])
+        if ":" in up_at:
+            up = bar_beat(nota, up_at, "pedal")
+        else:
+            m = next((m for m in nota["measures"] if m["number"] == int(up_at)), None)
+            if m is None:
+                raise ContentError(f"pedal: there is no bar {up_at}")
+            up = float(m["start"] + m["duration"])
+        if up <= down:
+            raise ContentError(f"pedal: {span!r} comes up before it goes down")
+        out.append({"start": down, "end": up})
+    nota["pedal"] = sorted(out, key=lambda x: x["start"])
+
+
+MARK_WORDS = 40
+
+
+def add_marks(nota, marks):
+    """`marks: {9: "rit.", "13:3": "grow louder"}` in a piece's header (v0.58): words of expression
+    printed above the music from that written place (rit., a tempo, grow louder). Drawn only: the
+    song's clock and stems keep their tempo."""
+    out = []
+    for at, text in marks.items():
+        if not isinstance(text, str) or not text.strip() or len(text) > MARK_WORDS:
+            raise ContentError(f"marks: {text!r} at {at} should be a few words")
+        out.append({"beat": bar_beat(nota, at, "marks"), "text": text.strip()})
+    nota["marks"] = sorted(out, key=lambda x: x["beat"])
+
+
 def full_notation(meta):
     """The whole written score of an `abc:` piece, before `play: melody` or `verses:` cut it."""
     score = nt.parse_abc(meta["abc"])
     hand = "L" if meta.get("hands") == "L" else "R"
-    return nt.build_notation(score, hand_for_single_staff=hand, phrase_bars=int(meta.get("phraseBars", 2)))
+    # Level 1's marks (staccato, accents, slurs, written fingers) for songs above Level 0 (notation.py)
+    nota, warnings = nt.build_notation(score, hand_for_single_staff=hand, phrase_bars=int(meta.get("phraseBars", 2)),
+                                       marks=meta.get("level") not in (None, "Level 0"))
+    # the ABC reader drops syllables past the last note of their line without a word: Bouncing Ball's
+    # last word ("park") was never sung, nor shown (Dec 4, 2026). Counted on the score as read, before
+    # the notation keeps one word where both hands sing at once
+    written, attached = written_syllables(meta["abc"]), sum(len(n.lyrics) for n in score.recurse().notes)
+    if written > attached:
+        warnings = [*warnings, f"its words have {written} syllables but only {attached} reach a note; the extra ones "
+                               "are dropped, never shown or sung (count the notes under each w: line)"]
+    # a w: line gives a tied-to note a syllable of its own unless `_` holds the one before: Row Your
+    # Boat (with the C chord)'s "mer-" landed on the held G of "stream", shown and sung a bar early,
+    # every word after it a note early (the parent, Dec 4, 2026)
+    tied = [n for n in score.recurse().notes if any(l.text for l in n.lyrics) and n.tie is not None and n.tie.type in ("stop", "continue")]
+    if tied:
+        bars = ", ".join(str(n.measureNumber) for n in tied[:5])
+        warnings = [*warnings, f"{len(tied)} syllable(s) on the held half of a tied note (bar {bars}): write `_` in "
+                               "the w: line there to hold the syllable before"]
+    return nota, warnings
+
+
+def written_syllables(abc: str) -> int:
+    """Syllables in an ABC's w: lines: words split at spaces and hyphens; `*` (a note without a
+    word), `_` (a held syllable) and `|` (to the next bar) aren't syllables, and `~` joins words."""
+    n = 0
+    for line in abc.splitlines():
+        if line.startswith("w:"):
+            text = line[2:].replace("\\-", "")
+            n += sum(1 for t in re.split(r"[\s-]+", text) if t.strip("_") and t not in ("*", "|"))
+    return n
 
 
 def media_for(pid, nota, media_root=None):

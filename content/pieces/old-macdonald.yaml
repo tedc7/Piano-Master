@@ -1,0 +1,33 @@
+# Curriculum song (Level 1, level-1.tonic-dominant). Old MacDonald Had a Farm, an American folk song printed in 1917; public domain. Our own arrangement.
+# The first two lines, with the right hand reaching down to G and A below Middle C, and the left hand
+# on the tonic, dominant and F.
+title: "Old MacDonald Had a Farm"
+composer: Traditional
+genre: kids
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/old-macdonald.yaml
+license:
+  composition: public-domain
+  edition: original (our own arrangement)
+  evidence: "traditional; the song as sung today was printed in 1917 (Tommy's Tunes, F. T. Nettleingham; Wikipedia, Old MacDonald Had a Farm); public domain"
+tempoSource: "a children's song tempo, about 108 to 120 a minute"
+phraseBars: 4
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+  sing: {E-I-E-I-O: ee eye ee eye oh}     # the singer's spelling: the letters weren't sung as the song says them
+abc: |
+  X:1
+  T:Old MacDonald Had a Farm
+  M:4/4
+  L:1/4
+  Q:1/4=108
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] "C"!3!C C C "G"G, | "F"A, A, "C"G,2 | "G"E E D D | "C"C3 G, | "C"C C C "G"G, | "F"A, A, "C"G,2 | "G"E E D D | "C"C4 |]
+  w: Old Mac-Don-ald had a farm, E-I-E-I-O, And on that farm he had a cow, E-I-E-I-O.
+  [V:LH] !5!C,4 | F,2 C,2 | G,4 | C,4 | C,4 | F,2 C,2 | G,4 | C,4 |]

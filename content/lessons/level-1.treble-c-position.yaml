@@ -1,0 +1,43 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.treble-c-position, in our own words: one concept, one Explain.
+# Type: Notes. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.treble-c-position
+title: Treble C position
+cards:
+- kind: explain
+  text: With the thumb on Treble C, the right hand covers C, D, E, F and G. F is on the top line of the treble staff,
+    and G sits just above it.
+- kind: show
+  text: 'Treble C position: C, D, E, F, G.'
+  notes: C5 D5 E5 F5 G5
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  hand: R
+- kind: hear
+  text: Up and down the position.
+  play: C5 D5 E5 F5 G5:2 F5 E5 D5 C5:2
+  tempo: 96
+- kind: try
+  text: Play up Treble C position with fingers 1 to 5.
+  notes: C5 D5 E5 F5 G5
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  hand: R
+- kind: echo
+  text: Listen, then play it back.
+  play: G5 F5 E5 D5 C5
+  tempo: 80
+- kind: check
+  questions:
+  - text: Find F, on the top line of the treble staff.
+    answer: F5
+  - text: Find G, just above the staff.
+    answer: G5

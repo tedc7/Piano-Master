@@ -214,3 +214,44 @@ def test_an_idea_the_notes_cannot_show_is_practised_by_the_pieces_written_for_it
     assert a["mapPoint"] == 15 and a["skillMeasures"]["measure"] == [1]
     # a skill the notes can show gets no help: the analysis decides
     assert analysis.analyze(n, skills, written_for="black") == plain
+
+
+def test_three_notes_at_once_need_the_chord_skill():
+    """v0.58 (Level 1): `triads` owns three or more notes at once in one hand; C E G is also two
+    notes a 5th apart, so the 5ths skill is needed too."""
+    skills = [{"id": "c-pos", "sequence": 10, "constraints": {"hands": ["R"], "range": {"R": ["C4", "G4"]}, "durations": [2, 4]}},
+              {"id": "fifths", "sequence": 20, "constraints": {"hands": ["R"], "chords": [5]}},
+              {"id": "c-chord", "sequence": 30, "constraints": {"hands": ["R"], "triads": True}}]
+    triad = analysis.analyze(nota([(0, 60, 4, "R"), (0, 64, 4, "R"), (0, 67, 4, "R")], bars=1), skills)
+    assert triad["requiredSkills"] == ["c-pos", "fifths", "c-chord"] and triad["featuredSkills"][0] == "c-chord"
+    two = analysis.analyze(nota([(0, 60, 4, "R"), (0, 67, 4, "R")], bars=1), skills)
+    assert two["requiredSkills"] == ["c-pos", "fifths"]
+    left_only = skills[:2] + [{"id": "lh-chord", "sequence": 30, "constraints": {"hands": ["L"], "triads": True}}]
+    no_triads = analysis.analyze(nota([(0, 60, 4, "R"), (0, 64, 4, "R"), (0, 67, 4, "R")], bars=1), left_only)
+    assert "three or more notes at once in the right hand" in no_triads["beyondMap"]
+
+
+def test_sharps_and_flats_are_read_against_the_key_signature():
+    """v0.58: `accidentals` owns a sharp, flat or natural the key signature doesn't give the note;
+    F sharp in G major is no accidental, and a letter-named piece's black keys never are."""
+    skills = [{"id": "keys", "sequence": 10, "constraints": {"hands": ["R"], "range": {"R": ["C4", "C5"]}, "durations": [1, 4],
+                                                             "keySigs": [0, 1]}},
+              {"id": "sharp", "sequence": 20, "constraints": {"accidentals": ["sharp", "natural"]}},
+              {"id": "flat", "sequence": 30, "constraints": {"accidentals": ["flat"]}}]
+
+    def tune(alter_step, key=0, letters=False):
+        n = nota([(0, 66 if alter_step == "F#" else 63 if alter_step == "Eb" else 65, 4, "R")], bars=1, key=key)
+        step, alter = {"F#": ("F", 1), "Eb": ("E", -1), "F": ("F", 0)}[alter_step]
+        n["notes"][0]["spelled"] = {"step": step, "alter": alter, "octave": 4}
+        n["header"]["letters"] = letters
+        return analysis.analyze(n, skills)
+    assert tune("F#")["requiredSkills"] == ["keys", "sharp"]
+    assert tune("Eb")["requiredSkills"] == ["keys", "flat"]
+    assert tune("F#", key=1)["requiredSkills"] == ["keys"]                 # in G major, F sharp is in the key
+    assert tune("F", key=1)["requiredSkills"] == ["keys", "sharp"]         # ...and F natural needs a natural sign
+    eb = nota([(0, 63, 4, "R")], bars=1)
+    eb["notes"][0]["spelled"] = {"step": "E", "alter": -1, "octave": 4}
+    assert "flats" in analysis.analyze(eb, skills[:2])["beyondMap"]
+    assert analysis.key_alter(-2, "E") == -1 and analysis.key_alter(-1, "E") == 0 and analysis.key_alter(2, "C") == 1
+    with pytest.raises(ValueError):
+        analysis.Constraints({"id": "x", "constraints": {"accidentals": ["double-sharp"]}})

@@ -1,0 +1,28 @@
+# Curriculum song (Level 1, level-1.g-position). Original music and words for this app.
+title: "A Day in Tripoli"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/g-scale-climb.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+abc: |
+  X:1
+  T:A Day in Tripoli
+  M:4/4
+  L:1/4
+  Q:1/4=92
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] (!1!G A B c | d c B A) | (G B d B | G4) | G2 d2 | B2 G2 | (A B c B | G4) |]
+  w: Beau-ti-ful day, sun-shine on the sea in Trip-o-li! Blue skies, warm breeze, what a love-ly day!
+  [V:LH] (!5!G,, A,, B,, C, | D, C, B,, A,,) | (G,, B,, D, B,, | G,,4) | G,,2 D,2 | B,,2 G,,2 | (A,, B,, C, B,, | G,,4) |]

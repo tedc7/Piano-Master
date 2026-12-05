@@ -1,0 +1,58 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.g-position, in our own words: one concept, one Explain.
+# Type: Technique. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.g-position
+title: G position
+cards:
+- kind: explain
+  text: 'In G position, the left hand''s little finger is on Bass G and the right thumb on Treble G. The G 5-finger
+    scale is G, A, B, C, D: G is the tonic and D is the dominant.'
+- kind: show
+  text: The G 5-finger scale, right hand.
+  notes: G4 A4 B4 C5 D5
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  hand: R
+- kind: hear
+  text: Both hands up the G scale.
+  play: '[G2,G4] [A2,A4] [B2,B4] [C3,C5] [D3,D5]:2'
+  tempo: 88
+- kind: try
+  text: Play up the G 5-finger scale with your right hand.
+  notes: G4 A4 B4 C5 D5
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  hand: R
+- kind: try
+  text: Now the left hand, from Bass G.
+  notes: G2 A2 B2 C3 D3
+  fingers:
+  - 5
+  - 4
+  - 3
+  - 2
+  - 1
+  hand: L
+  clef: bass
+- kind: check
+  questions:
+  - text: In G, the tonic is...
+    choices:
+    - G
+    - D
+    - C
+    answer: G
+  - text: In G, the dominant is...
+    choices:
+    - G
+    - D
+    - B
+    answer: D

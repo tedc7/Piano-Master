@@ -27,6 +27,11 @@ SOUNDFONT = M / "soundfonts" / "MuseScore_General.sf3"
 WORK = M / "work"                           # YuE2 renders and alignment runs, per piece
 YUE2_SCRIPTS = Path.home() / "engines/yue2/YuE/skills/yue2-music/scripts"
 GENERATE = Path.home() / ".claude/skills/generate-music/scripts/generate_music.py"
+# the voice check (v0.58, voice.py): a wav2vec2 classifier of a woman's or a man's voice, run in the
+# YuE2 engine's own environment (it has transformers and the GPU), its model cached in .media/hf
+ENGINE_PY = Path.home() / "engines/yue2/.venv/bin/python"
+VOICE_MODEL = ("alefiury/wav2vec2-large-xlsr-53-gender-recognition-librispeech", "7a28165f33e1dbb37adbce09c0a9afcd6095dd4d")
+HF_HOME = M / "hf"
 
 PRESETS = {"100": 1.0, "90": 0.9, "75": 0.75, "50": 0.5}
 SR = 48000
