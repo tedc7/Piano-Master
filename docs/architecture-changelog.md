@@ -6,6 +6,7 @@ What changed in each version of [architecture.md](architecture.md), newest first
 
 | Version | Date | Summary |
 | --- | --- | --- |
+| v0.59 | Dec 5, 2026 | From the parent: the Journey map stacks the levels, each a band of its own below the one before, instead of one line that grew longer with every level; one map for the whole curriculum, drawing only three levels at a time from Level 2 |
 | v0.58 | Dec 3, 2026 | Level 1: a 37-skill map after Level 0 (Prep B dropped), its concept lessons and 83 songs, half of them sung by a woman; staccato, accents, slurs, the pedal and words such as rit. in the notation, drawn and played by the app; three-note chords and sharps and flats in the song analysis; a woman's-or-man's-voice check on every vocal take; from family practice, a stopped audio clock or a disconnected piano no longer freezes the Play screen |
 | v0.57 | Nov 27, 2026 | From the parent: the first level is Level 0, our own name for it (it was Prep A); the practice streak forgives one missed day in any 7; the Songs page's filters stay at the top while the songs scroll |
 | v0.56 | Nov 23, 2026 | From the parent: new skills slow down while a student is catching up, with 3 or more skills passed a week or more ago and still not mastered; Today's Practice gives that time to polishing them, and one new skill still starts every 4th such session |
@@ -53,6 +54,13 @@ What changed in each version of [architecture.md](architecture.md), newest first
 | v0.14 | Sep 23, 2026 | Skill API for the dev box and parent work requests; tempo presets; smooth automatic rewind as the main practice mode; wait mode optional |
 | v0.13 | Sep 23, 2026 | Review changes: server database and home-network model, evaluator spec, practice-aid factor, map-point unlocking, media and video skills with single approval, parent mode, security, backup, logging, testing, later-phase milestones, future enhancements |
 | v0.12 | Sep 20, 2026 | Baseline reviewed in "Architecture v0.12 — Review Findings" |
+
+## v0.59 (Dec 5, 2026)
+
+From the parent: "Could it work to have the levels stacked vertically, Level 0, Level 1, Level 2, etc?" With Level 1 the map's one line had grown to 60 columns, about 15,000 px.
+
+- **The Journey map stacks the levels (3, "Journey maps"):** each level is a band of its own, below the one before, starting at the left edge with the level's name. Its columns count only prerequisites in the same level, so Level 1 starts again at the left (Level 0 is 35 columns wide, Level 1 25). The path to the next level leaves the end of the band, runs back along the gap between the bands and comes down into the next level's first skill. The header lists the levels in the order they're learned. The browser checks (`tools/check_app.py`) test that each level is a band below the one before, from the left.
+- **One map for the whole curriculum (3, "Journey maps"; the parent):** every level, 15 or more, goes on the one map, replacing the plan of three maps (Basic, Intermediate, Advanced) of about 150 bubbles each. **To build with Level 2:** the map draws only the bands near the screen (the student's level and the ones above and below), the others keeping their place undrawn, so nothing moves and nothing needs a tap; folding levels away was set aside. A 600-bubble render test in 12 bands ran at 58 fps in desktop Chromium; the iPad's run is still to come.
 
 ## v0.58 (Dec 3, 2026)
 

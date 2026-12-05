@@ -1,6 +1,7 @@
 <script lang="ts">
   // Journey map (arch §3 screen 3, "Journey maps"): the branching skill map as a path of bubbles,
-  // left to right like the music: one concept per bubble (v0.25), labelled with its type (Notes,
+  // left to right like the music, each level a band of its own below the one before (v0.59), like
+  // lines of music on a page: one concept per bubble (v0.25), labelled with its type (Notes,
   // Rhythm, Technique, Theory). Each bubble shows locked, ready to learn (its concept lesson open),
   // current, passed or mastered, and two star rows; a refresh badge when it is due for review, and
   // "Today" when it is in today's session. Tapping one shows its concept lesson and practice songs
@@ -23,6 +24,7 @@
   let { test = false }: { test?: boolean } = $props();
 
   const COL = 250, ROW = 215, X0 = 150, Y0 = 20, BUBBLE = 92;
+  const GAP = 110;          // between two levels' bands: the path on to the next level runs back along it
 
   let content = $state<Content | null>(null);
   let error = $state("");
@@ -124,42 +126,56 @@
     });
   });
 
-  // columns by depth (the longest prerequisite chain); within a column, rows follow the average row
-  // of each skill's prerequisites (then sequence), so the paths cross as little as they can
+  type Placed = { skill: Skill; x: number; y: number; top: number; right: number };
+  // one band per level, in the order the levels are learned, each below the one before (v0.59: one
+  // long line left to right grew too long with Level 1, and every level after makes it longer). In
+  // a band, columns by depth (the longest chain of prerequisites in the same level); within a column,
+  // rows follow the average row of each skill's prerequisites (then sequence), so the paths cross as
+  // little as they can. `top` is the band's top, `right` its last column
   const placed = $derived.by(() => {
     if (!content) return [];
     const skills = [...content.map.skills].sort((a, b) => a.sequence - b.sequence);
-    const byId = new Map(skills.map((s) => [s.id, s]));
-    const depth = new Map<string, number>();
-    const d = (s: Skill): number => {
-      if (!depth.has(s.id)) depth.set(s.id, 1 + Math.max(-1, ...s.prerequisites.map((p) => byId.get(p)).filter((x): x is Skill => !!x).map(d)));
-      return depth.get(s.id)!;
-    };
-    const cols = new Map<number, Skill[]>();
-    for (const s of skills) cols.set(d(s), [...(cols.get(d(s)) ?? []), s]);
-    const rowOf = new Map<string, number>();
-    const out: { skill: Skill; x: number; y: number }[] = [];
-    for (const col of [...cols.keys()].sort((a, b) => a - b)) {
-      const mean = (s: Skill) => {
-        const rs = s.prerequisites.map((q) => rowOf.get(q)).filter((r): r is number => r !== undefined);
-        return rs.length ? rs.reduce((a, b) => a + b, 0) / rs.length : 0;
+    const levels = [...new Set(skills.map((s) => s.level ?? ""))];
+    const out: Placed[] = [];
+    let top = Y0;
+    for (const level of levels) {
+      const mine = skills.filter((s) => (s.level ?? "") === level);
+      const byId = new Map(mine.map((s) => [s.id, s]));
+      const depth = new Map<string, number>();
+      const d = (s: Skill): number => {
+        if (!depth.has(s.id)) depth.set(s.id, 1 + Math.max(-1, ...s.prerequisites.map((p) => byId.get(p)).filter((x): x is Skill => !!x).map(d)));
+        return depth.get(s.id)!;
       };
-      cols.get(col)!.sort((a, b) => mean(a) - mean(b) || a.sequence - b.sequence).forEach((s, row) => {
-        rowOf.set(s.id, row);
-        out.push({ skill: s, x: X0 + col * COL, y: Y0 + row * ROW });
-      });
+      const cols = new Map<number, Skill[]>();
+      for (const s of mine) cols.set(d(s), [...(cols.get(d(s)) ?? []), s]);
+      const rowOf = new Map<string, number>();
+      const band: Placed[] = [];
+      let rows = 1;
+      for (const col of [...cols.keys()].sort((a, b) => a - b)) {
+        const mean = (s: Skill) => {
+          const rs = s.prerequisites.map((q) => rowOf.get(q)).filter((r): r is number => r !== undefined);
+          return rs.length ? rs.reduce((a, b) => a + b, 0) / rs.length : 0;
+        };
+        cols.get(col)!.sort((a, b) => mean(a) - mean(b) || a.sequence - b.sequence).forEach((s, row) => {
+          rowOf.set(s.id, row);
+          rows = Math.max(rows, row + 1);
+          band.push({ skill: s, x: X0 + col * COL, y: top + row * ROW, top, right: 0 });
+        });
+      }
+      const right = Math.max(...band.map((p) => p.x));
+      out.push(...band.map((p) => ({ ...p, right })));
+      top += rows * ROW + GAP;
     }
     return out;
   });
-  // each level's name before its first column (v0.58: Level 1 follows Level 0 on the same map)
+  // each level's name at the start of its band
   const chapters = $derived.by(() => {
-    const out: { level: string; x: number }[] = [];
-    for (const m of content?.map.maps ?? []) {
-      const xs = placed.filter((p) => p.skill.level === m.level).map((p) => p.x);
-      if (xs.length) out.push({ level: m.level, x: Math.min(...xs) });
+    const out: { level: string; top: number }[] = [];
+    for (const p of placed) {
+      if (p.skill.level && !out.some((c) => c.level === p.skill.level)) out.push({ level: p.skill.level, top: p.top });
     }
-    if (!out.length && content?.map.maps[0]) out.push({ level: content.map.maps[0].level, x: X0 });
-    return out.sort((a, b) => a.x - b.x).map((c, i) => ({ ...c, left: i === 0 ? 0 : c.x - 135 }));
+    if (!out.length && content?.map.maps[0]) out.push({ level: content.map.maps[0].level, top: Y0 });
+    return out;
   });
   const width = $derived(Math.max(...placed.map((p) => p.x), 0) + COL);
   const height = $derived(Math.max(...placed.map((p) => p.y), 0) + ROW);
@@ -168,8 +184,16 @@
     return placed.flatMap((p) => p.skill.prerequisites.map((q) => at.get(q)).filter((a) => !!a).map((a) => ({ from: a!, to: p })));
   });
 
-  function curve(a: { x: number; y: number }, b: { x: number; y: number }): string {
-    const x1 = a.x + BUBBLE / 2, y1 = a.y + BUBBLE / 2, x2 = b.x + 10, y2 = b.y + BUBBLE / 2, xm = (x1 + x2) / 2;
+  function curve(a: Placed, b: Placed): string {
+    const x1 = a.x + BUBBLE / 2, y1 = a.y + BUBBLE / 2;
+    if (a.top !== b.top) {
+      // on to the next level's band: out past the end of this one, down into the gap, back along
+      // it, and down into the bubble from above, like the eye going to the next line of music
+      const xr = a.right + BUBBLE + 40, gy = b.top - GAP / 2, xb = b.x + BUBBLE / 2, r = 30;
+      return `M${x1},${y1} H${xr - r} Q${xr},${y1} ${xr},${y1 + r} V${gy - r} Q${xr},${gy} ${xr - r},${gy}` +
+             ` H${xb + r} Q${xb},${gy} ${xb},${gy + r} V${b.y + 10}`;
+    }
+    const x2 = b.x + 10, y2 = b.y + BUBBLE / 2, xm = (x1 + x2) / 2;
     return `M${x1},${y1} C${xm},${y1} ${xm},${y2} ${x2},${y2}`;
   }
 
@@ -199,7 +223,7 @@
 
 <div class="screen">
   <Status title={test ? "Journey render test" : "Journey"}>
-    {#if content}<span class="muted">{content.map.maps.map((m) => m.level).join(", ")}</span>{/if}
+    {#if content}<span class="muted">{chapters.map((c) => c.level).join(", ")}</span>{/if}
     {#if test}<span>{placed.length} bubbles{frame ? ` · ${frame}` : " · scrolling…"}</span>{/if}
   </Status>
 
@@ -211,7 +235,7 @@
       <p class="muted note">Parent mode: every bubble opens.</p>
     {/if}
     <div class="map" style:width="{width}px" style:height="{height}px">
-      {#each chapters as c (c.level)}<div class="chapter" style:left="{c.left}px">{c.level}</div>{/each}
+      {#each chapters as c (c.level)}<div class="chapter" style:top="{c.top + 20}px">{c.level}</div>{/each}
       <svg class="paths" width={width} height={height} aria-hidden="true">
         {#each links as l, i (i)}
           <path d={curve(l.from, l.to)} class:done={isPassed(progress.get(l.from.skill.id))} />
@@ -220,7 +244,7 @@
       {#each placed as p (p.skill.id)}
         {@const pr = progress.get(p.skill.id)}
         {@const st = shown(pr)}
-        <div class="node" style:left="{p.x}px" style:top="{p.y}px">
+        <div class="node" data-level={p.skill.level} style:left="{p.x}px" style:top="{p.y}px">
           <button class="bubble {st}" onclick={() => { openId = p.skill.id; }} aria-label="{p.skill.name}: {statusText[st]}">
             <span>{icon[st]}</span>
           </button>
@@ -289,7 +313,7 @@
   .note { margin: 0 0 8px; }
   .map { position: relative; }
   .chapter {
-    position: absolute; left: 0; top: 40px; width: 110px; padding: 10px 0; text-align: center;
+    position: absolute; left: 0; width: 110px; padding: 10px 0; text-align: center;
     background: #eef3fd; border: 1px solid #cfdcf6; border-radius: 14px; font-weight: 800; color: var(--accent);
   }
   .paths { position: absolute; left: 0; top: 0; pointer-events: none; }

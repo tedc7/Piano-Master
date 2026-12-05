@@ -687,6 +687,15 @@ def main():
         check(page.locator(".map .unit", has_text="Unit 9").count() == nine, "journey: each bubble shows its unit")
         levels = page.locator(".map .chapter").all_inner_texts()
         check(levels == sorted({s["level"] for s in skillmap}), f"journey: each level's name before its first column ({levels})")
+        # each level a band of its own, below the one before and starting at the left (v0.59)
+        where = page.evaluate("[...document.querySelectorAll('.map .node')].map(n => [n.dataset.level, n.offsetLeft, n.offsetTop])")
+        bands = {}
+        for level, x, y in where:
+            bands.setdefault(level, []).append((x, y))
+        order = sorted(bands, key=lambda l: min(s["sequence"] for s in skillmap if s["level"] == l))
+        stacked = all(min(y for _, y in bands[b]) > max(y for _, y in bands[a]) for a, b in zip(order, order[1:]))
+        lefts = {l: min(x for x, _ in bands[l]) for l in order}
+        check(stacked and len(set(lefts.values())) == 1, f"journey: each level its own band, below the one before, from the left ({lefts})")
         page.screenshot(path=str(OUT / "nav-journey.png"))
         check(page.locator(".bulb").count() == 0, "journey: one bubble per skill, no separate lightbulb (v0.29)")
         page.locator(".bubble.locked").first.click()
