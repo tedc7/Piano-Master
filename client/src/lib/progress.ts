@@ -87,7 +87,10 @@ export interface Session {
   catchUp?: boolean;                   // planned while catching up: new skills wait, the songs get polished (v0.56)
 }
 
-export interface Day { date: string; guidedSec: number; freeSec: number; targetMinutes: number; streak: number; completed: boolean }
+/** The student's pace over the last 4 weeks (v0.60): skills passed per practice day, null until there's a trend. */
+export interface Pace { practiceDays: number; skillsPassed: number; perDay: number | null }
+export interface Day { date: string; guidedSec: number; freeSec: number; targetMinutes: number; streak: number; completed: boolean;
+  pace?: Pace }
 
 /** GET /api/students/{id}/state */
 export interface StudentState {
@@ -99,6 +102,7 @@ export interface StudentState {
   favorites: string[];
   rewards?: Rewards;                   // the star collection and new medals (M10)
   songs?: Record<string, SongState>;   // each song's progress (§8.12, v0.50)
+  levelDays?: Record<string, number>;  // each finished level's practice days (v0.60)
 }
 
 export const TRY_ANOTHER_WAY = 3;

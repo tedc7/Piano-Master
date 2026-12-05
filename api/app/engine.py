@@ -41,7 +41,22 @@ CATCH_UP_TRICKLE = 4                  # ...except one, every 4th catching-up ses
 # 8.5, 8.6
 SLOTS = {"review": 0.25, "new": 0.40, "practice": 0.20, "reward": 0.15}
 STUCK_PRACTICE = 0.30
-TARGET_START, TARGET_MIN, TARGET_MAX, TARGET_STEP = 15.0, 10.0, 30.0, 2.5
+TARGET_START, TARGET_MIN, TARGET_MAX, TARGET_STEP = 15.0, 10.0, 45.0, 2.5
+# the session's length (v0.61): each level's range (Level 0 10-20 minutes, Level 1 15-25, Level 2
+# 20-30, each level after 5 more, to 35-45), and the student's own pattern within it
+BAND_FIRST, BAND_WIDTH, BAND_PER_LEVEL = 10.0, 10.0, 5.0
+JUDGE_DAYS = 3                        # practice days in a week before it says anything about the length
+FINISHED_SHARE = 0.8                  # ...most sessions finished, for a longer one
+STOPPED_SHARE = 0.4                   # ...this share stopped before the end, for a shorter one
+TIRED_SHARE = 0.5                     # ...or this share ending on two tries under the pass standard
+MORE_PLAY_SEC = 180                   # played on 3 minutes or more after finishing: wanted more
+FULL_SHARE = 0.9                      # Today's Practice that took 90% of the length: the plan was full
+WELCOME_BACK_DAYS = 4                 # after this many days off, the first session back is shorter...
+WELCOME_BACK = 2 / 3                  # ...by a third; the length itself isn't changed
+LONG_BREAK_DAYS = 14                  # a break this long steps the length down once
+# a quick learner's extra skill (v0.61): when a skill passes easily and the session would end well short
+EASY_PASS_STARS = 4.0
+EXTRA_SPARE_SEC = 5 * 60
 FREE_DAY_SEC = 5 * 60                 # Free Play makes a practice day from 5 minutes (8.7)
 # item time estimates, seconds
 LESSON_SEC = 180
@@ -282,6 +297,7 @@ def record_attempt(con: sqlite3.Connection, content: Content, student_id: str, a
     `plan` is the content the child may be offered (their song rules, §10.1): the items that
     replace a skill passed mid-session come from it. The attempt itself counts on any song."""
     add_practice(con, student_id, a.day, a.duration_sec, a.context == "guided")
+    note_ending(con, student_id, a)
     effects: dict[str, Any] = {"passed": [], "mastered": [], "reviewed": [], "item": None}
     piece = content.pieces.get(a.piece_id)
     states = load_states(con, content, student_id)
@@ -358,7 +374,8 @@ def record_attempt(con: sqlite3.Connection, content: Content, student_id: str, a
         refresh(content, states, caps)
         save_states(con, student_id, states)
         if effects["passed"]:
-            continue_new_slot(con, plan or content, student_id, a.day, states, set(effects["passed"]), keep=a.item_id)
+            continue_new_slot(con, plan or content, student_id, a.day, states, set(effects["passed"]), keep=a.item_id,
+                              stars=a.accuracy_stars)
 
     if item is not None:
         effects["item"] = update_item(con, content, student_id, a, item, states)
@@ -528,39 +545,98 @@ def streak(con: sqlite3.Connection, student_id: str, today: date) -> int:
     return n
 
 
+def level_band(content: Content, states: dict[str, SkillState]) -> tuple[float, float]:
+    """The session's range for the level the student is learning (v0.61): the level of the first
+    skill in the map's order not passed yet (the last level once all are)."""
+    levels = list(dict.fromkeys(s.level for s in content.order))
+    here = next((s.level for s in content.order if not states[s.id].passed), levels[-1] if levels else "")
+    i = levels.index(here) if here in levels else 0
+    lo = min(BAND_FIRST + BAND_PER_LEVEL * i, TARGET_MAX - BAND_WIDTH)
+    return lo, lo + BAND_WIDTH
+
+
+def tired_days(con: sqlite3.Connection, student_id: str, since: date, until: date) -> set[str]:
+    """Days whose Today's Practice ended on two tries in a row under the pass standard: the student
+    was tiring, or the work was too hard by the end (v0.61)."""
+    out = set()
+    for x in con.execute("SELECT date, end_stars FROM practice_days WHERE student_id = ? AND date >= ? AND date <= ?",
+                         (student_id, iso(since), iso(until))):
+        xs = json.loads(x["end_stars"] or "[]")
+        if len(xs) >= 2 and all(v < PASS_STARS for v in xs[-2:]):
+            out.add(x["date"])
+    return out
+
+
+def note_ending(con: sqlite3.Connection, student_id: str, a: "AttemptInfo") -> None:
+    """Keep the day's last two Today's Practice tries' stars (`tired_days`)."""
+    if a.context != "guided" or a.mode != "play" or not a.completed:
+        return
+    con.execute("INSERT OR IGNORE INTO practice_days (student_id, date, target_minutes) VALUES (?, ?, ?)",
+                (student_id, iso(a.day), current_target(con, student_id)))
+    r = con.execute("SELECT end_stars FROM practice_days WHERE student_id = ? AND date = ?", (student_id, iso(a.day))).fetchone()
+    xs = (json.loads(r["end_stars"] or "[]") + [a.accuracy_stars])[-2:]
+    con.execute("UPDATE practice_days SET end_stars = ? WHERE student_id = ? AND date = ?", (json.dumps(xs), student_id, iso(a.day)))
+
+
+def days_off(con: sqlite3.Connection, student_id: str, today: date) -> int | None:
+    """Days without practice before today (None before the first practice day)."""
+    for x in con.execute("SELECT * FROM practice_days WHERE student_id = ? AND date < ? ORDER BY date DESC LIMIT 60",
+                         (student_id, iso(today))):
+        if practiced(x["guided_sec"], x["free_sec"]):
+            return (today - day(x["date"])).days - 1
+    return None
+
+
 def adjust_target(con: sqlite3.Connection, content: Content, student_id: str, today: date) -> float:
-    """Today's target length (8.6): down 2.5 minutes for every 3 days missed after a gap, up 2.5
-    after a strong week (and, since v0.47, the day's minutes reached on 80% of its practice days);
-    always between 10 and 30 minutes."""
+    """The student's session length (8.6, v0.61), from their own pattern, once a week, within their
+    level's range. Only practice days count: days off never shorten it, except a break of 2 weeks
+    or more, once. With 3 or more practice days in the week:
+    - shorter (2.5 minutes) when the student often stops before the end, or ends on two tries in a
+      row under the pass standard: tiring, or the work too hard;
+    - longer when they finish nearly every session and either play on afterwards (wanting more) or
+      have work waiting (catching up, a stuck skill) with their sessions full, Today's Practice
+      taking 90% of its time on most days; and towards a new level's range, 2.5 a week;
+    - the same otherwise. Never above the level's range; never below 10 minutes."""
     r = con.execute("SELECT target_minutes, target_checked, start_date FROM students WHERE id = ?", (student_id,)).fetchone()
     target = float(r["target_minutes"])
     checked = day(r["target_checked"]) or day(r["start_date"]) or today
-    rows = con.execute("SELECT * FROM practice_days WHERE student_id = ? AND date < ? ORDER BY date DESC LIMIT 60",
-                       (student_id, iso(today))).fetchall()
-    last = next((x for x in rows if practiced(x["guided_sec"], x["free_sec"])), None)
-    if last is not None:
-        missed = (today - day(last["date"])).days - 1
-        if missed >= 3:
-            # measured from the target on the last practice day, so a longer gap never counts twice
-            target = max(TARGET_MIN, float(last["target_minutes"]) - TARGET_STEP * (missed // 3))
-            checked = today
+    off = days_off(con, student_id, today)
+    if off is not None and off >= LONG_BREAK_DAYS and checked <= today - timedelta(days=off + 1):
+        target -= TARGET_STEP                 # once: the check moves past the break's last practice day
+        checked = today
+    states = load_states(con, content, student_id)
+    lo, hi = level_band(content, states)
     if (today - checked).days >= 7:
         since = today - timedelta(days=7)
-        week = [x for x in rows if day(x["date"]) >= since]
-        days_practiced = sum(1 for x in week if practiced(x["guided_sec"], x["free_sec"]))
-        sessions = con.execute("SELECT COUNT(*) FROM sessions WHERE student_id = ? AND date >= ? AND date < ?",
-                               (student_id, iso(since), iso(today))).fetchone()[0]
-        completed = sum(1 for x in week if x["session_completed"])
-        # the day's minutes reached (v0.47): a child who practises often but stops short holds the target
-        reached = sum(1 for x in week if practiced(x["guided_sec"], x["free_sec"])
-                      and x["guided_sec"] + x["free_sec"] >= x["target_minutes"] * 60)
-        mastered = con.execute("SELECT COUNT(*) FROM skill_states WHERE student_id = ? AND mastered_date >= ? AND mastered_date < ?",
-                               (student_id, iso(since), iso(today))).fetchone()[0]
-        if days_practiced >= 5 and sessions and completed / sessions >= 0.8 and mastered >= 1 \
-                and reached >= 0.8 * days_practiced:
-            target = min(TARGET_MAX, target + TARGET_STEP)
+        week = [x for x in con.execute("SELECT * FROM practice_days WHERE student_id = ? AND date >= ? AND date < ?",
+                                       (student_id, iso(since), iso(today)))
+                if practiced(x["guided_sec"], x["free_sec"])]
+        n = len(week)
+        if n >= JUDGE_DAYS:
+            finished = sum(1 for x in week if x["session_completed"])
+            more = sum(1 for x in week if x["session_completed"] and x["free_sec"] >= MORE_PLAY_SEC)
+            full = sum(1 for x in week if x["guided_sec"] >= FULL_SHARE * 60 * float(x["target_minutes"] or target))
+            tired = len(tired_days(con, student_id, since, today - timedelta(days=1)) & {x["date"] for x in week})
+            refresh(content, states)
+            # work waiting (catching up, a stuck skill) that the sessions, full, didn't leave time for
+            waiting = (len(behind(content, states, today)) >= CATCH_UP_AT or any(st.stuck for st in states.values())) \
+                and full >= n / 2
+            if n - finished >= STOPPED_SHARE * n or tired >= TIRED_SHARE * n:
+                target -= TARGET_STEP
+            elif finished >= FINISHED_SHARE * n and (more >= n / 2 or waiting or target < lo):
+                target += TARGET_STEP
         checked = today
+    target = max(TARGET_MIN, min(hi, target))
     con.execute("UPDATE students SET target_minutes = ?, target_checked = ? WHERE id = ?", (target, iso(checked), student_id))
+    return target
+
+
+def planned_minutes(con: sqlite3.Connection, student_id: str, today: date, target: float) -> float:
+    """Today's session length: the student's, or a third shorter on the first day back after 4 or
+    more days off, to ease back in (v0.61)."""
+    off = days_off(con, student_id, today)
+    if off is not None and WELCOME_BACK_DAYS <= off:
+        return max(TARGET_MIN, round(target * WELCOME_BACK / TARGET_STEP) * TARGET_STEP)
     return target
 
 
@@ -875,7 +951,7 @@ def get_session(con: sqlite3.Connection, content: Content, student_id: str, toda
     if s is not None:
         # new content took away a skill or piece the session names (a new skill map): plan again
         con.execute("DELETE FROM sessions WHERE student_id = ? AND date = ?", (student_id, iso(today)))
-    target = adjust_target(con, content, student_id, today)
+    target = planned_minutes(con, student_id, today, adjust_target(con, content, student_id, today))
     states = load_states(con, content, student_id)
     refresh(content, states, caps)
     save_states(con, student_id, states)
@@ -966,16 +1042,21 @@ def update_item(con: sqlite3.Connection, content: Content, student_id: str, a: A
 
 
 def continue_new_slot(con: sqlite3.Connection, content: Content, student_id: str, d: date,
-                      states: dict[str, SkillState], passed: set[str], keep: str | None = None) -> None:
+                      states: dict[str, SkillState], passed: set[str], keep: str | None = None,
+                      stars: float | None = None) -> None:
     """When a Current skill passes mid-session, the New slot continues with the next available
-    skill (8.1): its remaining New items (other than the one just played) are replaced."""
+    skill (8.1): its remaining New items (other than the one just played) are replaced, in no more
+    than their time. A quick learner clearly ready for more gets the next skill whole, its lesson
+    and its songs, in the session's spare time (v0.61, `extra_room`)."""
     s = load_session(con, student_id, d)
     if not s:
         return
     items = s["items"]
     stale = [i for i, it in enumerate(items) if not it["done"] and it["reason"] == "New" and it["skillId"] in passed
              and it["id"] != keep]
-    if not stale:
+    room = sum(items[i]["est"] for i in stale)
+    extra = extra_room(con, student_id, d, s, states, stars, room, keep)
+    if not stale and not extra:
         return
     queued = {it["skillId"] for it in items}
     p = Planner(content, states, d, s["targetMinutes"], played=hands_played(con, student_id),
@@ -990,16 +1071,40 @@ def continue_new_slot(con: sqlite3.Connection, content: Content, student_id: str
         if st.status == "current" or (st.status == "locked" and s2.has_lesson and not st.concept_done and lesson_open(s2, states)):
             p.add_new(s2)
             break
-    # no longer than what it replaces, so a quick learner's session still ends near its target
-    room, fresh = sum(items[i]["est"] for i in stale), []
+    # no longer than what it replaces, so the session still ends near its length; or, for a quick
+    # learner clearly ready for more, as long as the session's spare time
+    budget, fresh = max(room * 1.25, room + extra), []
     for it in p.items:
-        if it["est"] and fresh and sum(x["est"] for x in fresh) + it["est"] > room * 1.25:
+        if it["est"] and fresh and sum(x["est"] for x in fresh) + it["est"] > budget:
             break                             # (a "Song needed" note takes no time)
         fresh.append(it)
-    at = stale[0]
+    if not fresh:
+        return
+    if extra and sum(x["est"] for x in fresh) > room * 1.25:
+        for it in fresh:
+            it["extra"] = True                # one a day (`extra_room`)
+    at = stale[0] if stale else next((i for i, it in enumerate(items) if not it["done"] and it["reason"] not in ("Review", "New")),
+                                     len(items))
     rest = [it for i, it in enumerate(items) if i not in stale]
     rest[at:at] = fresh
     save_queue(con, student_id, s["date"], rest)
+
+
+def extra_room(con: sqlite3.Connection, student_id: str, d: date, s: dict, states: dict[str, SkillState],
+               stars: float | None, room: float, keep: str | None = None) -> float:
+    """The spare seconds a quick learner's next skill may take, whole, today (v0.61), or 0. Only when
+    it's clearly needed, so the work never piles up past what the student can do: the skill just
+    passed easily (4 stars or more); not catching up (8.1), nothing stuck and no skill at "Try it
+    another way"; no extra skill yet today; and the session would otherwise end 5 minutes or more
+    short of its length."""
+    if stars is None or stars < EASY_PASS_STARS or s.get("catchUp") or any(it.get("extra") for it in s["items"]):
+        return 0.0
+    if any(st.stuck or (st.status == "current" and st.attempts_without_pass >= TRY_ANOTHER_WAY) for st in states.values()):
+        return 0.0
+    r = con.execute("SELECT guided_sec FROM practice_days WHERE student_id = ? AND date = ?", (student_id, iso(d))).fetchone()
+    left = sum(it["est"] for it in s["items"] if not it["done"] and it["id"] != keep) - room    # (the one just played is done)
+    spare = s["targetMinutes"] * 60 - (r["guided_sec"] if r else 0) - left
+    return spare if spare >= EXTRA_SPARE_SEC else 0.0
 
 
 def skip_item(con: sqlite3.Connection, student_id: str, item_id: str, today: date) -> dict[str, Any] | None:
@@ -1051,9 +1156,51 @@ def runway(con: sqlite3.Connection, content: Content, student_id: str, states: d
             "waitingForSongs": waiting}
 
 
+PACE_DAYS = 28            # the window the student's pace is measured over (v0.60)
+PACE_MIN_DAYS = 5         # practice days in it before the Journey map shows an estimate
+
+
+def pace(con: sqlite3.Connection, student_id: str, today: date) -> dict:
+    """The student's current pace (v0.60): skills passed per practice day over the last 4 weeks,
+    for the Journey map's estimate of each level's practice days; `perDay` is None until there are
+    PACE_MIN_DAYS practice days and a skill passed in the window."""
+    since = today - timedelta(days=PACE_DAYS - 1)
+    rows = practice_days(con, student_id, since, today)
+    days = sum(1 for x in rows.values() if practiced(x["guided_sec"], x["free_sec"]))
+    passed = con.execute("SELECT COUNT(*) FROM skill_states WHERE student_id = ? AND passed_date >= ? AND passed_date <= ?",
+                         (student_id, iso(since), iso(today))).fetchone()[0]
+    per = passed / days if days >= PACE_MIN_DAYS and passed else None
+    return {"practiceDays": days, "skillsPassed": passed, "perDay": per}
+
+
+def level_days(con: sqlite3.Connection, content: Content, student_id: str, states: dict[str, SkillState]) -> dict[str, int]:
+    """Each finished level's practice days (v0.60), for the Journey map: from the student's first
+    day, or the day after the level before was finished, to the day its last skill passed. A skill
+    held for a capability has no pass of its own and doesn't count; a level with nothing passed of
+    its own isn't listed."""
+    out: dict[str, int] = {}
+    r = con.execute("SELECT start_date FROM students WHERE id = ?", (student_id,)).fetchone()
+    start = day(r["start_date"]) if r and r["start_date"] else None
+    levels = list(dict.fromkeys(s.level for s in content.order))
+    for lv in levels:
+        mine = [states[s.id] for s in content.order if s.level == lv]
+        if not mine or not all(st.passed for st in mine):
+            break                         # the levels come in order: none after an unfinished one is done
+        dates = [day(st.passed_date) for st in mine if st.passed_date and not st.capability_hold]
+        if not dates:
+            continue
+        end = max(dates)
+        first = start or min(dates)
+        rows = practice_days(con, student_id, first, end)
+        out[lv] = max(1, sum(1 for x in rows.values() if practiced(x["guided_sec"], x["free_sec"])))
+        start = end + timedelta(days=1)
+    return out
+
+
 def day_out(con: sqlite3.Connection, student_id: str, today: date, session: dict | None) -> dict:
     r = con.execute("SELECT * FROM practice_days WHERE student_id = ? AND date = ?", (student_id, iso(today))).fetchone()
     items = (session or {}).get("items", [])
     return {"date": iso(today), "guidedSec": r["guided_sec"] if r else 0, "freeSec": r["free_sec"] if r else 0,
             "targetMinutes": (session or {}).get("targetMinutes") or current_target(con, student_id),
-            "streak": streak(con, student_id, today), "completed": bool(items) and all(i["done"] for i in items)}
+            "streak": streak(con, student_id, today), "completed": bool(items) and all(i["done"] for i in items),
+            "pace": pace(con, student_id, today)}

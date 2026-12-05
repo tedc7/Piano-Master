@@ -211,3 +211,20 @@ def test_a_skill_passed_mid_session_is_replaced_only_with_allowed_songs(client, 
     assert not {"pb1", "pc1"} & {i["pieceId"] for i in items}
     needed = [i for i in items if i["kind"] == "needed"]
     assert needed and needed[0]["skillId"] == "t.b" and needed[0]["done"] and needed[0]["title"].startswith("Song needed")
+
+
+def test_the_v061_migration_starts_lowered_lengths_again_at_15(tmp_path):
+    """v0.61: a student the old rule took down to 10 minutes starts again at 15; a longer one is kept."""
+    from app import db
+    path = str(tmp_path / "m.db")
+    db.migrate(path)
+    con = db.connect(path)
+    for sid, t in (("a", 10.0), ("b", 20.0)):
+        con.execute("INSERT INTO students (id, name, avatar, start_date, created_at, target_minutes) VALUES (?, ?, 'x', '2026-11-01', '2026-11-01', ?)",
+                    (sid, sid, t))
+    con.execute("PRAGMA user_version = 21")
+    con.commit()
+    con.close()
+    db.migrate(path)
+    con = db.connect(path)
+    assert dict(con.execute("SELECT id, target_minutes FROM students").fetchall()) == {"a": 15.0, "b": 20.0}

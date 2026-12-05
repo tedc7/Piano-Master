@@ -75,6 +75,8 @@ class AppState {
   rewards = $state<Rewards | null>(null);
   /** Each song's progress (§8.12): its stage and next step, by piece id. */
   songs = $state<Record<string, SongState>>({});
+  /** Each finished level's practice days, by level (v0.60, the Journey map). */
+  levelDays = $state<Record<string, number>>({});
   celebrations = $state<Celebration[]>([]);
   stateStatus = $state<"none" | "loading" | "ok" | "offline">("none");
   stateError = $state("");
@@ -285,6 +287,7 @@ class AppState {
     this.favorites = this.parentMode ? read<string[]>(FAV_KEY, []) : [];
     this.rewards = null;
     this.songs = {};
+    this.levelDays = {};
     this.celebrations = [];
     this.stateStatus = "none";
     this.stateError = "";
@@ -297,6 +300,7 @@ class AppState {
     this.favorites = st.favorites;
     this.rewards = st.rewards ?? null;
     this.songs = st.songs ?? {};
+    this.levelDays = st.levelDays ?? {};
     this.stateStatus = fresh ? "ok" : "offline";
     if (fresh) this.cache();
   }
@@ -311,6 +315,7 @@ class AppState {
       favorites: [...this.favorites],
       rewards: this.rewards ? ($state.snapshot(this.rewards) as Rewards) : undefined,
       songs: $state.snapshot(this.songs) as Record<string, SongState>,
+      levelDays: { ...this.levelDays },
     };
     write(STATE_KEY, all);
   }

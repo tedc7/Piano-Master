@@ -372,34 +372,82 @@ def test_practice_days_streak_and_target_length(con, content):
     assert engine.streak(con, "s1", D0 + timedelta(days=5)) == 5
     assert engine.streak(con, "s1", D0 + timedelta(days=6)) == 5          # one day off is forgiven (v0.57)
     assert engine.streak(con, "s1", D0 + timedelta(days=7)) == 0          # two in a row are not
-    # 7 days missed after the last practice day: 2 steps down (2.5 each)
+    # days off never shorten the session (v0.61): 7 missed, the length holds, and the first day
+    # back is a third shorter, to ease back in
     t = engine.adjust_target(con, content, "s1", D0 + timedelta(days=12))
-    assert t == 10.0
-    con.execute("UPDATE students SET target_minutes = 20")
-    t = engine.adjust_target(con, content, "s1", D0 + timedelta(days=12))
-    assert t == 10.0                                                      # measured from the last practice day, not twice
+    assert t == 15.0 and engine.planned_minutes(con, "s1", D0 + timedelta(days=12), t) == 10.0
+    assert engine.planned_minutes(con, "s1", D0 + timedelta(days=7), t) == 15.0      # 2 days off: as usual
 
 
-def test_a_strong_week_steps_the_target_up(con, content):
-    master(con, content)                                                 # mastered on D0 + 1
-    for k in range(7):
-        d = D0 + timedelta(days=k)
+def week(con, content, days, finished=True, free=0, guided=600, start=D0):
+    """`days` practice days from `start`, each with a session (finished or not) and `free` seconds after it."""
+    for k in days:
+        d = start + timedelta(days=k)
         engine.get_session(con, content, "s1", d)
-        engine.add_practice(con, "s1", d, 900, True)
-        con.execute("UPDATE practice_days SET session_completed = 1 WHERE student_id = 's1' AND date = ?", (d.isoformat(),))
+        engine.add_practice(con, "s1", d, guided, True)
+        if free:
+            engine.add_practice(con, "s1", d, free, False)
+        con.execute("UPDATE practice_days SET session_completed = ? WHERE student_id = 's1' AND date = ?",
+                    (int(finished), d.isoformat()))
+
+
+def test_a_student_who_finishes_and_plays_on_gets_a_longer_session(con, content):
+    week(con, content, range(4), free=240)                               # 4 days, each finished, 4 minutes more
     assert engine.adjust_target(con, content, "s1", D0 + timedelta(days=7)) == 17.5
     assert engine.adjust_target(con, content, "s1", D0 + timedelta(days=8)) == 17.5   # once a week
 
 
-def test_a_week_short_of_its_minutes_holds_the_target(con, content):
-    # every session completed and a skill mastered, but 10 of the 15 minutes each day (v0.47)
-    master(con, content)
-    for k in range(7):
-        d = D0 + timedelta(days=k)
-        engine.get_session(con, content, "s1", d)
-        engine.add_practice(con, "s1", d, 600, True)
-        con.execute("UPDATE practice_days SET session_completed = 1 WHERE student_id = 's1' AND date = ?", (d.isoformat(),))
+def test_finishing_without_wanting_more_holds_the_length(con, content):
+    week(con, content, range(6))                                         # finished, but stopped there
     assert engine.adjust_target(con, content, "s1", D0 + timedelta(days=7)) == 15.0
+
+
+def test_too_few_practice_days_say_nothing_about_the_length(con, content):
+    week(con, content, (0, 3), free=240)
+    assert engine.adjust_target(con, content, "s1", D0 + timedelta(days=7)) == 15.0
+
+
+def test_stopping_before_the_end_shortens_the_session(con, content):
+    week(con, content, range(5), finished=False)
+    assert engine.adjust_target(con, content, "s1", D0 + timedelta(days=7)) == 12.5
+
+
+def test_ending_on_tries_under_the_pass_standard_shortens_the_session(con, content):
+    learn(con, content, "t.a", D0)
+    for k in range(4):
+        d = D0 + timedelta(days=k)
+        week(con, content, [k], free=240)
+        play(con, content, "pa1", d, stars=4, acc=0.9)
+        play(con, content, "pa1", d, stars=2, acc=0.6)                    # a session that ends on two weak tries
+        play(con, content, "pa2", d, stars=2.5, acc=0.65)
+    assert engine.tired_days(con, "s1", D0, D0 + timedelta(days=6)) == {(D0 + timedelta(days=k)).isoformat() for k in range(4)}
+    assert engine.adjust_target(con, content, "s1", D0 + timedelta(days=7)) == 12.5
+
+
+def test_the_length_stays_in_the_levels_range(con, content):
+    con.execute("UPDATE students SET target_minutes = 20")
+    week(con, content, range(5), free=240)
+    assert engine.adjust_target(con, content, "s1", D0 + timedelta(days=7)) == 20.0   # Level 0's range is 10-20
+    skills = [{**s, "level": "L0" if s["id"] == "t.a" else "L1"} for s in SKILLS]
+    two = Content.from_json({"skills": skills}, {"contentVersion": "t", "pieces": PIECES})
+    assert engine.level_band(two, states(con, two)) == (10.0, 20.0)
+    master(con, two)                                                      # t.a passed: learning the second level
+    assert engine.level_band(two, states(con, two)) == (15.0, 25.0)
+
+
+def test_a_new_levels_range_is_reached_a_step_a_week(con):
+    skills = [{**s, "level": "L0" if s["id"] == "t.a" else "L2"} for s in SKILLS]
+    c = Content.from_json({"skills": skills}, {"contentVersion": "t", "pieces": PIECES})
+    master(con, c)                                                        # now in a level whose range is 15-25
+    con.execute("UPDATE students SET target_minutes = 10")
+    week(con, c, range(6))                                                # finished; no more play needed to rise to the range
+    assert engine.adjust_target(con, c, "s1", D0 + timedelta(days=7)) == 12.5
+
+
+def test_a_long_break_shortens_the_session_once(con, content):
+    week(con, content, range(3))
+    t = engine.adjust_target(con, content, "s1", D0 + timedelta(days=20))  # 17 days off
+    assert t == 12.5 and engine.adjust_target(con, content, "s1", D0 + timedelta(days=20)) == 12.5
 
 
 def test_a_song_the_session_may_ask_for_is_open_in_the_library(con, content):
@@ -523,3 +571,70 @@ def test_a_skill_can_need_a_later_scorers_stars_to_pass(con):
     c2 = Content.from_json({"skills": skills2}, {"contentVersion": "t", "pieces": PIECES})
     mic = AttemptInfo(piece_id="pb1", day=D0, accuracy=0.95, accuracy_stars=4, timing_stars=4, skill_id="t.b")
     assert engine.record_attempt(con, c2, "s1", mic)["passed"] == ["t.b"]
+
+
+def test_the_pace_is_skills_passed_per_practice_day_in_four_weeks(con, content):
+    """v0.60: the Journey map's estimate of each level's practice days comes from this."""
+    master(con, content)                                                  # t.a passed on D0
+    for k in range(4):
+        engine.add_practice(con, "s1", D0 + timedelta(days=k), 600, True)
+    p = engine.pace(con, "s1", D0 + timedelta(days=3))
+    assert p == {"practiceDays": 4, "skillsPassed": 1, "perDay": None}   # too few days for a trend yet
+    for k in (4, 6, 8, 10):
+        engine.add_practice(con, "s1", D0 + timedelta(days=k), 600, True)
+    assert engine.pace(con, "s1", D0 + timedelta(days=10))["perDay"] == 1 / 8
+    # four weeks on, the pass on D0 is out of the window
+    assert engine.pace(con, "s1", D0 + timedelta(days=28))["skillsPassed"] == 0
+    assert engine.pace(con, "s1", D0 + timedelta(days=28))["perDay"] is None
+
+
+def test_a_finished_level_counts_its_practice_days(con):
+    """v0.60: the Journey map shows how many practice days a finished level took."""
+    skills = [{**s, "level": "L0" if s["id"] in ("t.a", "t.b") else "L1"} for s in SKILLS]
+    c = Content.from_json({"skills": skills}, {"contentVersion": "t", "pieces": PIECES})
+    for k in (0, 1, 3, 4):
+        engine.add_practice(con, "s1", D0 + timedelta(days=k), 600, True)
+    learn(con, c, "t.a", D0)
+    play(con, c, "pa1", D0, stars=4, acc=0.9)
+    assert engine.level_days(con, c, "s1", states(con, c)) == {}          # L0 not finished yet
+    learn(con, c, "t.b", D0 + timedelta(days=3))
+    play(con, c, "pb1", D0 + timedelta(days=3), stars=4, acc=0.9)
+    st = states(con, c)
+    assert st["t.b"].passed and engine.level_days(con, c, "s1", st) == {"L0": 3}   # days 0, 1 and 3
+
+
+def first_new_song(con, content, d=D0):
+    """The first New song of the day, its skill's lesson done from the session, as the app does."""
+    s = engine.get_session(con, content, "s1", d)
+    song = next(i for i in s["items"] if i["reason"] == "New" and i["kind"] == "piece")
+    lesson = next(i for i in s["items"] if i["kind"] == "lesson" and i["skillId"] == song["skillId"])
+    engine.lesson_done(con, content, "s1", song["skillId"], d, lesson["id"], engine.LESSON_SEC)
+    return song
+
+
+def test_a_quick_learner_clearly_ready_gets_the_next_skill_whole(con, content):
+    """v0.61: a skill passed easily, with the session running well short, brings the next skill's
+    lesson and its song, once a day."""
+    it = first_new_song(con, content)
+    play(con, content, it["pieceId"], D0, stars=4.5, acc=0.95, item=it, skill=it["skillId"])
+    extra = [i for i in engine.load_session(con, "s1", D0)["items"] if i.get("extra")]
+    assert [i["kind"] for i in extra] == ["lesson", "piece"] and extra[0]["skillId"] == extra[1]["skillId"] != it["skillId"]
+    # the extra skill passed easily too: no second extra skill today
+    engine.lesson_done(con, content, "s1", extra[0]["skillId"], D0, extra[0]["id"], engine.LESSON_SEC)
+    play(con, content, extra[1]["pieceId"], D0, stars=4.5, acc=0.95, item=extra[1], skill=extra[1]["skillId"])
+    after = engine.load_session(con, "s1", D0)["items"]
+    assert sum(1 for i in after if i.get("extra")) == 2 and all(i["done"] for i in after if i.get("extra"))
+
+
+def test_no_extra_skill_unless_it_is_clearly_needed(con, content):
+    it = first_new_song(con, content)
+    play(con, content, it["pieceId"], D0, stars=3.5, acc=0.82, item=it, skill=it["skillId"])   # passed, not easily
+    assert states(con, content)[it["skillId"]].passed
+    assert not any(i.get("extra") for i in engine.load_session(con, "s1", D0)["items"])
+
+
+def test_no_extra_skill_when_the_session_is_already_full(con, content):
+    it = first_new_song(con, content)
+    engine.add_practice(con, "s1", D0, 10 * 60, True)                    # 13 of its 15 minutes gone already (with the lesson)
+    play(con, content, it["pieceId"], D0, stars=5, acc=0.97, item=it, skill=it["skillId"])
+    assert not any(i.get("extra") for i in engine.load_session(con, "s1", D0)["items"])

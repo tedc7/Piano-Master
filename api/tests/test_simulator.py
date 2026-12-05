@@ -174,3 +174,17 @@ def test_skills_that_wont_master_slow_the_map_but_never_stop_it(tmp_path, conten
     assert list(log.catch_up.values()).count(2) >= 5
     for n in range(14, DAYS - 7, 7):
         assert log.passed_count[n + 7] > log.passed_count[n], n
+
+
+def test_a_student_who_tires_keeps_short_sessions(tmp_path, content):
+    """v0.61: a learner who stops after 8 minutes and doesn't play on gets shorter sessions, not
+    longer, while a quick keen learner's grow to the top of the level's range."""
+    tires = run(tmp_path, content, Learner("tires", rate=0.15, start=0.52, stamina=8, keen=False, seed=5), days=42)
+    later = [t for n, t in tires.targets.items() if n >= 21]
+    assert max(later) <= 12.5 and min(later) >= engine.TARGET_MIN
+
+
+def test_a_quick_keen_learner_gets_longer_sessions_and_an_extra_skill_some_days(fast):
+    assert max(fast.targets.values()) >= 17.5
+    extra_days = sum(1 for items in fast.played.values() if any(i.get("extra") for i in items))
+    assert extra_days >= 1
