@@ -696,6 +696,10 @@ def main():
         stacked = all(min(y for _, y in bands[b]) > max(y for _, y in bands[a]) for a, b in zip(order, order[1:]))
         lefts = {l: min(x for x, _ in bands[l]) for l in order}
         check(stacked and len(set(lefts.values())) == 1, f"journey: each level its own band, below the one before, from the left ({lefts})")
+        # under each level's name, its skills to go until the student has a pace to estimate from (v0.60)
+        notes = page.locator(".map .chapter-note").all_inner_texts()
+        n0, n1 = (sum(1 for s in skillmap if s["level"] == l) for l in order[:2])
+        check(notes[:2] == [f"{n0 - 1} of {n0} skills to go", f"{n1} skills"], f"journey: each level says what's left, before there's a pace ({notes})")
         page.screenshot(path=str(OUT / "nav-journey.png"))
         check(page.locator(".bulb").count() == 0, "journey: one bubble per skill, no separate lightbulb (v0.29)")
         page.locator(".bubble.locked").first.click()

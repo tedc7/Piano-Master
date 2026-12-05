@@ -7,6 +7,7 @@ A summary of what the app does today, as of [architecture](architecture.md) **v0
 - A private, family-only piano tutor that runs in a browser on the home network. It needs the family's piano server, but never the internet.
 - It listens to the piano (over USB MIDI, or for now through the microphone), scores every note against the written music, and plans each child's daily practice.
 - It teaches from a skill map of one-idea skills: 47 at Level 0 and 37 at Level 1 (v0.58; Level 1 in the app since Dec 4, 2026, once the parent approved all 82 of its songs). Each skill has a spoken concept lesson and at least 2 practice songs written for it.
+- The Journey map stacks the levels, one band each (v0.59), and under each level's name says about how many practice days it takes at the child's own pace, or how many a finished level took (v0.60).
 - Children see only songs the parent has approved and allowed for them. Every song, its vocal and its backing reach the parent once, in a single review list.
 - The content pipeline runs on a separate dev box with Claude Code and a GPU: song import, sung vocals (YuE2), backings (FluidSynth) and the lesson voice (Kokoro).
 
@@ -119,7 +120,7 @@ Each item has an "Up next" card that gives its reason (Review, New, Tricky spot,
 - position shifts;
 - a tempo ceiling.
 
-**Session length** adapts between 10 and 30 minutes. It steps up after a consistent week and down after a gap. The minutes ring is the last step of the session, so practice is complete only once the ring is full (v0.47).
+**Session length** adapts to the student within their level's range (Level 0 10–20 minutes, Level 1 15–25, up to 35–45). Once a week it steps up for a student who finishes their sessions and plays on, or has work waiting with full sessions, and down for one who stops early or ends on weak tries. Days off never shorten it: the first session back after 4 days off is a third shorter, and only a 2-week break steps it down (v0.61). A quick learner who passes a skill easily, with time to spare, gets the next skill whole in the same session, once a day (v0.61). The minutes ring is the last step of the session, so practice is complete only once the ring is full (v0.47).
 
 **Streak:** one missed day in any 7 keeps the streak going (v0.57).
 

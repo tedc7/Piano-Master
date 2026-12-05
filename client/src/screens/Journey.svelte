@@ -175,8 +175,25 @@
       if (p.skill.level && !out.some((c) => c.level === p.skill.level)) out.push({ level: p.skill.level, top: p.top });
     }
     if (!out.length && content?.map.maps[0]) out.push({ level: content.map.maps[0].level, top: Y0 });
-    return out;
+    return out.map((c) => ({ ...c, note: levelNote(c.level) }));
   });
+  /** Under each level's name (v0.60): about how many practice days it takes at the student's pace,
+   *  skills passed per practice day over the last 4 weeks (the server's `pace`); a finished level,
+   *  how many it took. With no trend yet, in parent mode and in the render test: its skills. */
+  function levelNote(level: string): string {
+    const ks = (content?.map.skills ?? []).filter((k) => k.level === level);
+    const left = ks.filter((k) => !isPassed(progress.get(k.id))).length;
+    const started = left < ks.length;
+    if (!left && !test && !app.parentMode) {
+      const took = app.levelDays[level];
+      return took ? `Finished in ${took} practice ${took === 1 ? "day" : "days"} ✓` : "Finished! ✓";
+    }
+    const per = test || app.parentMode ? null : app.day?.pace?.perDay ?? null;
+    if (!per) return started ? `${left} of ${ks.length} skills to go` : `${ks.length} skills`;
+    const days = Math.max(1, Math.ceil(left / per));
+    const about = days < 20 ? days : Math.round(days / 5) * 5;      // no more exact than the pace is
+    return `About ${about} practice ${about === 1 ? "day" : "days"}${started ? " to go" : ""}`;
+  }
   const width = $derived(Math.max(...placed.map((p) => p.x), 0) + COL);
   const height = $derived(Math.max(...placed.map((p) => p.y), 0) + ROW);
   const links = $derived.by(() => {
@@ -235,7 +252,10 @@
       <p class="muted note">Parent mode: every bubble opens.</p>
     {/if}
     <div class="map" style:width="{width}px" style:height="{height}px">
-      {#each chapters as c (c.level)}<div class="chapter" style:top="{c.top + 20}px">{c.level}</div>{/each}
+      {#each chapters as c (c.level)}
+        <div class="chapter" style:top="{c.top + 20}px">{c.level}</div>
+        <div class="chapter-note" style:top="{c.top + 70}px">{c.note}</div>
+      {/each}
       <svg class="paths" width={width} height={height} aria-hidden="true">
         {#each links as l, i (i)}
           <path d={curve(l.from, l.to)} class:done={isPassed(progress.get(l.from.skill.id))} />
@@ -316,6 +336,8 @@
     position: absolute; left: 0; width: 110px; padding: 10px 0; text-align: center;
     background: #eef3fd; border: 1px solid #cfdcf6; border-radius: 14px; font-weight: 800; color: var(--accent);
   }
+  .chapter-note { position: absolute; left: 0; width: 110px; text-align: center; font-size: 13px; font-weight: 700;
+                  color: var(--muted); line-height: 1.25; }
   .paths { position: absolute; left: 0; top: 0; pointer-events: none; }
   .paths path { fill: none; stroke: #d9d6cc; stroke-width: 8; stroke-linecap: round; stroke-dasharray: 2 14; }
   .paths path.done { stroke: #9cc9ae; stroke-dasharray: none; }

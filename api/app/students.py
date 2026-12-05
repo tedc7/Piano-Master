@@ -269,7 +269,8 @@ def student_state(student_id: str, device_id: str | None = Query(None, pattern=U
                     "skills": engine.skills_out(c, states, t, session), "session": session,
                     "day": engine.day_out(con, student_id, t, session), "favorites": favorites(con, student_id),
                     "rewards": awards.summary(con, student_id, t),
-                    "songs": song_progress.summaries(con, student_id)}       # each song's stage (§8.12)
+                    "songs": song_progress.summaries(con, student_id),       # each song's stage (§8.12)
+                    "levelDays": engine.level_days(con, c, student_id, states)}  # finished levels (v0.60)
     finally:
         con.close()
 

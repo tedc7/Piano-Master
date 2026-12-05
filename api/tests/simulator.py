@@ -1,5 +1,11 @@
 """The practice simulator (arch §11.4): simulated students practise for weeks on a generated
-branching skill map, driving the real lesson engine day by day, while invariants are checked.
+branching skill map, or the real one (`real_map`, v0.60), driving the real lesson engine day by
+day, while invariants are checked.
+
+Run on its own, it estimates how many practice days each level takes on the real map (built by
+tools/build_content.py), doing only Today's Practice:
+
+    tools/.venv/bin/python api/tests/simulator.py [--days 400]
 
 A learner has an ability per skill that grows with each attempt. `rate` is how fast, `days` is
 which days they practise, and `hard` skills grow much more slowly and stay below the pass
@@ -12,8 +18,15 @@ import random
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 
-from app import db, engine
-from app.content import Content
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))      # the App API, when run on its own
+from app import db, engine  # noqa: E402
+from app.content import Content  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[2]
 
 TRACKS = ["reading", "technique", "rhythm"]
 STARS = [(0.96, 5), (0.92, 4.5), (0.86, 4), (0.80, 3.5), (0.74, 3), (0.66, 2.5), (0.58, 2), (0.50, 1.5)]
@@ -56,6 +69,9 @@ class Learner:
     hard_attempts: int = 12
     ceiling: dict[str, float] = field(default_factory=dict)   # skill -> the most its ability reaches
     top: float = 1.0                                          # ...and every other skill's
+    stamina: float | None = None     # minutes of focus a day (v0.61): past it they stop, tired; past 80% of it
+                                     # their playing slips. None: no limit
+    keen: bool = True                # plays on after finishing the session (wants more), while not tired
     seed: int = 1
 
 
@@ -86,6 +102,7 @@ class Sim:
         self.ability: dict[str, float] = {}
         self.tries: dict[str, int] = {}
         self.log = Log()
+        self.tired = False
         self.con.execute("INSERT INTO students (id, name, avatar, start_date, created_at) VALUES (?, ?, 'x', ?, ?)",
                          ("s", learner.name, start.isoformat(), start.isoformat()))
 
@@ -100,7 +117,7 @@ class Sim:
             rate = self.l.rate * self.l.hard.get(sid, 1.0)
             if sid in self.l.hard and n < self.l.hard_attempts:
                 a = min(a, 0.70)                       # below the pass standard for a while
-            acc = max(0.2, min(1.0, a + self.rng.uniform(-0.07, 0.05)))
+            acc = max(0.2, min(1.0, a + self.rng.uniform(-0.07, 0.05) - (0.12 if self.tired else 0)))
             if preset != "100":
                 acc *= 0.9                             # the practice-aid factor of a slower preset
             self.ability[sid] = min(a + rate * (1 - a), self.l.ceiling.get(sid, self.l.top))
@@ -130,12 +147,14 @@ class Sim:
         if s["endOfContent"]:
             self.log.end_of_content.append(n)
         budget = s["targetMinutes"] * 60 * 1.2
+        limit = self.l.stamina * 60 if self.l.stamina else float("inf")
         used = 0.0
         done: list[dict] = []
         for _ in range(60):
             items = engine.load_session(self.con, "s", today)["items"]
             it = next((i for i in items if not i["done"]), None)
-            if it is None or used > budget:
+            self.tired = used > 0.8 * limit
+            if it is None or used > budget or used > limit:
                 break
             if it["kind"] == "lesson":
                 engine.lesson_done(self.con, self.c, "s", it["skillId"], today, it["id"], engine.LESSON_SEC)
@@ -154,11 +173,14 @@ class Sim:
                 used += 60
             done.append(it)
             self.check(today)
-        # the items done, the student plays on until the day's minutes are reached (the ring, v0.47)
+        # the items done, a keen student plays on until the day's minutes are reached (the ring, v0.47),
+        # while not tired (v0.61)
+        until = min(limit, s["targetMinutes"] * 60) if self.l.keen else 0
+        self.tired = False
         for _ in range(40):
             r = self.con.execute("SELECT guided_sec + free_sec FROM practice_days WHERE student_id = 's' AND date = ?",
                                  (today.isoformat(),)).fetchone()
-            if not r or r[0] >= s["targetMinutes"] * 60:
+            if not r or r[0] >= until:
                 break
             states = engine.load_states(self.con, self.c, "s")
             ready = [p for p in self.c.pieces.values() if engine.library_ready(p, states)]
@@ -185,3 +207,56 @@ class Sim:
                 if st.stuck:
                     self.log.stuck_days.setdefault(sid, []).append(n)
         return self.log
+
+
+def real_map(root: Path = ROOT) -> Content:
+    """The real skill map and every built song (`tools/build_content.py`'s output), as the App API
+    sees them once the songs are in its library (v0.60: the generated map's three side-by-side
+    branches gave estimates far faster than the family's real pace)."""
+    skillmap = json.loads((root / "client" / "public" / "content" / "skillmap.json").read_text())
+    index = json.loads((root / "build" / "songs" / "index.json").read_text())
+    return Content.from_json(skillmap, {"contentVersion": skillmap.get("contentVersion", "real"), "pieces": index["pieces"]})
+
+
+LEARNERS = {
+    "quick, every day": dict(rate=0.2, start=0.55),
+    "steady, 4 days a week": dict(rate=0.15, start=0.52, seed=3, week=4),
+    "slow, every day": dict(rate=0.06, start=0.45, seed=2),
+}
+
+
+def estimate(days: int = 400) -> None:
+    """Practice days until each level is passed, for each kind of learner, on the real map."""
+    import tempfile
+    c = real_map()
+    levels = list(dict.fromkeys(s.level for s in c.order))
+    print(f"the real map: {len(c.order)} skills, " + ", ".join(f"{lv} {sum(1 for s in c.order if s.level == lv)}" for lv in levels))
+    for name, kw in LEARNERS.items():
+        kw = dict(kw)
+        week = kw.pop("week", 7)
+        rng = random.Random(7)
+        practice = None if week == 7 else {d for d in range(days) if rng.random() < week / 7}
+        with tempfile.TemporaryDirectory() as tmp:
+            log = Sim(str(Path(tmp) / "sim.db"), c, Learner(name, days=practice, **kw)).run(days)
+        passed: dict[str, int] = {}
+        for n, sid, _ in log.passes:
+            passed.setdefault(sid, n)
+        count = lambda n: n + 1 if practice is None else sum(1 for d in practice if d <= n)
+        out, prev = [], 0
+        for lv in levels:
+            ids = [s.id for s in c.order if s.level == lv and not s.capabilities]
+            if all(i in passed for i in ids):
+                end = count(max(passed[i] for i in ids))
+                out.append(f"{lv} {end - prev} practice days")
+                prev = end
+            else:
+                out.append(f"{lv} not finished in {days} days")
+        print(f"{name}: " + "; ".join(out) + f" (all: {prev} practice days, targets {log.targets.get(0)}-{max(log.targets.values())} min)",
+              flush=True)
+
+
+if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser(description="estimate practice days per level on the real skill map")
+    ap.add_argument("--days", type=int, default=400)
+    estimate(ap.parse_args().days)
