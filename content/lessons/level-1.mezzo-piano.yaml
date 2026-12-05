@@ -1,0 +1,56 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.mezzo-piano, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.mezzo-piano
+title: 'Medium soft: mezzo piano'
+cards:
+- kind: explain
+  text: 'mp stands for mezzo piano: medium soft. It''s a little louder than piano, p, and a little softer than mezzo
+    forte, mf.'
+  say: 'M P stands for mezzo piano: medium soft. It''s a little louder than piano, and a little softer than mezzo
+    forte.'
+- kind: hear
+  text: Here it is played piano, soft.
+  play: C4 E4 G4:2
+  tempo: 88
+  level: 0.3
+  contrast:
+    text: And here mezzo piano, medium soft.
+    play: C4 E4 G4:2
+    level: 0.45
+- kind: hear
+  text: Here it is mezzo forte, medium loud.
+  play: C4 E4 G4:2
+  tempo: 88
+  level: 0.7
+  contrast:
+    text: And mezzo piano again, a little softer.
+    play: C4 E4 G4:2
+    level: 0.45
+- kind: try
+  text: 'Play these mezzo piano: soft, but not too soft.'
+  notes: C4 E4 G4
+  fingers:
+  - 1
+  - 3
+  - 5
+  hand: R
+- kind: check
+  questions:
+  - text: mp means...
+    choices:
+    - Medium soft
+    - Medium loud
+    - Very loud
+    answer: Medium soft
+    say: M P means...
+  - text: Which is softer?
+    choices:
+    - mp
+    - mf
+    answer: mp
+  - text: 'From softest to loudest:'
+    choices:
+    - p, mp, mf, f
+    - mp, p, f, mf
+    answer: p, mp, mf, f

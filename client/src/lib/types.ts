@@ -17,7 +17,10 @@ export interface Note {
   isMelody?: boolean;
   tieToNext?: boolean;
   finger?: number;
+  fingerWritten?: boolean;     // the finger number was in the song's file, not generated (v0.58: Level 1 shows only these)
   fermata?: boolean;
+  staccato?: boolean;          // a staccato dot: the app's piano plays it short (v0.58)
+  accent?: boolean;            // an accent: the app's piano plays it louder (v0.58)
   tuplet?: [number, number];   // [actual, normal]: 3 in the time of 2 for a triplet
   velocity?: number;           // from the piece's dynamic marks: how hard the app's piano plays it
 }
@@ -56,6 +59,9 @@ export interface Notation {
   chordSymbols: { beat: number; symbol: string; derived?: boolean }[];
   graces?: Grace[];
   dynamics?: { beat: number; mark: string }[];    // dynamic marks (f, mf, p...) from a written beat
+  slurs?: { from: number; to: number }[];          // a slur from one note to another (indices into notes, v0.58)
+  pedal?: { start: number; end: number }[];        // the damper pedal down to up, in written beats (v0.58)
+  marks?: { beat: number; text: string }[];        // words of expression (rit., grow louder) from a written beat (v0.58)
   playbackOrder: { measure: number; verse: number; pass?: number }[];
   phrases: number[];   // phrase start beats on the playback timeline
   length: number;      // playback length in beats

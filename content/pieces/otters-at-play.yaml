@@ -1,0 +1,29 @@
+# Curriculum song (Level 1, level-1.broken-chord). Original music and words for this app.
+title: "Otters at Play"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/otters-at-play.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Otters at Play
+  M:3/4
+  L:1/4
+  Q:1/4=92
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] z3 | (!1!C E G) | z3 | G3 | (!5!G E C) | z3 | (!1!C E G) | !1!!3!!5![CEG]3 |]
+  w: rol-ling round, splash! down they dive, up they jump, high!
+  [V:LH] (!5!C, E, G,) | z3 | (C, E, G,) | z3 | z3 | (!1!G, E, C,) | z3 | C,3 |]
+  w: Ot-ters play, in the sea, deep, deep, down,

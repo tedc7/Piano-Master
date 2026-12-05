@@ -1,0 +1,40 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.three-cs, in our own words: one concept, one Explain.
+# Type: Notes. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.three-cs
+title: Three C's on the grand staff
+cards:
+- kind: explain
+  text: Bass C is in the second space of the bass staff, Middle C on its own line between the staffs, and Treble
+    C in the third space of the treble staff. Each C is an octave from the next.
+- kind: show
+  text: Bass C, Middle C, Treble C.
+  notes: C3 C4 C5
+  fingers:
+  - 5
+  - 1
+  - 1
+  hand: R
+- kind: hear
+  text: Three C's, each an octave higher.
+  play: C3:2 C4:2 C5:2
+  tempo: 84
+- kind: try
+  text: Play Middle C, then leap up an octave to Treble C.
+  notes: C4 C5
+  fingers:
+  - 1
+  - 1
+  hand: R
+- kind: check
+  questions:
+  - text: Find Bass C.
+    answer: C3
+  - text: Find Treble C.
+    answer: C5
+  - text: From one C to the next is...
+    choices:
+    - An octave
+    - A fifth
+    - A step
+    answer: An octave

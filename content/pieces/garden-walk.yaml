@@ -1,0 +1,25 @@
+# Curriculum song (Level 1, level-1.legato). Original music and words for this app.
+title: "Garden Walk"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: R
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/garden-walk.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+abc: |
+  X:1
+  T:Garden Walk
+  M:4/4
+  L:1/4
+  Q:1/4=84
+  K:C
+  (!1!C D E F | G2 E2) | (F E D E | C4) | (E F G E | F2 D2) | (E D C D | C4) |]
+  w: Walk-ing through the gar-den where the flow-ers grow. Lit-tle bees are hum-ming, smooth-ly on they go.

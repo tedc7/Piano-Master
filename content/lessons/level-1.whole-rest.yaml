@@ -1,0 +1,31 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.whole-rest, in our own words: one concept, one Explain.
+# Type: Rhythm. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.whole-rest
+title: The whole rest
+cards:
+- kind: explain
+  text: A whole rest hangs below the fourth line, like a hole dug in the ground. It means four beats of silence,
+    or a whole measure of silence in any time signature.
+- kind: hear
+  text: One measure of notes, then a whole measure of rest.
+  play: C4 D4 E4 F4 r:4 G4:4
+  tempo: 96
+- kind: check
+  questions:
+  - text: A whole rest in 4/4 gets how many beats?
+    choices:
+    - '2'
+    - '3'
+    - '4'
+    answer: '4'
+  - text: In 3/4, a whole rest means...
+    choices:
+    - A whole measure of silence
+    - Four beats, then one more
+    answer: A whole measure of silence
+  - text: The whole rest hangs...
+    choices:
+    - Under line 4
+    - On top of line 3
+    answer: Under line 4

@@ -60,6 +60,51 @@ media:
   melisma: hold              # keep the pitch YuE2 holds over a melisma (the default, bend, sings the written notes)
 ```
 
+**A woman's or a man's voice (v0.58).** Name it in `vocal_style`, and for a woman's voice also
+write the line an octave up, since YuE2 sings an octave below the ABC it's given; without the
+octave a woman's style is still sung by a man. **But not for a tune already high in the treble**
+(around A4 and up): YuE2 can't follow a line written that high, and sung as written it's a
+woman's voice anyway:
+
+```yaml
+media:                       # a woman's voice
+  vocal_style: warm female vocal, a young woman singing with very clear words
+  vocal_octave: 1
+media:                       # a man's voice
+  vocal_style: bright friendly male solo voice with very clear words
+```
+
+**Two voices (v0.58):** where the tune passes between a low part in the bass clef and a high part
+in the treble, two bars or more each, a man can sing the low bars and a woman the high ones:
+
+```yaml
+media:
+  vocal_style: bright friendly male solo voice with very clear words      # the first voice
+  duet:
+    vocal_style: warm female vocal, a young woman singing with very clear words
+    vocal_octave: 1          # as for a woman's voice alone (not for a high part)
+    beats: [[0, 8], [16, 24]]   # the song beats the second voice sings
+```
+
+`make` renders takes of both voices (the second's numbered 101, 102…), joins the best pairs where the
+voices change, and judges the joined vocal; listen at each join.
+
+The **voice check** then runs on every take whose style names one (`tools/media/voice.py`, a
+classifier in the YuE2 engine's environment, model in `tools/.media/hf`): a take sung in the other
+voice fails. **Choose the voice by the notes sung** (the parent, Dec 3, 2026): a man's voice for a song whose
+tune lies low, in the bass clef or passing to the left hand below Middle C; a woman's for one that sits
+high in the treble (around A4 and up); either for the middle. Balance the batch with the middle songs,
+but the register comes first: an even split isn't required. A man's style is sung a few notes lower
+than other voices (G3–C5 written, so about G2–C4 heard): a man's tune lifted to sing near Middle C
+was classed as a woman's (Dec 4, 2026). A man's take that still fails the voice check: check the
+export's `changes` for an octave lift before rendering more takes.
+
+A word the singer says wrong (the parent hears a syllable off): spell it for the singer only, keeping
+its syllables, `media: {sing: {centipede: cen-ti-peed}}`; spaces keep syllables apart where hyphens
+would join them (`{E-I-E-I-O: ee eye ee eye oh}`). YuE2 reads whole words from the lyrics, with a
+word's syllables joined ("Chug-a" reads "Chuga", sung with a long u), so
+its pronunciation follows the spelling; the song's words, the screen and the checks keep the real one.
+
 For a hymn, type all four parts (`%%score (S A) (T B)`) and set `play: melody`: the backing then
 plays the real harmony.
 
@@ -94,6 +139,7 @@ takes the parent couldn't use, the score decides):
   another ("E and G" for "C and G": in a song that teaches the notes, that's wrong, not unclear);
 - melody: no run of 4+ notes sung on other pitches lasting 1.5 s or more (a shorter slip is a flag);
 - octave: no held note (0.8 s or more) sung in another octave from the rest of the take;
+- voice: a woman's or a man's voice, as the style asks (60% or more by the classifier);
 - tuning: within 10 cents of A440 (the FluidSynth backing is exact);
 - bleed: YuE2's backing left in the vocal under -25 dB (it would clash with a FluidSynth backing);
 - backing: every part within 20 ms of the beat after starting slow instruments early.

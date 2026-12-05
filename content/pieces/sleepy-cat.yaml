@@ -1,0 +1,24 @@
+# Curriculum song (Level 1, level-1.slur). Original music and words for this app.
+title: "Sleepy Cat"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: L
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/sleepy-cat.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Sleepy Cat
+  M:4/4
+  L:1/4
+  Q:1/4=88
+  K:C clef=bass
+  (!5!C, E, G, E, | F,2 D,2) | (E, D, E,2) | C,4 | (G, F, E, D, | E, F, G,2) | (F, E, D, E, | C,4) |]
+  w: Sleep-y cat curled on a chair, yawn-ing wide, purr-ing soft-ly, dream-ing sweet-ly all the day long.

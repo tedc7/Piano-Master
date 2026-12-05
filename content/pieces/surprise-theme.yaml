@@ -1,0 +1,33 @@
+# Curriculum song (Level 1, level-1.v7-chord). The theme of Joseph Haydn's Surprise Symphony, No. 94 (1791), second movement; public domain. Our own arrangement and our own words.
+# The opening of the theme, with a loud C chord where Haydn's surprise comes; the right hand reaches
+# down to B and G below Middle C.
+title: "The Surprise"
+composer: Joseph Haydn
+genre: classical
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/surprise-theme.yaml
+license:
+  composition: public-domain
+  edition: original (our own arrangement)
+  evidence: "Haydn (1732-1809), Symphony No. 94 (1791), Andante theme; public domain. The words are ours."
+tempoSource: "Andante, 110 eighth notes a minute in the 2/4 score (Wikipedia's quotation); with the eighths written as quarters, 104"
+phraseBars: 4
+dynamics: {1: p, '8:3': ff}
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:The Surprise
+  M:4/4
+  L:1/4
+  Q:1/4=104
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] "C"!1!C C E E | G G E2 | "G7"F F D D | B, B, G,2 | "C"C C E E | G G E2 | "G7"F F D D | "C"C2 !accent![CEG]2 |]
+  w: Tip-toe, tip-toe, qui-et now, ev-'ry-bod-y's sleep-ing still, soft-ly, soft-ly, not a sound, all is qui-et, then BOOM!
+  [V:LH] !5!!3!!1![C,E,G,]4 | [C,E,G,]4 | !2!!1![F,G,]4 | [F,G,]4 | [C,E,G,]4 | [C,E,G,]4 | [F,G,]4 | [C,E,G,]2 !accent![C,E,G,]2 |]

@@ -1,0 +1,40 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.half-steps, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.half-steps
+title: The half step
+cards:
+- kind: explain
+  text: From one key to the very next key, black or white, with no key between, is a half step. E to F and B to
+    C are half steps with no black key between them.
+- kind: show
+  text: 'E to F: a half step on two white keys.'
+  notes: E4 F4
+  fingers:
+  - 3
+  - 4
+  hand: R
+- kind: hear
+  text: 'Half steps: E to F, then B to C.'
+  play: E4 F4 E4 F4:2 B4 C5 B4 C5:2
+  tempo: 92
+- kind: try
+  text: 'Play E and F: the smallest step.'
+  notes: E4 F4 E4 F4
+  fingers:
+  - 3
+  - 4
+  - 3
+  - 4
+  hand: R
+- kind: check
+  questions:
+  - text: A half step goes to...
+    choices:
+    - The very next key
+    - Every other key
+    answer: The very next key
+  - text: Play the white key a half step up from E.
+    answer: F4
+  - text: Play the white key a half step up from B.
+    answer: C5

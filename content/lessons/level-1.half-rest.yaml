@@ -1,0 +1,30 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.half-rest, in our own words: one concept, one Explain.
+# Type: Rhythm. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.half-rest
+title: The half rest
+cards:
+- kind: explain
+  text: A half rest is two beats of silence. It looks like a little hat sitting on top of the third line of the
+    staff.
+- kind: hear
+  text: Play, play, then two beats of rest.
+  play: C4 E4 r:2 G4 E4 r:2
+  tempo: 96
+- kind: echo
+  text: Listen, then play it back. Leave the gap!
+  play: C4 E4 G4 C4
+  tempo: 80
+- kind: check
+  questions:
+  - text: A half rest gets how many beats?
+    choices:
+    - '1'
+    - '2'
+    - '4'
+    answer: '2'
+  - text: The half rest sits...
+    choices:
+    - On top of line 3
+    - Under line 4
+    answer: On top of line 3

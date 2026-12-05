@@ -1,0 +1,35 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.accent, in our own words: one concept, one Explain.
+# Type: Technique. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.accent
+title: The accent
+cards:
+- kind: explain
+  text: 'An accent is a sideways V above or below the note. It means: play that note louder than the notes around
+    it.'
+- kind: hear
+  text: An accent on each first beat.
+  play: G4 B4 B4 B4 G4 B4 B4 B4
+  tempo: 100
+  level: 0.6
+  contrast:
+    text: No accents.
+    play: G4 B4 B4 B4 G4 B4 B4 B4
+    level: 0.6
+- kind: try
+  text: Play these and make the first G louder than the rest.
+  notes: G4 A4 B4 A4
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 2
+  hand: R
+- kind: check
+  questions:
+  - text: An accent means...
+    choices:
+    - Play it louder
+    - Play it shorter
+    - Hold it longer
+    answer: Play it louder

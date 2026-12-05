@@ -599,3 +599,107 @@ come: the parent's listen, which tunes the `kids` style, the bleed threshold and
         aligner's, left as a reason for the parent to hear.
     - *For the ear:* the join at 59.3 s (a change in the voice), "Emmanuel" in the first line (Whisper:
       "the NUL") and in verse 2's refrain ("e'er man you will").
+
+## Level 1 (Dec 3, 2026, v0.58)
+
+The Level 1 map's 83 songs, rendered unit by unit from `content/pieces/` and submitted unit by
+unit. What came up:
+
+1. **Every Level 0 vocal was a man's voice.** The parent asked for about half women's voices at
+   Level 1. A style asking for "a bright friendly female solo voice" was still sung by a man: River
+   Walk's first takes sang the written E4 line at E3 (median 164 Hz), and a voice classifier scored
+   them 87% male. Other wordings ("warm female vocal, a young woman singing…", "female vocal,
+   bright soprano voice") were sung at the same low octave. YuE2 sings an octave below the ABC
+   it's given; with the line written an octave up (`vocal_octave: 1`), the "warm female vocal"
+   take scored 100% female, and so did a take whose style asked for a man. So the octave chooses
+   the voice more than the words do, and a woman's voice needs both. Fixed: every Level 1 song names
+   its voice, the women's with `vocal_octave: 1`.
+2. **No way to tell a woman's voice from a man's without listening.** Pitch trackers can't be
+   trusted on these voices (they read whole octaves wrong, as with Pattern Up, Pattern Down above) and LPC formants on sung notes
+   were inconclusive. Fixed: `tools/media/voice.py`, a wav2vec2 speaker-voice classifier
+   (`alefiury/wav2vec2-large-xlsr-53-gender-recognition-librispeech`, revision pinned in
+   `common.py`), run in the YuE2 engine's own environment, which already has transformers and the
+   GPU; about 10 s per take after the model's first download (1.2 GB, in `tools/.media/hf`). A take
+   whose style names a voice must score 60% for it. On the test takes: Level 0's vocals 100% male,
+   the octave-up women's takes 100% female.
+3. **Melodies to check before arranging.** The web-fetch couldn't find note-level sources for
+   Li'l Liza Jane, Skip to My Lou and the Largo theme (abcnotation.com returned 503). Li'l Liza Jane
+   and Skip to My Lou were left out rather than written from memory; the Largo theme and Yankee
+   Doodle were written from memory and are flagged in their files for the parent's listen.
+4. **Unit 1 restarted.** Before the songs went to the review list, their titles and themes were
+   checked against the reference's own pieces and changed where they came close; the songs already
+   rendered with the old words were rendered again.
+5. **The high songs sung by a woman all failed (0 of 17).** Written an octave up, their lines
+   reached D6 in YuE2's input; every take was a woman's voice, but 13 to 60% of the notes were on
+   pitch. A test on Joyful, Joyful (in G): written as is, a woman's style still sang in a woman's
+   voice (99.9%) with a take 100% on pitch; a man's voice did no better. So the octave goes up only
+   for a woman singing a middle or low tune. Every song that hadn't passed (50) was rendered again
+   with up to 8 takes.
+6. **Men's songs sung by a woman.** A few low songs asked for a man and were scored as a woman's
+   voice (Old MacDonald 83%, Low Drum 60%): the voice check now fails those takes, so another take
+   is chosen.
+7. **Words with no note (the parent's review, Dec 4, 2026).** Five Level 1 songs had one or two more
+   syllables under the staff than notes (Bouncing Ball's "park", Ping-Pong Match's "net", Climbing in
+   D's "home"). The ABC reader drops a syllable past the last note of its line without a word, so it
+   was never shown or sung, and the parent heard the ending wrong. Two live Level 0 songs have the same
+   fault: Count the Measures ("be-" without "-tween") and Lines and Spaces ("to" without "C"). Fixed:
+   the content build counts the syllables written against those reaching a note, and reports the
+   difference as a warning (an error would stop the build on the two live songs until the parent asks
+   for their fix). The five Level 1 songs were rewritten.
+8. **A take with many words off passed (Flower Waltz).** Whisper heard its words, so a take with 36%
+   of its words off the staff passed, its 0.6 s stretch at 5 s only flagged; the parent heard
+   "misaligned vocals at the beginning". Fixed: a stretch in the first 15 s fails a take, however
+   short, when over 25% of the words are off (`wordsOffEarly`). Flower Waltz was rendered again
+   without the take the parent heard.
+9. **Tunes from memory.** The parent heard London Bridge's Level 1 tune as "not quite right": it had
+   even quarter notes where the tune has a dotted "Lon-don", because Level 1 has no eighth notes. It
+   now has the real rhythm, checked against a published score, and left the Level 1 map: its eighth
+   notes are beyond the map until a level teaches them. Pop! Goes the Weasel had a bar wrong ("the
+   mon-key" on three even notes) and was too slow: it was checked against a published score and
+   doubled in speed. Joyful, Joyful in G had two notes where "Lord of love" needs three.
+10. **A man's tune lifted too high.** Four men's songs failed the voice check on every take, scored
+    41-60% male (Yankee Doodle, Old MacDonald, Low Drum, Bouncing Ball), while their pitch and words
+    were near perfect. Each was sung around Middle C (220-263 Hz); every man's take that passed was sung
+    at 135-195 Hz. The export moves each passage by octaves into one range for every voice, and two
+    notes just under it (Yankee Doodle's G3s) lifted the whole tune an octave. Fixed: a style asking
+    for a man is moved into G3-C5 written (about G2-C4 heard); the songs already passing are unchanged.
+    Bouncing Ball, sent back for its words, also became a duet: a woman for its high bars.
+11. **Songs with rests between sung notes.** A Hat on the Line (77% of words off) gives YuE2 the
+    right line with its half rests, but YuE2 sings on through rests. Such songs need more takes, or
+    the parent's ear on the best one.
+12. **A word said wrong.** The parent heard "centipede" end in "ped" (Tiny Steps) and "shining" come
+    out as mixed-up syllables (Big Moon). YuE2 reads whole words from the lyrics and times them by the
+    syllables, so its pronunciation follows the spelling. New: `media: {sing: {word: sung-spell-ing}}`
+    gives the singer its own spelling ("cen-ti-peed", "shy-ning"); the words shown and checked keep the
+    real one.
+13. **Songs sent flagged.** Six songs came close after 14-16 takes (under 25% of words off, pitch
+    right) and went to the parent flagged, with where to listen in the package notes: Old MacDonald,
+    Summer Storm, Starlight Waltz, Twin Trains, D Position Dance, A Hat on the Line.
+14. **Joined words read wrong.** The lyrics YuE2 reads join a word's syllables, so "Chug-a" became
+    "Chuga" (sung "choo-ga") and "E-I-E-I-O" became "EIEIO". The sung spelling handles both
+    ("chugg-a"; "ee eye ee eye oh", spaces keeping syllables apart). Flower Waltz failed 24 takes with
+    its first words drifting: "flow-ers" is often sung as one syllable. Its words became "Ro-ses,
+    dai-sies…". Choose words whose syllable count is never in doubt.
+15. **Words simplified after 16-24 failed takes.** Paper Boats ("to-ward", one syllable or two),
+    Open Fifths ("hum-ming un-der the tune"), Home and Away ("Dom-i-nant", heard as "Don't need an
+    end") and Wild Horses ("run, run-ning free") got plainer words. Shooting Star and Bells in the
+    Valley went to the parent flagged: one late last word, and a man's voice at a man's pitch that
+    the classifier gave 55%.
+16. **A take with no words placed stopped the run.** Jellyfish Ride's take 3 gave the word aligner
+    nothing to place, and the empty result crashed the word check, ending the render after three
+    takes. Its notes on pitch were empty too, which stopped the verdict and the take's printout. Fixed:
+    such a take counts every word as off and no note on pitch, fails, and the render goes on.
+
+17. **A syllable on the held half of a tie.** In Row Your Boat (with the C chord), "stream" is tied
+    from bar 7 into bar 8. An ABC `w:` line gives the tied-to note a syllable of its own unless `_`
+    holds the one before, so "mer-" landed on bar 8's held G: shown there, and dropped when the vocal
+    tools merged the tie, so every later word was sung a note early and the last held C became a D.
+    The parent heard it twice. Fixed with `stream,_`, and the content build now warns about a
+    syllable on a tied-to note (no other song had one).
+18. **A take passed with two words wrong.** Skipping Song's take 19 was heard as "skip the
+    cross-town, lose the lines" for "skip a-cross town, o-ver lines" and passed (7% of words off,
+    95% heard): the words check compares letters, and those are close. The parent sent it back.
+    Repeated words ("skip, skip, skip a-long, skip a-cross") made most of 24 takes add or drop a
+    "skip"; the one take with every word right (take 12) failed on pitch. The line the parent named
+    became "hop through the town" (four syllables, as before). Read the heard words of a passing
+    take, not only its scores.

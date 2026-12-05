@@ -1,0 +1,28 @@
+# Curriculum song (Level 1, level-1.flats). Original music and words for this app.
+title: "Slow Slug Blues"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/city-lights.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Slow Slug Blues
+  M:4/4
+  L:1/4
+  Q:1/4=100
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] !1!C D _E =E | G2 A2 | G _E D C | D4 | C D _E =E | G2 c2 | _B A G _E | C4 |]
+  w: Slow, slow, slim-y slugs go slid-ing down the road, look-ing for some sup-per, munch-ing on a leaf.
+  [V:LH] !5!C,4 | F,4 | C,4 | G,4 | C,4 | F,4 | G,4 | C,4 |]

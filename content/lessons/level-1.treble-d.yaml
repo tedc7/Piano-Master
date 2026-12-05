@@ -1,0 +1,42 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.treble-d, in our own words: one concept, one Explain.
+# Type: Notes. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.treble-d
+title: Treble D
+cards:
+- kind: explain
+  text: D sits on the fourth line of the treble staff, between Treble C in the space below and E in the space above.
+    Move the right thumb up to Treble C and play C, D, E with fingers 1, 2, 3.
+- kind: show
+  text: 'Treble C, D, E: space, line, space.'
+  notes: C5 D5 E5
+  fingers:
+  - 1
+  - 2
+  - 3
+  hand: R
+- kind: hear
+  text: Up C, D, E and back.
+  play: C5 D5 E5:2 D5 C5:2
+  tempo: 90
+- kind: try
+  text: Play C, D, E with fingers 1, 2, 3.
+  notes: C5 D5 E5
+  fingers:
+  - 1
+  - 2
+  - 3
+  hand: R
+- kind: echo
+  text: Listen, then play it back.
+  play: E5 D5 C5 D5 E5
+  tempo: 80
+- kind: check
+  questions:
+  - text: Find D, on the fourth line of the treble staff.
+    answer: D5
+  - text: Treble D is on a...
+    choices:
+    - Line
+    - Space
+    answer: Line

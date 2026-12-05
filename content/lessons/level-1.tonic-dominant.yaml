@@ -1,0 +1,51 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.tonic-dominant, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.tonic-dominant
+title: Tonic and dominant
+cards:
+- kind: explain
+  text: 'In a 5-finger scale, the first note is the tonic: the home note, which sounds at rest. The fifth note is
+    the dominant: it sounds ready to move. In C, they''re C and G. Most songs end on the tonic.'
+- kind: show
+  text: Tonic C and dominant G.
+  notes: C4 G4
+  fingers:
+  - 1
+  - 5
+  hand: R
+- kind: hear
+  text: 'Ending on the dominant: it sounds unfinished.'
+  play: E4 D4 C4 D4 E4 F4 G4:2
+  tempo: 96
+  contrast:
+    text: 'Ending on the tonic: home.'
+    play: E4 D4 C4 D4 E4 F4 E4 D4 C4:2
+- kind: try
+  text: Play the tonic, then the dominant, then the tonic.
+  notes: C4 G4 C4
+  fingers:
+  - 1
+  - 5
+  - 1
+  hand: R
+- kind: check
+  questions:
+  - text: In C, the tonic is...
+    choices:
+    - C
+    - G
+    - E
+    answer: C
+  - text: In C, the dominant is...
+    choices:
+    - C
+    - G
+    - F
+    answer: G
+  - text: Which ending sounds finished?
+    choices:
+    - The first
+    - The second
+    answer: The second
+    hear: E4 F4 G4:2 r:1 E4 D4 C4:2

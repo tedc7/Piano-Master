@@ -1,0 +1,31 @@
+# Curriculum song (Level 1, level-1.accent). Original music and words for this app.
+title: "Big Brown Bear"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/big-brown-bear.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+  duet: {beats: [[16, 32]], vocal_style: 'warm female vocal, a young woman singing with very
+    clear words'}
+abc: |
+  X:1
+  T:Big Brown Bear
+  M:4/4
+  L:1/4
+  Q:1/4=88
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] z4 | z4 | z4 | z4 | !5!!>!d c B A | !>!G2 B2 | !>!d B A B | G4 |]
+  w: Roar-ing, roar-ing, loud and shak-ing all the ground!
+  [V:LH] !5!!>!G,, z !>!B,, z | !>!D, z B,, z | G,, A,, B,, C, | !>!D,4 | z4 | z4 | z4 | !>!G,,4 |]
+  w: Stomp! Stomp! Thump! Thump! here he comes a-gain!

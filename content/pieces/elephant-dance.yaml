@@ -1,0 +1,28 @@
+# Curriculum song (Level 1, level-1.g-position). Original music and words for this app.
+title: "Elephant Dance"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/elephant-dance.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+abc: |
+  X:1
+  T:Elephant Dance
+  M:4/4
+  L:1/4
+  Q:1/4=96
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] !1!G G B B | d2 B2 | c c A A | B2 G2 | G A B c | d2 B2 | A B A A | G4 |]
+  w: El-e-phant is danc-ing, stomp-ing on the green ground. Swing-ing trunk and shak-ing, what a sil-ly sight!
+  [V:LH] !5!G,,4 | G,,4 | !1!D,4 | !5!G,,4 | G,,4 | G,,4 | !1!D,4 | !5!G,,4 |]

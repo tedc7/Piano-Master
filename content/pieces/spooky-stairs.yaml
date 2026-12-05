@@ -1,0 +1,24 @@
+# Curriculum song (Level 1, level-1.sharps). Original music and words for this app.
+title: "Swaying Trees"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: R
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/spooky-stairs.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Swaying Trees
+  M:4/4
+  L:1/4
+  Q:1/4=88
+  K:C
+  !1!E ^F G2 | ^F E D2 | C D E ^F | G4 | G ^F =F E | D2 E2 | ^F2 E D | E4 |]
+  w: Tall trees sway, to and fro, in the wind-y breeze. Swish-ing, sway-ing, tree-tops reach for the sky.

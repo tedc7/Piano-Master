@@ -1,0 +1,47 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.i-chord, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.i-chord
+title: The I chord
+cards:
+- kind: explain
+  text: 'Chords are named by numbers too, written in Roman numerals: I is one, V is five. The chord built on the
+    tonic, the first note of the scale, is the I chord. In C position, the C chord is the I chord.'
+  say: 'Chords are named by numbers too, written in Roman numerals: a capital I is one, and a V is five. The chord
+    built on the tonic, the first note of the scale, is the one chord. In C position, the C chord is the one chord.'
+- kind: show
+  text: 'The I chord in C: C, E, G.'
+  notes: '[C3,E3,G3]'
+  fingers:
+  - 5
+  hand: L
+  clef: bass
+  say: 'The one chord in C: C, E, G.'
+- kind: hear
+  text: A tune with the I chord under it.
+  play: '[C3,E3,G3,E4] G4 E4 [C3,E3,G3,C4]:2'
+  tempo: 88
+  say: A tune with the one chord under it.
+- kind: try
+  text: Play the I chord with your left hand.
+  notes: '[C3,E3,G3] [C3,E3,G3]'
+  fingers:
+  - 5
+  - 5
+  hand: L
+  clef: bass
+  say: Play the one chord with your left hand.
+- kind: check
+  questions:
+  - text: The I chord is built on the...
+    choices:
+    - Tonic
+    - Dominant
+    answer: Tonic
+    say: The one chord is built on the...
+  - text: In C, the I chord is...
+    choices:
+    - C, E, G
+    - G, B, D
+    answer: C, E, G
+    say: In C, the one chord is...

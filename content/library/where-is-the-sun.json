@@ -1,0 +1,725 @@
+{
+ "barNotes": {
+  "1": 3,
+  "2": 1,
+  "3": 3,
+  "4": 1,
+  "5": 3,
+  "6": 1,
+  "7": 3,
+  "8": 1
+ },
+ "beyondMap": [],
+ "composer": "Piano-Master",
+ "contentVersion": "lib-b39daa7e88",
+ "display": {
+  "fingers": null,
+  "letters": null
+ },
+ "featuredSkills": [
+  "level-1.whole-rest",
+  "level-1.fourths"
+ ],
+ "fingeringSource": "mixed",
+ "genre": "studies",
+ "hands": "RL",
+ "id": "where-is-the-sun",
+ "info": {
+  "checks": {
+   "bleedDb": -36.8,
+   "firstWordSung": true,
+   "flags": [
+    "words off the staff at is (2.7 s) .. sun? (4.1 s)",
+    "1 one-letter words (letter names, \"O\") the word check can't place: listen to them",
+    "two voices, joined from where-is-the-sun-s101 (words), then where-is-the-sun-s2 (words) from 6.1 s, then where-is-the-sun-s101 (words) from 10.2 s, then where-is-the-sun-s2 (words) from 14.3 s: listen at 6.0 s, 10.0 s, 14.3 s for the change of voice"
+   ],
+   "grid100": {
+    "median_ms": 16.4,
+    "p95_ms": 147.5,
+    "share_over_50ms": 0.226,
+    "windows": 31
+   },
+   "grid50": {
+    "median_ms": 41.0,
+    "p95_ms": 254.3,
+    "share_over_50ms": 0.419,
+    "windows": 31
+   },
+   "heard": "Where is the sun behind a cloud? Raindrops come down, splashing around",
+   "melodyStretches": [],
+   "notesOnPitch": 1.0,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": 3.0,
+   "voice": null,
+   "wordStretches": [
+    "is (2.7 s) .. sun? (4.1 s)"
+   ],
+   "wordsHeard": 1.0,
+   "wordsOff": 0.455,
+   "worstPhraseMs": 20.3
+  },
+  "engine": "YuE2 vocal",
+  "hands": "RL",
+  "level": "Level 1",
+  "license": {
+   "composition": "original",
+   "edition": "original"
+  },
+  "lyrics": "1. Where is the sun? Behind a cloud. Raindrops come down, splashing around.",
+  "notes": [
+   "Curriculum song (Level 1, level-1.whole-rest). Original music and words for this app."
+  ],
+  "source": {
+   "site": "Piano-Master",
+   "url": "https://github.com/tedc7/Piano-Master/blob/main/content/pieces/where-is-the-sun.yaml"
+  },
+  "sourceIds": []
+ },
+ "keyboardSize": 61,
+ "kind": "song",
+ "level": "Level 1",
+ "mapPoint": 690,
+ "media": {
+  "bpm": 88.0,
+  "check": {
+   "bleedDb": -36.8,
+   "firstWordSung": true,
+   "flags": [
+    "words off the staff at is (2.7 s) .. sun? (4.1 s)",
+    "1 one-letter words (letter names, \"O\") the word check can't place: listen to them",
+    "two voices, joined from where-is-the-sun-s101 (words), then where-is-the-sun-s2 (words) from 6.1 s, then where-is-the-sun-s101 (words) from 10.2 s, then where-is-the-sun-s2 (words) from 14.3 s: listen at 6.0 s, 10.0 s, 14.3 s for the change of voice"
+   ],
+   "grid100": {
+    "median_ms": 16.4,
+    "p95_ms": 147.5,
+    "share_over_50ms": 0.226,
+    "windows": 31
+   },
+   "grid50": {
+    "median_ms": 41.0,
+    "p95_ms": 254.3,
+    "share_over_50ms": 0.419,
+    "windows": 31
+   },
+   "heard": "Where is the sun behind a cloud? Raindrops come down, splashing around",
+   "melodyStretches": [],
+   "notesOnPitch": 1.0,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": 3.0,
+   "voice": null,
+   "wordStretches": [
+    "is (2.7 s) .. sun? (4.1 s)"
+   ],
+   "wordsHeard": 1.0,
+   "wordsOff": 0.455,
+   "worstPhraseMs": 20.3
+  },
+  "engine": "YuE2 vocal",
+  "padBeats": 3.0,
+  "presets": {
+   "100": {
+    "ratio": 1.0,
+    "vocals": {
+     "bytes": 418080,
+     "url": "/api/library/media/where-is-the-sun/vocals_100.mp3"
+    }
+   },
+   "50": {
+    "ratio": 0.5,
+    "vocals": {
+     "bytes": 835200,
+     "url": "/api/library/media/where-is-the-sun/vocals_50.mp3"
+    }
+   },
+   "75": {
+    "ratio": 0.75,
+    "vocals": {
+     "bytes": 557280,
+     "url": "/api/library/media/where-is-the-sun/vocals_75.mp3"
+    }
+   },
+   "90": {
+    "ratio": 0.9,
+    "vocals": {
+     "bytes": 464640,
+     "url": "/api/library/media/where-is-the-sun/vocals_90.mp3"
+    }
+   }
+  },
+  "take": "where-is-the-sun-s101 (words), then where-is-the-sun-s2 (words) from 6.1 s, then where-is-the-sun-s101 (words) from 10.2 s, then where-is-the-sun-s2 (words) from 14.3 s (joined)"
+ },
+ "notation": {
+  "chordSymbols": [],
+  "graces": [],
+  "header": {
+   "barLength": 3.0,
+   "keySig": 0,
+   "pickupBeats": 0.0,
+   "range": [
+    48,
+    72
+   ],
+   "staves": [
+    "treble",
+    "bass"
+   ],
+   "tempo": 88,
+   "timeSig": "3/4"
+  },
+  "length": 24.0,
+  "lyrics": [
+   {
+    "note": 0,
+    "syllabic": "single",
+    "text": "Where",
+    "verse": 1
+   },
+   {
+    "note": 1,
+    "syllabic": "single",
+    "text": "is",
+    "verse": 1
+   },
+   {
+    "note": 2,
+    "syllabic": "single",
+    "text": "the",
+    "verse": 1
+   },
+   {
+    "note": 3,
+    "syllabic": "single",
+    "text": "sun?",
+    "verse": 1
+   },
+   {
+    "note": 8,
+    "syllabic": "begin",
+    "text": "Rain",
+    "verse": 1
+   },
+   {
+    "note": 9,
+    "syllabic": "end",
+    "text": "drops",
+    "verse": 1
+   },
+   {
+    "note": 10,
+    "syllabic": "single",
+    "text": "come",
+    "verse": 1
+   },
+   {
+    "note": 11,
+    "syllabic": "single",
+    "text": "down,",
+    "verse": 1
+   },
+   {
+    "note": 4,
+    "syllabic": "begin",
+    "text": "Be",
+    "verse": 1
+   },
+   {
+    "note": 5,
+    "syllabic": "end",
+    "text": "hind",
+    "verse": 1
+   },
+   {
+    "note": 6,
+    "syllabic": "single",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 7,
+    "syllabic": "single",
+    "text": "cloud.",
+    "verse": 1
+   },
+   {
+    "note": 12,
+    "syllabic": "begin",
+    "text": "splash",
+    "verse": 1
+   },
+   {
+    "note": 13,
+    "syllabic": "end",
+    "text": "ing",
+    "verse": 1
+   },
+   {
+    "note": 14,
+    "syllabic": "begin",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 15,
+    "syllabic": "end",
+    "text": "round.",
+    "verse": 1
+   }
+  ],
+  "measures": [
+   {
+    "duration": 3.0,
+    "number": 1,
+    "start": 0.0
+   },
+   {
+    "duration": 3.0,
+    "number": 2,
+    "start": 3.0
+   },
+   {
+    "duration": 3.0,
+    "number": 3,
+    "start": 6.0
+   },
+   {
+    "duration": 3.0,
+    "number": 4,
+    "start": 9.0
+   },
+   {
+    "duration": 3.0,
+    "number": 5,
+    "start": 12.0
+   },
+   {
+    "duration": 3.0,
+    "number": 6,
+    "start": 15.0
+   },
+   {
+    "duration": 3.0,
+    "number": 7,
+    "start": 18.0
+   },
+   {
+    "duration": 3.0,
+    "number": 8,
+    "start": 21.0
+   }
+  ],
+  "notes": [
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 1.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 2.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 3.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "fingerWritten": true,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 6.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 52,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "E"
+    },
+    "staff": 1,
+    "start": 7.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 4,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 9.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 13.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 69,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "A"
+    },
+    "staff": 0,
+    "start": 14.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 72,
+    "spelled": {
+     "alter": 0,
+     "octave": 5,
+     "step": "C"
+    },
+    "staff": 0,
+    "start": 15.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 55,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "G"
+    },
+    "staff": 1,
+    "start": 18.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 52,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "E"
+    },
+    "staff": 1,
+    "start": 19.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 50,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "D"
+    },
+    "staff": 1,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 5,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 48,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 21.0,
+    "voice": 1
+   }
+  ],
+  "phrases": [
+   0.0,
+   6.0,
+   12.0,
+   18.0
+  ],
+  "playbackOrder": [
+   {
+    "measure": 0,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 1,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 2,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 3,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 4,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 5,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 6,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 7,
+    "pass": 1,
+    "verse": 1
+   }
+  ],
+  "units": "start and duration are in quarter notes, in the written score"
+ },
+ "requiredSkills": [
+  "prep-a.sitting",
+  "prep-a.hands-take-turns",
+  "prep-a.dotted-half",
+  "prep-a.treble-g",
+  "prep-a.d-e-f",
+  "prep-a.bass-b",
+  "prep-a.three-four",
+  "prep-a.bass-g",
+  "prep-a.skips",
+  "prep-a.bass-d",
+  "prep-a.bass-c",
+  "prep-a.bass-c-scale",
+  "level-1.treble-a-b",
+  "level-1.treble-spaces",
+  "level-1.fourths",
+  "level-1.whole-rest"
+ ],
+ "skillId": "level-1.whole-rest",
+ "skillMeasures": {
+  "level-1.fourths": [
+   7
+  ],
+  "level-1.treble-a-b": [
+   1,
+   5
+  ],
+  "level-1.treble-spaces": [
+   6
+  ],
+  "level-1.whole-rest": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.bass-b": [
+   4,
+   7,
+   8
+  ],
+  "prep-a.bass-c": [
+   3,
+   8
+  ],
+  "prep-a.bass-c-scale": [
+   3,
+   7
+  ],
+  "prep-a.bass-d": [
+   4,
+   7
+  ],
+  "prep-a.bass-g": [
+   3,
+   7
+  ],
+  "prep-a.d-e-f": [
+   1,
+   2,
+   5
+  ],
+  "prep-a.dotted-half": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "prep-a.hands-take-turns": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.sitting": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.skips": [
+   1,
+   3,
+   5,
+   6,
+   7
+  ],
+  "prep-a.three-four": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.treble-g": [
+   1,
+   2,
+   5
+  ]
+ },
+ "song": "where-is-the-sun",
+ "songTitle": "Where Is the Sun?",
+ "title": "Where Is the Sun?",
+ "version": null
+}

@@ -1,0 +1,51 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.legato, in our own words: one concept, one Explain.
+# Type: Technique. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.legato
+title: Legato
+cards:
+- kind: explain
+  text: Legato means smooth and connected. Hold each key down until the next one sounds, so the notes join together
+    with no gap between them.
+- kind: hear
+  text: 'Legato: each note joins the next.'
+  play: C4 D4 E4 F4 G4:2
+  tempo: 84
+  contrast:
+    text: 'Not legato: a little gap after each note.'
+    play: C4:0.6 r:0.4 D4:0.6 r:0.4 E4:0.6 r:0.4 F4:0.6 r:0.4 G4:2
+- kind: try
+  text: 'Play up the C position legato: hold each key until the next one sounds.'
+  notes: C4 D4 E4 F4 G4
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  hand: R
+- kind: try
+  text: Now the left hand, legato, from G down to C.
+  notes: G3 F3 E3 D3 C3
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  hand: L
+  clef: bass
+- kind: check
+  questions:
+  - text: What does legato mean?
+    choices:
+    - Smooth and connected
+    - Short and bouncy
+    - Loud
+    answer: Smooth and connected
+  - text: Which one is legato?
+    choices:
+    - The first
+    - The second
+    answer: The first
+    hear: C4 D4 E4 F4 r:1 C4:0.5 r:0.5 D4:0.5 r:0.5 E4:0.5 r:0.5 F4:0.5

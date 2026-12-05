@@ -1,0 +1,713 @@
+{
+ "barNotes": {
+  "1": 3,
+  "2": 1,
+  "3": 3,
+  "4": 1,
+  "5": 3,
+  "6": 2,
+  "7": 3,
+  "8": 1
+ },
+ "beyondMap": [],
+ "composer": "Piano-Master",
+ "contentVersion": "lib-d8b38b9ab2",
+ "display": {
+  "fingers": null,
+  "letters": null
+ },
+ "featuredSkills": [
+  "level-1.half-steps",
+  "prep-a.three-four"
+ ],
+ "fingeringSource": "mixed",
+ "genre": "studies",
+ "hands": "RL",
+ "id": "e-f-shuffle",
+ "info": {
+  "checks": {
+   "bleedDb": -41.1,
+   "firstWordSung": true,
+   "flags": [],
+   "grid100": {
+    "median_ms": 23.2,
+    "p95_ms": 110.8,
+    "share_over_50ms": 0.2,
+    "windows": 25
+   },
+   "grid50": {
+    "median_ms": 25.7,
+    "p95_ms": 277.1,
+    "share_over_50ms": 0.4,
+    "windows": 25
+   },
+   "heard": "Cold pink flamingo Swishy swishy Dancing on one leg Twirling around",
+   "melodyStretches": [],
+   "notesOnPitch": 0.941,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": 3.0,
+   "voice": {
+    "asked": "female",
+    "female": 0.999,
+    "male": 0.001
+   },
+   "wordStretches": [],
+   "wordsHeard": 0.981,
+   "wordsOff": 0.1,
+   "worstPhraseMs": 30.4
+  },
+  "engine": "YuE2 vocal",
+  "hands": "RL",
+  "level": "Level 1",
+  "license": {
+   "composition": "original",
+   "edition": "original"
+  },
+  "lyrics": "1. Pink flamingos, Swishy, swishy, dancing on one leg, twirling around.",
+  "notes": [
+   "Curriculum song (Level 1, level-1.half-steps). Original music and words for this app."
+  ],
+  "source": {
+   "site": "Piano-Master",
+   "url": "https://github.com/tedc7/Piano-Master/blob/main/content/pieces/e-f-shuffle.yaml"
+  },
+  "sourceIds": []
+ },
+ "keyboardSize": 61,
+ "kind": "song",
+ "level": "Level 1",
+ "mapPoint": 700,
+ "media": {
+  "bpm": 96.0,
+  "check": {
+   "bleedDb": -41.1,
+   "firstWordSung": true,
+   "flags": [],
+   "grid100": {
+    "median_ms": 23.2,
+    "p95_ms": 110.8,
+    "share_over_50ms": 0.2,
+    "windows": 25
+   },
+   "grid50": {
+    "median_ms": 25.7,
+    "p95_ms": 277.1,
+    "share_over_50ms": 0.4,
+    "windows": 25
+   },
+   "heard": "Cold pink flamingo Swishy swishy Dancing on one leg Twirling around",
+   "melodyStretches": [],
+   "notesOnPitch": 0.941,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": 3.0,
+   "voice": {
+    "asked": "female",
+    "female": 0.999,
+    "male": 0.001
+   },
+   "wordStretches": [],
+   "wordsHeard": 0.981,
+   "wordsOff": 0.1,
+   "worstPhraseMs": 30.4
+  },
+  "engine": "YuE2 vocal",
+  "padBeats": 3.0,
+  "presets": {
+   "100": {
+    "ratio": 1.0,
+    "vocals": {
+     "bytes": 388800,
+     "url": "/api/library/media/e-f-shuffle/vocals_100.mp3"
+    }
+   },
+   "50": {
+    "ratio": 0.5,
+    "vocals": {
+     "bytes": 776160,
+     "url": "/api/library/media/e-f-shuffle/vocals_50.mp3"
+    }
+   },
+   "75": {
+    "ratio": 0.75,
+    "vocals": {
+     "bytes": 517920,
+     "url": "/api/library/media/e-f-shuffle/vocals_75.mp3"
+    }
+   },
+   "90": {
+    "ratio": 0.9,
+    "vocals": {
+     "bytes": 431520,
+     "url": "/api/library/media/e-f-shuffle/vocals_90.mp3"
+    }
+   }
+  },
+  "take": "e-f-shuffle-s10 (words)"
+ },
+ "notation": {
+  "chordSymbols": [],
+  "graces": [],
+  "header": {
+   "barLength": 3.0,
+   "keySig": 0,
+   "pickupBeats": 0.0,
+   "range": [
+    59,
+    67
+   ],
+   "staves": [
+    "treble",
+    "bass"
+   ],
+   "tempo": 96,
+   "timeSig": "3/4"
+  },
+  "length": 24.0,
+  "lyrics": [
+   {
+    "note": 0,
+    "syllabic": "single",
+    "text": "Pink",
+    "verse": 1
+   },
+   {
+    "note": 1,
+    "syllabic": "begin",
+    "text": "fla",
+    "verse": 1
+   },
+   {
+    "note": 2,
+    "syllabic": "middle",
+    "text": "min",
+    "verse": 1
+   },
+   {
+    "note": 3,
+    "syllabic": "end",
+    "text": "gos,",
+    "verse": 1
+   },
+   {
+    "note": 8,
+    "syllabic": "begin",
+    "text": "danc",
+    "verse": 1
+   },
+   {
+    "note": 9,
+    "syllabic": "end",
+    "text": "ing",
+    "verse": 1
+   },
+   {
+    "note": 10,
+    "syllabic": "single",
+    "text": "on",
+    "verse": 1
+   },
+   {
+    "note": 11,
+    "syllabic": "single",
+    "text": "one",
+    "verse": 1
+   },
+   {
+    "note": 12,
+    "syllabic": "single",
+    "text": "leg,",
+    "verse": 1
+   },
+   {
+    "note": 4,
+    "syllabic": "begin",
+    "text": "Swish",
+    "verse": 1
+   },
+   {
+    "note": 5,
+    "syllabic": "end",
+    "text": "y,",
+    "verse": 1
+   },
+   {
+    "note": 6,
+    "syllabic": "begin",
+    "text": "swish",
+    "verse": 1
+   },
+   {
+    "note": 7,
+    "syllabic": "end",
+    "text": "y,",
+    "verse": 1
+   },
+   {
+    "note": 13,
+    "syllabic": "begin",
+    "text": "twirl",
+    "verse": 1
+   },
+   {
+    "note": 14,
+    "syllabic": "end",
+    "text": "ing",
+    "verse": 1
+   },
+   {
+    "note": 15,
+    "syllabic": "begin",
+    "text": "a",
+    "verse": 1
+   },
+   {
+    "note": 16,
+    "syllabic": "end",
+    "text": "round.",
+    "verse": 1
+   }
+  ],
+  "measures": [
+   {
+    "duration": 3.0,
+    "number": 1,
+    "start": 0.0
+   },
+   {
+    "duration": 3.0,
+    "number": 2,
+    "start": 3.0
+   },
+   {
+    "duration": 3.0,
+    "number": 3,
+    "start": 6.0
+   },
+   {
+    "duration": 3.0,
+    "number": 4,
+    "start": 9.0
+   },
+   {
+    "duration": 3.0,
+    "number": 5,
+    "start": 12.0
+   },
+   {
+    "duration": 3.0,
+    "number": 6,
+    "start": 15.0
+   },
+   {
+    "duration": 3.0,
+    "number": 7,
+    "start": 18.0
+   },
+   {
+    "duration": 3.0,
+    "number": 8,
+    "start": 21.0
+   }
+  ],
+  "notes": [
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "fingerWritten": true,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 0.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 65,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "F"
+    },
+    "staff": 0,
+    "start": 1.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 2.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 65,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "F"
+    },
+    "staff": 0,
+    "start": 3.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "fingerWritten": true,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 59,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 6.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 7.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 59,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 8.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 9.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "fingerWritten": true,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 12.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 65,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "F"
+    },
+    "staff": 0,
+    "start": 13.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 5,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 67,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "G"
+    },
+    "staff": 0,
+    "start": 14.0,
+    "voice": 1
+   },
+   {
+    "duration": 2.0,
+    "finger": 4,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 65,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "F"
+    },
+    "staff": 0,
+    "start": 15.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 3,
+    "hand": "R",
+    "isMelody": true,
+    "pitch": 64,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "E"
+    },
+    "staff": 0,
+    "start": 17.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "fingerWritten": true,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 59,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 18.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 19.0,
+    "voice": 1
+   },
+   {
+    "duration": 1.0,
+    "finger": 2,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 59,
+    "spelled": {
+     "alter": 0,
+     "octave": 3,
+     "step": "B"
+    },
+    "staff": 1,
+    "start": 20.0,
+    "voice": 1
+   },
+   {
+    "duration": 3.0,
+    "finger": 1,
+    "hand": "L",
+    "isMelody": true,
+    "pitch": 60,
+    "spelled": {
+     "alter": 0,
+     "octave": 4,
+     "step": "C"
+    },
+    "staff": 1,
+    "start": 21.0,
+    "voice": 1
+   }
+  ],
+  "phrases": [
+   0.0,
+   6.0,
+   12.0,
+   17.0
+  ],
+  "playbackOrder": [
+   {
+    "measure": 0,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 1,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 2,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 3,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 4,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 5,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 6,
+    "pass": 1,
+    "verse": 1
+   },
+   {
+    "measure": 7,
+    "pass": 1,
+    "verse": 1
+   }
+  ],
+  "units": "start and duration are in quarter notes, in the written score"
+ },
+ "requiredSkills": [
+  "prep-a.sitting",
+  "prep-a.half-note",
+  "prep-a.hands-take-turns",
+  "prep-a.dotted-half",
+  "prep-a.middle-c",
+  "prep-a.treble-g",
+  "prep-a.d-e-f",
+  "prep-a.bass-b",
+  "prep-a.three-four",
+  "level-1.half-steps"
+ ],
+ "skillId": "level-1.half-steps",
+ "skillMeasures": {
+  "level-1.half-steps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.bass-b": [
+   3,
+   4,
+   7,
+   8
+  ],
+  "prep-a.d-e-f": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "prep-a.dotted-half": [
+   2,
+   4,
+   8
+  ],
+  "prep-a.half-note": [
+   6
+  ],
+  "prep-a.hands-take-turns": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.middle-c": [
+   3,
+   4,
+   7,
+   8
+  ],
+  "prep-a.sitting": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.three-four": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "prep-a.treble-g": [
+   5
+  ]
+ },
+ "song": "e-f-shuffle",
+ "songTitle": "Flamingo Shuffle",
+ "title": "Flamingo Shuffle",
+ "version": null
+}

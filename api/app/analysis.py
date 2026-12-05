@@ -8,7 +8,11 @@ other, `true` for any). Since the real Level 0 map (v0.24) a skill can also allo
 `intervals` (1 a repeat, 2 a step, 3 a skip...), `chords` (two or more notes at once in one hand:
 `true` for any, or the sizes allowed, `[5]` for C and G together, measured bottom note to top),
 `ties`, `rests` (a silence inside the piece) and `turns` (v0.40: the hands taking turns, one
-piece using both hands, which is otherwise allowed by any skill naming both hands); these are only
+piece using both hands, which is otherwise allowed by any skill naming both hands); since Level 1
+(v0.58) `triads` (three or more notes at once in one hand: a chord such as C E G, which is also
+two notes a 5th apart) and `accidentals` (`[sharp, flat, natural]`: a note written with a sharp,
+flat or natural that its key signature doesn't give it; never in a letter-named piece, whose black
+keys are found by their groups); these are only
 read when some skill in the map names them, so an older map analyses as before. A skill with `letters: true` is a pre-staff skill
 (Level 0 Units 1 to 3): its pitches count only in letter-named pieces (`letters` in the notation
 header), whose notes are read by their letter names, not from the staff. Each thing an arrangement uses is credited to
@@ -61,7 +65,19 @@ def dur_key(d: float) -> float:
 
 # constraint keys that switch on a kind of feature for the whole map (see the module docstring)
 OPTIONAL = {"intervals": "interval", "chords": "chord", "ties": "tie", "rests": "rest", "letters": "letters",
-            "turns": "turns"}
+            "turns": "turns", "triads": "triad", "accidentals": "accidental"}
+ACCIDENTAL = {"sharp": 1, "flat": -1, "natural": 0}
+ACC_WORD = {1: "sharps", -1: "flats", 0: "naturals"}
+SHARPS_ORDER = "FCGDAEB"
+
+
+def key_alter(fifths: int, step: str) -> int:
+    """The alteration a key signature gives a letter: F♯ in G major (1), B♭ in F major (-1)."""
+    if fifths > 0:
+        return 1 if step in SHARPS_ORDER[:fifths] else 0
+    if fifths < 0:
+        return -1 if step in SHARPS_ORDER[::-1][:-fifths] else 0
+    return 0
 
 
 class Constraints:
@@ -85,6 +101,11 @@ class Constraints:
         self.ties = bool(c.get("ties"))
         self.rests = bool(c.get("rests"))
         self.turns = bool(c.get("turns"))
+        self.triads = bool(c.get("triads"))
+        acc = c.get("accidentals") or []
+        if any(a not in ACCIDENTAL for a in acc):
+            raise ValueError(f"{skill.get('id')}: accidentals are sharp, flat or natural, not {acc!r}")
+        self.accidentals = {ACCIDENTAL[a] for a in acc}
         self.letters = bool(c.get("letters"))
         self.mentions = {kind for key, kind in OPTIONAL.items() if key in c}
         if together == "held":
@@ -102,7 +123,8 @@ class Constraints:
     def sees_nothing(self) -> bool:
         """An idea the notes can't show (see the module docstring): it allows no feature at all."""
         return not (self.hands or self.range or self.pitches or self.durations or self.time_sigs or self.key_sigs
-                    or self.hands_together or self.intervals or self.chords or self.ties or self.rests or self.turns)
+                    or self.hands_together or self.intervals or self.chords or self.ties or self.rests or self.turns
+                    or self.triads or self.accidentals)
 
     def has_pitch(self, hand: str, p: int) -> bool:
         r = self.range.get(hand)
@@ -120,6 +142,10 @@ class Constraints:
             if feature[1] not in self.hands:
                 return False
             return self.chords is True or (isinstance(self.chords, set) and feature[2] in self.chords)
+        if kind == "triad":
+            return feature[1] in self.hands and self.triads
+        if kind == "acc":
+            return feature[1] in self.accidentals
         if kind == "tie":
             return self.ties
         if kind == "rest":
@@ -170,13 +196,23 @@ def features(nota: dict, kinds: set[str] | None = None) -> dict[tuple, set[int]]
         out.setdefault(f, set()).add(bar)
 
     played = [n for n in notes if not n.get("grace")]     # ornaments are drawn, not played for the score
+    key_at = {m["number"]: m.get("keySig") for m in measures}
+    fifths, fifths_in = nota["header"]["keySig"], {}
+    for m in measures:
+        fifths = key_at[m["number"]] if key_at[m["number"]] is not None else fifths
+        fifths_in[m["number"]] = fifths
     for n in played:
         b = bar_of(n["start"])
         add(("lpitch" if letters else "pitch", n["hand"], int(n["pitch"])), b)
         add(("dur", dur_key(n["duration"])), b)
         if "tie" in kinds and (n.get("tieToNext") or n.get("tieFrom")):
             add(("tie",), b)
-    if not letters and kinds & {"interval", "chord"}:
+        sp = n.get("spelled")
+        if "accidental" in kinds and not letters and sp and not n.get("tieFrom"):
+            alter = int(sp.get("alter") or 0)
+            if alter != key_alter(int(fifths_in.get(b, 0)), sp["step"].upper()):
+                add(("acc", (alter > 0) - (alter < 0)), b)
+    if not letters and kinds & {"interval", "chord", "triad"}:
         for hand in ("R", "L"):
             at: dict[float, list[dict]] = {}
             for n in played:
@@ -188,6 +224,8 @@ def features(nota: dict, kinds: set[str] | None = None) -> dict[tuple, set[int]]
                 if len(group) > 1 and "chord" in kinds:
                     span = max(diatonic(n) for n in group) - min(diatonic(n) for n in group) + 1
                     add(("chord", hand, span), bar_of(start))
+                if len({n["pitch"] for n in group}) >= 3 and "triad" in kinds:
+                    add(("triad", hand), bar_of(start))
                 if len(group) == 1 and prev is not None and "interval" in kinds:
                     add(("interval", hand, abs(diatonic(group[0]) - diatonic(prev)) + 1), bar_of(start))
                 prev = group[0] if len(group) == 1 else None
@@ -243,6 +281,8 @@ def describe(beyond: list[tuple]) -> list[str]:
             out.append(f"{HAND_WORD[hand]} hand intervals of " + ", ".join(INTERVAL_WORD.get(i, f"{i}ths") for i in iv))
     out += [f"two notes at once ({INTERVAL_WORD.get(f[2], f'{f[2]}ths')} apart) in the {HAND_WORD[f[1]]} hand"
             for f in beyond if f[0] == "chord"]
+    out += [f"three or more notes at once in the {HAND_WORD[f[1]]} hand" for f in beyond if f[0] == "triad"]
+    out += [ACC_WORD[f[1]] for f in sorted((f for f in beyond if f[0] == "acc"), key=lambda f: -f[1])]
     out += ["ties" for f in beyond if f[0] == "tie"]
     out += ["rests" for f in beyond if f[0] == "rest"]
     durs = sorted(f[1] for f in beyond if f[0] == "dur")

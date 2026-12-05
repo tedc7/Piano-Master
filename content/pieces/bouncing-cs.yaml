@@ -1,0 +1,29 @@
+# Curriculum song (Level 1, level-1.three-cs). Original music and words for this app.
+title: "Bouncing C's"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/bouncing-cs.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Bouncing C's
+  M:4/4
+  L:1/4
+  Q:1/4=104
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] z4 | !3!.c .c .c z | z4 | !1!.C .C .C z | z4 | c2 C2 | z4 | .C z z z |]
+  w: Tre-ble C! Mid-dle C! up, down, way!
+  [V:LH] !5!C, E, G, E, | z4 | C, E, G, E, | z4 | C,2 !1!C2 | z4 | !5!C, E, G, E, | .C, z z z |]
+  w: Bounc-ing on the Bounc-ing, bounc-ing Leap-ing bounc-ing all the

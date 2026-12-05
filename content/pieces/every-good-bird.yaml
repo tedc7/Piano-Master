@@ -1,0 +1,24 @@
+# Curriculum song (Level 1, level-1.treble-lines). Original music and words for this app.
+title: "Every Good Bird"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: R
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/every-good-bird.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+abc: |
+  X:1
+  T:Every Good Bird
+  M:3/4
+  L:1/4
+  Q:1/4=88
+  K:C
+  !1!E2 !3!G | !5!B3 | !2!d2 !4!f | f3 | f2 d | !5!B3 | !3!G2 !1!E | E3 |]
+  w: Ev-'ry good bird does fly. Down the lines, back we go!

@@ -1,0 +1,509 @@
+# The Level 1 skill map (arch §6.2, §6.3, v0.58): the second level, after Level 0, in the order
+# beginners are commonly taught. As in Level 0, the lessons are in our own words and the pieces are
+# our own music or our own arrangements of public-domain tunes (§6.2); the units are our own
+# groupings. A piano teacher checks the map before it is final (§6.3 step 6).
+#
+# One concept per skill, with its own concept lesson and 2 to 4 practice songs (`pieces`, in the
+# order they come in a session). Level 1 starts where Level 0 ends: both hands read from the grand
+# staff, the right hand in C position from Middle C and the left hand from Bass C up to Middle C.
+#
+# What Level 1 adds that the notes show, each owned by one skill (analysis.py): both hands moving
+# at once (`handsTogether: true`; Level 0 allows only one hand holding while the other plays), new
+# notes (treble A to G above, Bass G to B below), two neighbouring keys and a 4th at once (`chords`),
+# leaps of a 4th and the crossing hand's long leaps (`intervals`), three notes at once (`triads`,
+# the C chord), and sharps and flats (`accidentals`). The other ideas (legato, staccato, the pedal,
+# the half and whole rests, tonic and dominant, the V7 chord, ritardando, accents, the upbeat,
+# transposing) are ones the notes can't show: the songs written for them practise them.
+#
+# The hands (memory of Level 0, §6.7): each new hard thing comes first in one hand. Both hands moving
+# at once (Unit 1, the biggest step of the level) comes with songs whose hands move together in the
+# same direction an octave apart first, at a slow tempo, and the session plans a two-hand song's
+# right hand, then its left, then both (§8.5).
+#
+# Staccato dots, accents, slurs, the pedal and words such as "rit." are drawn and played by the app
+# (v0.58) but not scored (§7.7): nothing in them changes which songs unlock.
+#
+# How the map lines up with its references is in private notes outside the repository
+# (content/private/, §6.2).
+
+map: basic
+level: Level 1
+skills:
+  # Unit 1 · Smooth and Short -----------------------------------------------------------------
+  - id: level-1.legato
+    name: Legato
+    unit: Unit 1 · Smooth and Short
+    sequence: 500
+    track: technique
+    staff: grand
+    prerequisites: [prep-a.quarter-rest]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "Legato means smooth and connected: hold each key until the next one sounds, so the notes join with no gap between them."
+    pieces: [garden-walk, evening-glide, goin-home]
+
+  - id: level-1.slur
+    name: The slur
+    unit: Unit 1 · Smooth and Short
+    sequence: 510
+    track: theory
+    staff: grand
+    prerequisites: [level-1.legato]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "A slur is a curved line over or under a group of different notes: play them legato. At the end of a slur, lift the hand gently so the last note ends softly."
+    pieces: [paper-boats, sleepy-cat]
+
+  - id: level-1.staccato
+    name: Staccato
+    unit: Unit 1 · Smooth and Short
+    sequence: 520
+    track: technique
+    staff: grand
+    prerequisites: [level-1.legato]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "Staccato means short and detached. A dot above or below the note says: bounce off the key quickly, as if it were hot. It's the opposite of legato."
+    pieces: [popcorn-pops, raindrop-hop]
+
+  - id: level-1.damper-pedal
+    name: The damper pedal
+    unit: Unit 1 · Smooth and Short
+    sequence: 530
+    track: technique
+    staff: grand
+    prerequisites: [level-1.slur]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "The damper pedal is the pedal on the right. Press it with your right foot, heel on the floor, and the notes keep ringing; lift it and they stop. The line under the music shows when it's down."
+    pieces: [bells-in-the-valley, starlight-waltz]
+
+  - id: level-1.hands-together
+    name: Both hands moving together
+    unit: Unit 1 · Smooth and Short
+    sequence: 540
+    track: technique
+    staff: grand
+    prerequisites: [level-1.slur, level-1.staccato]
+    constraints:
+      position: {R: C4, L: C3}
+      hands: [R, L]
+      handsTogether: true                 # both hands play notes at the same time, neither one holding
+    description: "Now both hands play at the same time, note for note. Start with the hands moving the same way with the same fingers' patterns, and play each hand alone first."
+    pieces: [twin-trains, side-by-side, mirror-march]
+
+  - id: level-1.treble-a-b
+    name: Treble A and B
+    unit: Unit 1 · Smooth and Short
+    sequence: 550
+    track: reading
+    staff: grand
+    prerequisites: [level-1.hands-together]
+    constraints:
+      position: {R: E4}
+      hands: [R]
+      pitches: {R: [A4, B4]}
+    description: "Above Treble G comes A, in the second space of the treble staff, and then B, on the middle line. Read them as steps up from the G line."
+    pieces: [kitten-asleep, up-from-g]
+
+  # Unit 2 · Spaces on the Treble Staff ----------------------------------------------------------
+  - id: level-1.treble-spaces
+    name: The treble spaces F, A, C and E
+    unit: Unit 2 · Spaces on the Treble Staff
+    sequence: 560
+    track: reading
+    staff: grand
+    prerequisites: [level-1.treble-a-b, level-1.damper-pedal]
+    constraints:
+      position: {R: F4}
+      hands: [R]
+      pitches: {R: [C5, E5]}
+    description: "The four spaces of the treble staff, from the bottom up, spell the word FACE: F, A, C and E. The C in the third space is Treble C, an octave above Middle C."
+    pieces: [floating-clouds, moon-face, four-spaces]
+
+  - id: level-1.mezzo-piano
+    name: "Medium soft: mezzo piano"
+    unit: Unit 2 · Spaces on the Treble Staff
+    sequence: 570
+    track: theory
+    staff: grand
+    prerequisites: [level-1.treble-spaces]
+    constraints:
+      position: {R: F4}
+    description: "mp stands for mezzo piano, medium soft: a little louder than piano, a little softer than mezzo forte."
+    pieces: [quiet-library, garden-snail]
+
+  - id: level-1.crossing
+    name: Crossing over
+    unit: Unit 2 · Spaces on the Treble Staff
+    sequence: 580
+    track: technique
+    staff: grand
+    prerequisites: [level-1.treble-spaces]
+    constraints:
+      hands: [R, L]
+      range: {L: [C#4, C6], R: [C2, B3]}  # the left hand above Middle C, the right hand below it
+      intervals: [6, 7, 9, 10, 11, 12, 13, 14, 15]   # the leap to get there
+    description: "To reach a note on the other side, lift the hand and carry it over the other hand, landing on the finger the music shows. The left hand can cross up into the treble, the right hand down into the bass."
+    pieces: [leapfrog, higher-and-higher, weasel-pop]
+
+  # Unit 3 · Up to Treble C ----------------------------------------------------------------------
+  - id: level-1.three-cs
+    name: Three C's on the grand staff
+    unit: Unit 3 · Up to Treble C
+    sequence: 590
+    track: reading
+    staff: grand
+    prerequisites: [level-1.crossing, level-1.mezzo-piano]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "Bass C is in the second space of the bass staff, Middle C on its own line between the staffs, and Treble C in the third space of the treble staff. Each is an octave from the next."
+    pieces: [c-is-for-climb, bouncing-cs]
+
+  - id: level-1.treble-d
+    name: Treble D
+    unit: Unit 3 · Up to Treble C
+    sequence: 600
+    track: reading
+    staff: grand
+    prerequisites: [level-1.three-cs]
+    constraints:
+      position: {R: C5}
+      hands: [R]
+      pitches: {R: [D5]}
+    description: "D sits on the fourth line of the treble staff, between Treble C in the space below and E in the space above. The right thumb moves up to Treble C."
+    pieces: [high-c-d-e, treetop-birds]
+
+  - id: level-1.treble-c-position
+    name: Treble C position
+    unit: Unit 3 · Up to Treble C
+    sequence: 610
+    track: reading
+    staff: grand
+    prerequisites: [level-1.treble-d]
+    constraints:
+      position: {R: C5}
+      hands: [R]
+      range: {R: [C5, G5]}
+      pitches: {R: [F5, G5]}
+    description: "With the thumb on Treble C, the right hand covers C, D, E, F and G: F is on the top line of the staff and G just above it."
+    pieces: [folded-glider, ping-pong-match]
+
+  - id: level-1.treble-lines
+    name: The treble lines E, G, B, D and F
+    unit: Unit 3 · Up to Treble C
+    sequence: 620
+    track: theory
+    staff: grand
+    prerequisites: [level-1.treble-c-position]
+    constraints:
+      position: {R: C5}
+    description: "The five lines of the treble staff, from the bottom up, are E, G, B, D and F. Remember them as Every Good Bird Does Fly."
+    pieces: [every-good-bird, line-by-line]
+
+  # Unit 4 · Naming Intervals --------------------------------------------------------------------
+  - id: level-1.seconds
+    name: The 2nd
+    unit: Unit 4 · Naming Intervals
+    sequence: 630
+    track: theory
+    staff: grand
+    prerequisites: [level-1.treble-c-position]
+    constraints:
+      hands: [R, L]
+      chords: [2]                         # two neighbouring keys at once
+    description: "The distance from one note to another is an interval. A step is a 2nd: the next letter, from a line to the next space or a space to the next line. Two keys a 2nd apart played together crunch."
+    pieces: [buzzing-bees, crunchy-snow]
+
+  - id: level-1.thirds
+    name: The 3rd
+    unit: Unit 4 · Naming Intervals
+    sequence: 640
+    track: theory
+    staff: grand
+    prerequisites: [level-1.seconds]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "A skip is a 3rd: it skips one letter, from a line to the next line or a space to the next space. Two keys a 3rd apart played together sound sweet."
+    pieces: [skipping-song, sweet-thirds]
+
+  - id: level-1.fourths
+    name: The 4th
+    unit: Unit 4 · Naming Intervals
+    sequence: 650
+    track: theory
+    staff: grand
+    prerequisites: [level-1.thirds]
+    constraints:
+      hands: [R, L]
+      intervals: [4]
+      chords: [4]
+    description: "A 4th spans four letters, like C up to F: from a line to a space, or a space to a line, two notes between. Count the first and last notes too."
+    pieces: [up-a-fourth, mountain-morning, yankee-doodle]
+
+  - id: level-1.fermata
+    name: The fermata
+    unit: Unit 4 · Naming Intervals
+    sequence: 660
+    track: theory
+    staff: grand
+    prerequisites: [level-1.fourths]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "A fermata, an eye over the note, means hold it longer than its value. Wait, let it ring, then go on."
+    pieces: [hold-it-long, wait-for-it]
+
+  - id: level-1.fifths
+    name: The 5th
+    unit: Unit 4 · Naming Intervals
+    sequence: 670
+    track: theory
+    staff: grand
+    prerequisites: [level-1.fourths]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "A 5th spans five letters, like C up to G: from a line to the line after next, or a space to the space after next. In a 5-finger position it's thumb to little finger."
+    pieces: [summer-storm, open-fifths]
+
+  # Unit 5 · Longer Silences ---------------------------------------------------------------------
+  - id: level-1.half-rest
+    name: The half rest
+    unit: Unit 5 · Longer Silences
+    sequence: 680
+    track: rhythm
+    staff: grand
+    prerequisites: [level-1.fifths, level-1.treble-lines]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "A half rest is two beats of silence. It looks like a little hat sitting on the third line of the staff."
+    pieces: [raking-leaves, hat-on-a-line]
+
+  - id: level-1.whole-rest
+    name: The whole rest
+    unit: Unit 5 · Longer Silences
+    sequence: 690
+    track: rhythm
+    staff: grand
+    prerequisites: [level-1.half-rest]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "A whole rest hangs below the fourth line, like a hole in the ground. It means four beats of silence, or a whole measure of silence in any time signature."
+    pieces: [where-is-the-sun, giant-steps]
+
+  # Unit 6 · Black Keys on the Staff ---------------------------------------------------------------
+  - id: level-1.half-steps
+    name: The half step
+    unit: Unit 6 · Black Keys on the Staff
+    sequence: 700
+    track: theory
+    staff: grand
+    prerequisites: [level-1.whole-rest]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "From one key to the very next key, black or white, with nothing between, is a half step. E to F and B to C are half steps with no black key between them."
+    pieces: [tiny-steps, e-f-shuffle]
+
+  - id: level-1.sharps
+    name: The sharp
+    unit: Unit 6 · Black Keys on the Staff
+    sequence: 710
+    track: reading
+    staff: grand
+    prerequisites: [level-1.half-steps]
+    constraints:
+      hands: [R, L]
+      pitches:
+        R: [C#4, D#4, F#4, G#4, A#4, C#5, D#5, F#5, G#5]
+        L: [C#3, D#3, F#3, G#3, A#3, C#4]
+      accidentals: [sharp, natural]
+    description: "A sharp sign means play the key a half step higher, usually the black key just to the right. A sharp lasts to the end of its measure; a natural sign cancels it."
+    pieces: [spooky-stairs, bouncing-ball]
+
+  - id: level-1.flats
+    name: The flat
+    unit: Unit 6 · Black Keys on the Staff
+    sequence: 720
+    track: reading
+    staff: grand
+    prerequisites: [level-1.sharps]
+    constraints:
+      hands: [R, L]
+      accidentals: [flat]
+    description: "A flat sign means play the key a half step lower, usually the black key just to the left. A flat also lasts to the end of its measure. Every black key has two names: C sharp is also D flat."
+    pieces: [midnight-owl, birthday-fun, city-lights]
+
+  # Unit 7 · Home and Away -----------------------------------------------------------------------
+  - id: level-1.tonic-dominant
+    name: Tonic and dominant
+    unit: Unit 7 · Home and Away
+    sequence: 730
+    track: theory
+    staff: grand
+    prerequisites: [level-1.whole-rest]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "In a 5-finger scale, the first note is the tonic, the home note that sounds at rest, and the fifth note is the dominant, which sounds ready to move. In C, they're C and G. Most songs end on the tonic."
+    pieces: [home-and-away, scooter-ride, old-macdonald]
+
+  # Unit 8 · The First Chord ---------------------------------------------------------------------
+  - id: level-1.c-chord
+    name: The C chord
+    unit: Unit 8 · The First Chord
+    sequence: 740
+    track: theory
+    staff: grand
+    prerequisites: [level-1.tonic-dominant]
+    constraints:
+      position: {R: C4, L: C3}
+      hands: [R, L]
+      triads: true                        # three notes at once
+    description: "A chord is three or more notes played together. The C chord is C, E and G, built up in 3rds from C, its name note. Played all at once it's a blocked chord."
+    pieces: [stack-a-chord, clap-and-dance]
+
+  - id: level-1.broken-chord
+    name: The broken chord
+    unit: Unit 8 · The First Chord
+    sequence: 750
+    track: technique
+    staff: grand
+    prerequisites: [level-1.c-chord]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "A broken chord plays the chord's notes one at a time, C then E then G, instead of all together."
+    pieces: [otters-at-play, rolling-waves]
+
+  - id: level-1.i-chord
+    name: The I chord
+    unit: Unit 8 · The First Chord
+    sequence: 760
+    track: theory
+    staff: grand
+    prerequisites: [level-1.c-chord]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "Chords are named by numbers too, in Roman numerals. The chord built on the tonic, the first note, is the I chord. In C position, the C chord is the I chord."
+    pieces: [flower-waltz, little-duckling, row-your-boat-chords]
+
+  # Unit 9 · Two Chords --------------------------------------------------------------------------
+  - id: level-1.v7-chord
+    name: The V7 chord
+    unit: Unit 9 · Two Chords
+    sequence: 770
+    track: theory
+    staff: grand
+    prerequisites: [level-1.i-chord, level-1.broken-chord]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "V7, said five-seven, is the chord built on the dominant. At this level it's played as two notes: the dominant, G, and F just below it. It sounds like it wants to go home to the I chord."
+    pieces: [step-and-skip, surprise-theme]
+
+  - id: level-1.i-v7
+    name: Changing between I and V7
+    unit: Unit 9 · Two Chords
+    sequence: 780
+    track: musicianship
+    staff: grand
+    prerequisites: [level-1.v7-chord]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "Many songs need only two chords, I and V7. Listen for where the melody wants V7 and where it comes home to I, and move between them without looking."
+    pieces: [alley-cat-swing, mary-chords]
+
+  - id: level-1.ritardando
+    name: Ritardando
+    unit: Unit 9 · Two Chords
+    sequence: 790
+    track: theory
+    staff: grand
+    prerequisites: [level-1.v7-chord]
+    constraints:
+      position: {R: C4, L: C3}
+    description: "Ritardando, written rit., means slow down little by little, usually near the end of a piece."
+    pieces: [evening-song, slowing-train]
+
+  # Unit 10 · G Position -------------------------------------------------------------------------
+  - id: level-1.bass-g
+    name: Bass G
+    unit: Unit 10 · G Position
+    sequence: 800
+    track: reading
+    staff: grand
+    prerequisites: [level-1.i-v7, level-1.flats]
+    constraints:
+      position: {L: G2}
+      hands: [L]
+      pitches: {L: [G2, A2, B2]}
+    description: "Bass G is on the bottom line of the bass staff, two octaves below Treble G. A is in the first space and B on the second line, stepping up to Bass C."
+    pieces: [low-drum, low-g-walk]
+
+  - id: level-1.g-position
+    name: G position
+    unit: Unit 10 · G Position
+    sequence: 810
+    track: technique
+    staff: grand
+    prerequisites: [level-1.bass-g]
+    constraints:
+      position: {R: G4, L: G2}
+    description: "In G position the left hand's little finger is on Bass G and the right thumb on Treble G. The G 5-finger scale is G, A, B, C, D: G is the tonic and D the dominant."
+    pieces: [g-scale-climb, elephant-dance]
+
+  - id: level-1.chords-in-g
+    name: Chords in G
+    unit: Unit 10 · G Position
+    sequence: 820
+    track: theory
+    staff: grand
+    prerequisites: [level-1.g-position]
+    constraints:
+      position: {R: G4, L: G2}
+    description: "In G, the I chord is G, B and D, and the V7 chord is the dominant, D, with C just below it."
+    pieces: [g-chord-song, lightly-row-in-g]
+
+  - id: level-1.accent
+    name: The accent
+    unit: Unit 10 · G Position
+    sequence: 830
+    track: technique
+    staff: grand
+    prerequisites: [level-1.g-position]
+    constraints:
+      position: {R: G4, L: G2}
+    description: "An accent, a sideways V by the note, means play that note louder than the notes around it."
+    pieces: [big-brown-bear, drum-accents]
+
+  - id: level-1.upbeat
+    name: The upbeat
+    unit: Unit 10 · G Position
+    sequence: 840
+    track: rhythm
+    staff: grand
+    prerequisites: [level-1.g-position]
+    constraints:
+      position: {R: G4, L: G2}
+    description: "Some songs start with an upbeat, a note before the first full measure, leading into the strong first beat. The last measure is then short by the same number of beats."
+    pieces: [dreidel-song, soap-bubbles]
+
+  - id: level-1.transposing
+    name: Transposing
+    unit: Unit 10 · G Position
+    sequence: 850
+    track: musicianship
+    staff: grand
+    prerequisites: [level-1.chords-in-g]
+    constraints:
+      position: {R: G4, L: G2}
+    description: "Transposing is playing the same song starting on another note. Play it in G position with the same fingers, reading the steps and skips, and it sounds the same, only higher or lower."
+    pieces: [garden-walk-in-g, joyful-in-g]
+
+  - id: level-1.other-five-finger-scales
+    name: Five-finger scales with black keys
+    unit: Unit 10 · G Position
+    sequence: 860
+    track: technique
+    staff: grand
+    prerequisites: [level-1.transposing]
+    constraints:
+      position: {R: D4, L: D3}
+    description: "Every major 5-finger scale has the same pattern of steps as C and G: step, step, half step, step. In D the third note is the black key F sharp, and in E there are two black keys, F sharp and G sharp."
+    pieces: [d-position-dance, climbing-in-d]

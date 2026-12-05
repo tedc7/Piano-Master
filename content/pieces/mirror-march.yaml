@@ -1,0 +1,30 @@
+# Curriculum song (Level 1, level-1.hands-together). Original music and words for this app.
+# The hands move in opposite directions with the same fingers: the right hand up from Middle C, the
+# left hand down from G.
+title: "Mirror March"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/mirror-march.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Mirror March
+  M:4/4
+  L:1/4
+  Q:1/4=84
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] !1!C D E F | G2 G2 | F E D E | C4 | C E G E | F2 D2 | E D C D | C4 |]
+  w: March-ing, march-ing, left, right, out and back a-gain. One hand goes up, one goes down, like a mir-ror.
+  [V:LH] !1!G, F, E, D, | C,2 C,2 | D, E, F, E, | G,4 | G, E, C, E, | D,2 F,2 | E, F, G, F, | G,4 |]

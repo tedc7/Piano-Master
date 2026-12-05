@@ -1,0 +1,29 @@
+# Curriculum song (Level 1, level-1.other-five-finger-scales). Original music and words for this app.
+title: "Wild Horses"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/climbing-in-d.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Wild Horses
+  M:3/4
+  L:1/4
+  Q:1/4=92
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] z3 | z3 | z3 | z3 | !1!D E ^F | G2 A | G ^F E | D3 |]
+  w: gal-lop-ing o-ver the hills and plains.
+  [V:LH] !5!D, E, ^F, | G,3 | A,2 G, | ^F,3 | z3 | z3 | z3 | z3 |]
+  w: Wild hors-es run far and free,

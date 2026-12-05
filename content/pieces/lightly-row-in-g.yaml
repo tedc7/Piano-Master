@@ -1,0 +1,35 @@
+# Curriculum song (Level 1, level-1.chords-in-g). Lightly Row: the German folk tune of Hanschen klein (credited to Franz Wiedemann, 1821-1882) with anonymous English words printed in 1854; public domain. Our own arrangement.
+# The tune of the Level 0 arrangement, moved to G position, with the left hand playing the I and V7
+# chords in G.
+title: "Lightly Row (in G)"
+composer: Traditional (German folk tune)
+song: lightly-row
+songTitle: "Lightly Row"
+version: "In G (Level 1)"
+genre: kids
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/lightly-row-in-g.yaml
+license:
+  composition: public-domain
+  edition: original (our own arrangement)
+  evidence: "tune traditional German (Hanschen klein, credited to Franz Wiedemann, 1821-1882); English words anonymous, printed in 1854 (Mason and Webb, The Song-book of the School-room); public domain"
+tempoSource: "Allegro, as the Level 0 arrangement: quarter = 116"
+phraseBars: 4
+media:
+  vocal_style: warm female vocal, a young woman singing with very clear words
+abc: |
+  X:1
+  T:Lightly Row (in G)
+  M:4/4
+  L:1/4
+  Q:1/4=116
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] "G"!5!d B B2 | "D7"c A A2 | "G"G A B c | d d d2 | d B B2 | "D7"c A A2 | "G"G B d d | G4 | "D7"A A A A | A B c2 | "G"B B B B | B c d2 | d B B2 | "D7"c A A2 | "G"G B d d | G4 |]
+  w: Light-ly row, light-ly row, o'er the glass-y waves we go; smooth-ly glide, smooth-ly glide, on the si-lent tide. Let the winds and wa-ters be min-gled with our mel-o-dy; sing and float, sing and float, in our lit-tle boat.
+  [V:LH] !5!!3!!1![G,,B,,D,]4 | !2!!1![C,D,]4 | [G,,B,,D,]4 | [G,,B,,D,]4 | [G,,B,,D,]4 | [C,D,]4 | [G,,B,,D,]4 | [G,,B,,D,]4 | [C,D,]4 | [C,D,]4 | [G,,B,,D,]4 | [G,,B,,D,]4 | [G,,B,,D,]4 | [C,D,]4 | [G,,B,,D,]4 | [G,,B,,D,]4 |]

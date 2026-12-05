@@ -1,0 +1,42 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.sharps, in our own words: one concept, one Explain.
+# Type: Notes. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.sharps
+title: The sharp
+cards:
+- kind: explain
+  text: 'A sharp sign means: play the key a half step higher, usually the black key just to the right. A sharp lasts
+    to the end of its measure. A natural sign cancels it.'
+- kind: show
+  text: 'F, then F sharp: the black key just to the right.'
+  notes: F4 F#4
+  fingers:
+  - 4
+  - 4
+  hand: R
+- kind: hear
+  text: 'G, F sharp, G: a half step down and back.'
+  play: G4 F#4 G4:2
+  tempo: 88
+- kind: try
+  text: Play F sharp, the black key to the right of F.
+  notes: F#4 G4 F#4
+  fingers:
+  - 3
+  - 4
+  - 3
+  hand: R
+- kind: check
+  questions:
+  - text: A sharp means play the key a half step...
+    choices:
+    - Higher
+    - Lower
+    answer: Higher
+  - text: Play C sharp above Middle C.
+    answer: C#4
+  - text: How long does a sharp sign last?
+    choices:
+    - To the end of the measure
+    - To the end of the song
+    answer: To the end of the measure

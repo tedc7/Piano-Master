@@ -1,0 +1,25 @@
+# Curriculum song (Level 1, level-1.mezzo-piano). Original music and words for this app.
+title: "Quiet Library"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: R
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/quiet-library.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+dynamics: {1: mp, 5: p, 7: mp}
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+abc: |
+  X:1
+  T:Quiet Library
+  M:4/4
+  L:1/4
+  Q:1/4=84
+  K:C
+  (!1!C E G E | F D E2) | (G A G E | D4) | (C E G E | F D E2) | (G A G E | C4) |]
+  w: Qui-et in the li-brar-y, turn-ing pa-ges slow. Whis-per, whis-per, sto-ries old, read-ing ev-'ry page.

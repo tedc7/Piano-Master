@@ -101,6 +101,25 @@ def vocal(piece: Piece, takes: int = TAKES, max_takes: int = MAX_TAKES, skip: fr
     phrases = [Fraction(p) * Fraction(abcmap.get("scale", "1")) for p in piece.nota["phrases"]]   # in ABC beats
     results = []
 
+    duet_spec = piece.spec.get("duet")
+
+    def duet_parts(second: bool, a: dict) -> list[list[float]]:
+        """The seconds of the aligned vocal one voice of a duet sings: inside `duet.beats` for the
+        second voice, outside them for the first."""
+        to_s = lambda b: a["songStartS"] + float(b) * 60.0 / a["bpm"]
+        inside = [(float(x), float(y)) for x, y in duet_spec["beats"]]
+        if second:
+            return [[to_s(x), to_s(y)] for x, y in inside]
+        out, at, end = [], 0.0, float(piece.nota["length"])
+        for x, y in inside:
+            if x > at:
+                out.append([to_s(at), to_s(x)])
+            at = y
+        if at < end:
+            out.append([to_s(at), to_s(end)])
+        return out
+    duet_parts = duet_parts if duet_spec else None
+
     def run(take: int):
         if take in skip:          # a take the parent heard and sent back (--skip-take)
             print(f"  take {take}: skipped", flush=True)
@@ -111,6 +130,7 @@ def vocal(piece: Piece, takes: int = TAKES, max_takes: int = MAX_TAKES, skip: fr
             return
         folder = piece.work / "renders" / f"{piece.pid}-s{take}"
         h = align.heard(folder, [w["word"] for w in abcmap["words"][1:]])   # the words, after the lead-in "Oh,"
+        v = align.voice(folder)                                              # a woman's or a man's voice (v0.58)
         for mode in align.MODES:
             f = folder / f"alignment-{mode}.json"
             a = json.loads(f.read_text()) if f.exists() else None
@@ -122,6 +142,14 @@ def vocal(piece: Piece, takes: int = TAKES, max_takes: int = MAX_TAKES, skip: fr
                 continue
             if h:
                 a["heard"] = {"heard": h["heard"], "share": h["share"], "wrongLetters": h["wrongLetters"]}
+            if duet_parts and v:
+                # a duet's take: its voice only where it sings, on its aligned vocal (v0.58)
+                mine = duet_parts(take > yue2.DUET, a)
+                vv = align.voice(folder, folder / f"aligned-{mode}" / "vocals_100.wav", mine, f"voice-{mode}.json")
+                if vv:
+                    a["voice"] = vv
+            elif v:
+                a["voice"] = v
             sung = [w["word"] for w in abcmap["words"][1:]]
             s = align.heard_in_song(folder, mode, sung, align.score_notes(folder / "score.abc")[0][-1][1])
             if s:
@@ -132,48 +160,113 @@ def vocal(piece: Piece, takes: int = TAKES, max_takes: int = MAX_TAKES, skip: fr
             f.write_text(json.dumps(a, indent=1) + "\n")
             results.append(a)
             c = a["checks"]
-            print(f"  take {take} ({mode}): score {a['score']:+.2f}, on pitch {a['pitch']['share']:.0%}, "
+            print(f"  take {take} ({mode}): score {a['score']:+.2f}, on pitch {a['pitch']['share'] or 0:.0%}, "
                   f"words off {a['words']['shareOver300ms']:.0%}, worst phrase {c['worstPhraseMs']:.0f} ms, "
                   f"heard {f"{h['share']:.0%}" if h else '?'}, tuning {a['tuningCents']:+} c, bleed {a['bleed']['db']} dB: {'PASS' if c['pass'] else 'FAIL: ' + '; '.join(c['reasons'])}"
                   + (f" (flag: {'; '.join(c['flags'])})" if c["flags"] else ""),
                   flush=True)
 
-    joined = piece.spec.get("vocal_takes")
-    if joined:
-        # the vocal from several takes, joined (v0.55): those takes only, and the joined one chosen
-        for t in sorted({int(x["take"]) for x in joined}):
-            run(t)
-        a = align.join(piece.work, piece.pid, joined, abcmap, phrases)
+    def judge_join(spec: list[dict], note: str, duet: bool = False) -> dict:
+        """Join takes as `spec` says (align.join) and judge the joined vocal like a take."""
+        a = align.join(piece.work, piece.pid, spec, abcmap, phrases)
         sung = [w["word"] for w in abcmap["words"][1:]]
         s = align.heard_in_song(piece.work / "renders" / a["take"], "joined", sung,
                                 align.score_notes(piece.work / "renders" / a["take"] / "score.abc")[0][-1][1])
         if s:
             a["heard"] = {"heard": s["heard"], "share": s["share"], "wrongLetters": align.wrong_letters(sung, s["heard"])}
             a["songHeard"] = {**s, "words": align.words_in(" ".join(sung))}
+        if duet:
+            # each voice was checked in its own take; between them the octave changes on purpose
+            a["octaveJumps"] = []
         a["lastWordS"] = float(Fraction(abcmap["words"][-1]["beat"])) * 60.0 / float(abcmap["bpm"])
         a["checks"] = align.verdict(a)
-        a["checks"]["flags"].append("joined from " + align.label(a).removesuffix(" (joined)") + ": listen at "
+        a["checks"]["flags"].append(note + align.label(a).removesuffix(" (joined)") + ": listen at "
+                                    + ", ".join(f"{j:.1f} s" for j in a["joinsS"]) + " for the change of voice" if duet else
+                                    note + align.label(a).removesuffix(" (joined)") + ": listen at "
                                     + ", ".join(f"{j:.1f} s" for j in a["joinsS"]) + " for a change in the voice")
         a["score"] = align.score(a)
         (piece.work / "renders" / a["take"] / "alignment-joined.json").write_text(json.dumps(a, indent=1) + "\n")
         c = a["checks"]
         print(f"  joined {align.label(a)} at {', '.join(f'{j:.2f} s' for j in a['joinsS'])}: score {a['score']:+.2f}, "
-              f"on pitch {a['pitch']['share']:.0%}, words off {a['words']['shareOver300ms']:.0%}, "
+              f"on pitch {a['pitch']['share'] or 0:.0%}, words off {a['words']['shareOver300ms']:.0%}, "
               f"heard {f"{s['share']:.0%}" if s else '?'}: {'PASS' if c['pass'] else 'FAIL: ' + '; '.join(c['reasons'])}"
               + (f" (flag: {'; '.join(c['flags'])})" if c["flags"] else ""), flush=True)
-        results[:] = [a] + results
-        best = a
+        return a
+
+    joined = piece.spec.get("vocal_takes")
+    duet = piece.spec.get("duet")
+    if joined:
+        # the vocal from several takes, joined (v0.55): those takes only, and the joined one chosen
+        for t in sorted({int(x["take"]) for x in joined}):
+            run(t)
+        best = judge_join(joined, "joined from ")
+        results[:] = [best] + results
+    elif duet:
+        # two voices (v0.58, the parent): a man's voice for the low bars and a woman's for the high
+        # ones, or the other way round. Takes of each voice, each checked as usual, then the best
+        # pairs joined where the second voice sings (`duet.beats`, song beats [from, to]) and judged
+        # as a whole; more takes of both until a joined vocal passes
+        ranges = [(float(a), float(b)) for a, b in duet["beats"]]
+
+        def spec_for(t1: str, t2: str) -> list[dict]:
+            """The parts in song order: the first voice outside the ranges, the second inside them."""
+            out, at, end = [], 0.0, float(piece.nota["length"])
+            for a, b in ranges:
+                if a > at + 1e-6:
+                    out.append({"take": t1, "from": at})
+                out.append({"take": t2, "from": a})
+                at = b
+            if at < end - 1e-6:
+                out.append({"take": t1, "from": at})
+            return out
+
+        def best_of(first: bool, n: int = 2) -> list[dict]:
+            mine = [r for r in results if (int(r["take"].rsplit("-s", 1)[1]) > yue2.DUET) != first
+                    and r["checks"].get("voice", True)]
+            return sorted(mine, key=rank, reverse=True)[:n]
+        tried: set[tuple[str, str, str, str]] = set()
+        joins: list[dict] = []
+        t = 0
+        while t < min(max_takes, len(yue2.SEEDS)):
+            t += 1
+            run(t)
+            run(yue2.DUET + t)
+            if t < takes:
+                continue
+            for r1 in best_of(True):
+                for r2 in best_of(False):
+                    key = (r1["take"], r1["mode"], r2["take"], r2["mode"])
+                    if key in tried:
+                        continue
+                    tried.add(key)
+                    spec = [{**p, "take": int(p["take"].rsplit("-s", 1)[1]),
+                             "mode": r1["mode"] if p["take"] == r1["take"] else r2["mode"]}
+                            for p in spec_for(r1["take"], r2["take"])]
+                    j = judge_join(spec, "two voices, joined from ", duet=True)
+                    j["spec"] = spec
+                    joins.append(j)
+            if any(j["checks"]["pass"] for j in joins):
+                break
+            print(f"  no joined vocal passed: rendering take {t + 1} of each voice", flush=True)
+        if not joins:
+            raise RuntimeError(f"{piece.pid}: no usable takes of both voices")
+        best = max(joins, key=rank)
+        if best is not joins[-1]:          # every pair is joined in the same folder: join the best again
+            spec = best["spec"]
+            best = judge_join(spec, "two voices, joined from ", duet=True)
+            best["spec"] = spec
+        results[:] = [best] + results
     else:
         for t in range(1, takes + 1):
             run(t)
     t = takes
-    while not joined and not any(r["checks"]["pass"] for r in results) and t < min(max_takes, len(yue2.SEEDS)):
+    while not joined and not duet and not any(r["checks"]["pass"] for r in results) and t < min(max_takes, len(yue2.SEEDS)):
         t += 1
         print(f"  no take passed: rendering take {t}", flush=True)
         run(t)
     if not results:
         raise RuntimeError(f"{piece.pid}: no usable YuE2 take")
-    if not joined:
+    if not joined and not duet:
         best = max(results, key=rank)
     choice = {"take": best["take"], "mode": best["mode"], "label": align.label(best), "pass": best["checks"]["pass"], "score": best["score"],
               "padBeats": abcmap.get("songPadBeats", abcmap["padBeats"]), "bpm": piece.bpm, "songStartS": best["songStartS"],
@@ -300,7 +393,7 @@ def package(piece: Piece) -> dict:
                           "firstWordSung": a["firstWordSung"], "wordStretches": a["words"]["stretches"],
                           "melodyStretches": a["melodyStretches"], "worstPhraseMs": a["checks"]["worstPhraseMs"],
                           "grid100": a["after"], "grid50": slow,
-                          "tuningCents": a["tuningCents"], "bleedDb": a["bleed"]["db"], "pass": a["checks"]["pass"],
+                          "tuningCents": a["tuningCents"], "bleedDb": a["bleed"]["db"], "voice": a.get("voice"), "pass": a["checks"]["pass"],
                           "reasons": a["checks"]["reasons"], "flags": list(a["checks"]["flags"])}
         if bends:
             b = bends["100"]

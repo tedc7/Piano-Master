@@ -1,0 +1,44 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.treble-a-b, in our own words: one concept, one Explain.
+# Type: Notes. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.treble-a-b
+title: Treble A and B
+cards:
+- kind: explain
+  text: 'Above Treble G come A, in the second space of the treble staff, and then B, on the middle line. Read them
+    as steps up from the G line: G, A, B.'
+- kind: show
+  text: G on the line, A in the space above, B on the middle line.
+  notes: G4 A4 B4
+  fingers:
+  - 3
+  - 4
+  - 5
+  hand: R
+- kind: hear
+  text: Up G, A, B and back down.
+  play: G4 A4 B4:2 A4 G4:2
+  tempo: 92
+- kind: try
+  text: Play G, A, B with right-hand fingers 3, 4, 5.
+  notes: G4 A4 B4
+  fingers:
+  - 3
+  - 4
+  - 5
+  hand: R
+- kind: echo
+  text: Listen, then play it back.
+  play: B4 A4 G4 A4 B4
+  tempo: 80
+- kind: check
+  questions:
+  - text: Find A, in the second space of the treble staff.
+    answer: A4
+  - text: Find B, on the middle line of the treble staff.
+    answer: B4
+  - text: From G up to A is a...
+    choices:
+    - Step
+    - Skip
+    answer: Step

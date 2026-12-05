@@ -1,0 +1,42 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.other-five-finger-scales, in our own words: one concept, one Explain.
+# Type: Technique. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.other-five-finger-scales
+title: Five-finger scales with black keys
+cards:
+- kind: explain
+  text: 'Every major 5-finger scale has the same pattern as C and G: step, step, half step, step. In D, the third
+    note is the black key F sharp. In E there are two black keys, F sharp and G sharp.'
+- kind: show
+  text: 'The D 5-finger scale: D, E, F sharp, G, A.'
+  notes: D4 E4 F#4 G4 A4
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  hand: R
+- kind: hear
+  text: 'C, G and D 5-finger scales: they all sound alike.'
+  play: C4 D4 E4 F4 G4:2 G4 A4 B4 C5 D5:2 D4 E4 F#4 G4 A4:2
+  tempo: 100
+- kind: try
+  text: Play the D 5-finger scale.
+  notes: D4 E4 F#4 G4 A4
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  hand: R
+- kind: check
+  questions:
+  - text: The pattern of a major 5-finger scale is...
+    choices:
+    - Step, step, half step, step
+    - Half step, step, step, step
+    answer: Step, step, half step, step
+  - text: Play the third note of the D 5-finger scale.
+    answer: F#4

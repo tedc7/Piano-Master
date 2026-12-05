@@ -1,0 +1,30 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.upbeat, in our own words: one concept, one Explain.
+# Type: Rhythm. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.upbeat
+title: The upbeat
+cards:
+- kind: explain
+  text: 'Some songs start with an upbeat: a note before the first full measure, leading into the strong first beat.
+    The last measure is then short by the same number of beats, so the two together make one full measure.'
+- kind: hear
+  text: Count 1, 2, 3, and the upbeat comes on 4.
+  play: r:3 D4 G4 G4 A4 A4 B4:2
+  tempo: 100
+- kind: echo
+  text: Listen, then play it back, upbeat and all.
+  play: D4 G4 G4 A4 B4
+  tempo: 84
+- kind: check
+  questions:
+  - text: An upbeat comes...
+    choices:
+    - Before the first full measure
+    - At the very end
+    answer: Before the first full measure
+  - text: If a song in 4/4 starts with a one-beat upbeat, its last measure has...
+    choices:
+    - 3 beats
+    - 4 beats
+    - 5 beats
+    answer: 3 beats

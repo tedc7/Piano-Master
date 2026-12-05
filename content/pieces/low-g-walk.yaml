@@ -1,0 +1,31 @@
+# Curriculum song (Level 1, level-1.bass-g). Original music and words for this app.
+title: "Two G's Walking"
+composer: Piano-Master
+genre: studies
+level: Level 1
+hands: RL
+source:
+  site: Piano-Master
+  url: https://github.com/tedc7/Piano-Master/blob/main/content/pieces/low-g-walk.yaml
+license:
+  composition: original
+  edition: original
+phraseBars: 2
+media:
+  vocal_style: bright friendly male solo voice with very clear words
+  duet: {beats: [[6, 12], [18, 21]], vocal_style: 'warm female vocal, a young woman singing
+    with very clear words'}
+abc: |
+  X:1
+  T:Two G's Walking
+  M:3/4
+  L:1/4
+  Q:1/4=92
+  %%score {RH LH}
+  K:C
+  V:RH clef=treble
+  V:LH clef=bass
+  [V:RH] z3 | z3 | !1!G A B | c3 | z3 | z3 | !3!B A G | z3 |]
+  w: Tre-ble G too, both G's call
+  [V:LH] !5!G,, A,, B,, | C,3 | z3 | z3 | !1!D, C, B,, | A,,3 | z3 | G,,3 |]
+  w: Bass G steps up then step-ping down home.

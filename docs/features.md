@@ -1,12 +1,12 @@
 # Family Piano Tutor — Implemented Features
 
-A summary of what the app does today, as of [architecture](architecture.md) **v0.57** (Nov 27, 2026). The architecture document has the full design; the numbers in brackets, like (§8.1), point to its sections. This page lists only what's built. What's waiting or not started is at the end.
+A summary of what the app does today, as of [architecture](architecture.md) **v0.58** (Dec 3, 2026). The architecture document has the full design; the numbers in brackets, like (§8.1), point to its sections. This page lists only what's built. What's waiting or not started is at the end.
 
 ## At a glance
 
 - A private, family-only piano tutor that runs in a browser on the home network. It needs the family's piano server, but never the internet.
 - It listens to the piano (over USB MIDI, or for now through the microphone), scores every note against the written music, and plans each child's daily practice.
-- It teaches from a skill map of 47 one-idea skills (Level 0). Each skill has a spoken concept lesson and at least 2 practice songs written for it.
+- It teaches from a skill map of one-idea skills: 47 at Level 0 and 37 at Level 1 (v0.58; Level 1 in the app since Dec 4, 2026, once the parent approved all 82 of its songs). Each skill has a spoken concept lesson and at least 2 practice songs written for it.
 - Children see only songs the parent has approved and allowed for them. Every song, its vocal and its backing reach the parent once, in a single review list.
 - The content pipeline runs on a separate dev box with Claude Code and a GPU: song import, sung vocals (YuE2), backings (FluidSynth) and the lesson voice (Kokoro).
 
@@ -24,6 +24,8 @@ A summary of what the app does today, as of [architecture](architecture.md) **v0
 - Vocals on/off, chord symbols on/off and the metronome. Each is a choice the student makes once, and it stays the same for every song.
 - A Rewind button, and the staff can be dragged to any bar. Play then starts from the nearest bar line (v0.55).
 - A section plays once. If it went well it waits at its start with Play ready; if not, the result card appears (v0.48).
+
+**Level 1's marks (v0.58):** staccato dots, accents, slurs, the pedal and words such as rit. are drawn, and the app's piano plays them; from Level 1 only the finger numbers the song's file writes are shown.
 
 **Feedback on the staff:**
 - A wrong key is drawn as a red note head where it was played.
@@ -57,6 +59,8 @@ The scoring rules are fixed and published, so the same playing always earns the 
 - **Latency correction:** a tap-along calibration measures each device's delay, and the result is subtracted from every note time before scoring. The microphone has its own calibration.
 
 ## 3. What the app teaches (§6)
+
+**The Level 1 skill map** (`content/skillmap/level-1.yaml`, v0.58) follows with 37 skills in 10 units: legato, staccato, the pedal and both hands moving together; the treble staff up to G above it and Bass G; intervals from the 2nd to the 5th; half and whole rests; sharps and flats; tonic and dominant; the C chord, I and V7; G position, accents, the upbeat and transposing. Its 83 songs are 72 of our own and 11 arrangements of public-domain tunes, sung half by a woman's voice and half by a man's.
 
 **The Level 0 skill map** (`content/skillmap/prep-a.yaml`) has 47 skills in 9 units, each teaching one idea and labelled Notes, Rhythm, Technique, Theory or Musicianship. The map branches: skills fork and rejoin, so a child can move ahead on one branch while still working on another.
 
@@ -181,6 +185,7 @@ All of the content work runs as Claude Code skills on the dev box. The server on
   - Melismas are bent onto the written notes after the take is chosen (v0.50).
   - Vocals can be joined from two takes (v0.55).
   - Curriculum songs get a vocal alone, with no backing (v0.30).
+  - A woman's or a man's voice, chosen per song, and a voice check on every take (v0.58).
 - **Lesson voice (`lesson-voice`, §10.5):** Kokoro-82M (Heart at 80% speed) records every lesson line ahead of time. Whisper checks each recording, a lexicon fixes words said wrong, and the recordings are stored in Git LFS.
 - **Intake and staging (§10.7):**
   - Intake checks are deterministic: the format, the range, the licence whitelist and a new id.
@@ -254,9 +259,10 @@ All of the content work runs as Claude Code skills on the dev box. The server on
 - fair ratings over 10 test plays;
 - the held-note and Loud and soft scorers in real use.
 
-**Still to do at Level 0:**
+**Still to do at Level 0 and Level 1:**
 - a piano teacher's check of the map;
-- the Prep B map;
+- Level 1's songs through the Review list, then its map deployed;
+- scoring legato, staccato and the pedal (the marks are drawn and played since v0.58);
 - fading the next-key hint as levels rise;
 - varying the song a Review item uses;
 - a first sight-reading generator;

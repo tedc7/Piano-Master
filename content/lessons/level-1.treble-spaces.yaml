@@ -1,0 +1,48 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.treble-spaces, in our own words: one concept, one Explain.
+# Type: Notes. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.treble-spaces
+title: The treble spaces F, A, C and E
+cards:
+- kind: explain
+  text: 'The four spaces of the treble staff, from the bottom up, spell the word FACE: F, A, C and E. The C in the
+    third space is Treble C, an octave above Middle C.'
+  say: 'The four spaces of the treble staff, from the bottom up, spell the word face: F, A, C and E. The C in the
+    third space is Treble C, an octave above Middle C.'
+- kind: show
+  text: 'The spaces, bottom to top: F, A, C, E.'
+  notes: F4 A4 C5 E5
+  fingers:
+  - 1
+  - 3
+  - 5
+  - 5
+  hand: R
+- kind: hear
+  text: F, A, C, E, skipping up the spaces.
+  play: F4 A4 C5 E5:2
+  tempo: 88
+- kind: try
+  text: Play F, A, C with right-hand fingers 1, 3, 5.
+  notes: F4 A4 C5
+  fingers:
+  - 1
+  - 3
+  - 5
+  hand: R
+- kind: echo
+  text: Listen, then play it back.
+  play: C5 A4 F4 A4 C5
+  tempo: 80
+- kind: check
+  questions:
+  - text: The treble spaces spell...
+    choices:
+    - FACE
+    - EGBDF
+    - CAGE
+    answer: FACE
+  - text: Find Treble C, in the third space.
+    answer: C5
+  - text: Find E, in the top space.
+    answer: E5

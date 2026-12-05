@@ -1,0 +1,39 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.fourths, in our own words: one concept, one Explain.
+# Type: Theory. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.fourths
+title: The 4th
+cards:
+- kind: explain
+  text: A 4th spans four letters, like C up to F. On the staff it goes from a line to a space, or a space to a line,
+    with two notes between. Count the first and last notes too.
+- kind: show
+  text: 'C, D, E, F: from C to F is a 4th.'
+  notes: C4 F4
+  fingers:
+  - 1
+  - 4
+  hand: R
+- kind: hear
+  text: '4ths: C to F, D to G, then together.'
+  play: C4 F4 D4 G4 [C4,F4]:2
+  tempo: 96
+- kind: try
+  text: Play C up to F with fingers 1 and 4, then together.
+  notes: C4 F4 [C4,F4]
+  fingers:
+  - 1
+  - 4
+  - 1
+  hand: R
+- kind: check
+  questions:
+  - text: Play a 4th up from C.
+    answer: F4
+  - text: Play a 4th up from D.
+    answer: G4
+  - text: A 4th goes from a line to a...
+    choices:
+    - Space
+    - Line
+    answer: Space

@@ -1,0 +1,49 @@
+# Concept lesson (arch §3 "Teaching concepts", §6.9) for level-1.transposing, in our own words: one concept, one Explain.
+# Type: Musicianship. Notes: C4, F#3; ":2" makes a note 2 beats; r is a silence in what the app plays;
+# [C4,E4] is two notes at once; `level` on a Hear card is how hard the app's piano plays it (0 to 1).
+skill: level-1.transposing
+title: Transposing
+cards:
+- kind: explain
+  text: 'Transposing means playing the same song starting on a different note. Put your hand in G position, play
+    with the same fingers, and read the steps and skips: the song sounds the same, only higher.'
+- kind: hear
+  text: A tune in C position.
+  play: C4 D4 E4 C4 G4:2
+  tempo: 92
+  contrast:
+    text: The same tune, transposed to G.
+    play: G4 A4 B4 G4 D5:2
+- kind: try
+  text: Play this tune in C position.
+  notes: C4 D4 E4 C4 G4
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 1
+  - 5
+  hand: R
+- kind: try
+  text: 'Now transpose it to G: the same fingers, starting on G.'
+  notes: G4 A4 B4 G4 D5
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 1
+  - 5
+  hand: R
+- kind: check
+  questions:
+  - text: When you transpose a song, the fingers...
+    choices:
+    - Stay the same
+    - All change
+    answer: Stay the same
+  - text: Transposed to G, a tune that starts on C starts on...
+    choices:
+    - G
+    - D
+    - C
+    answer: G

@@ -15,7 +15,7 @@ export const WINDOWS_BY_BAND: Record<string, Windows> = {
 
 export function levelBand(level: string | undefined): string {
   const m = /level\s*(\d+)/i.exec(level ?? "");
-  if (!m) return "prep";                 // Prep B (and test pieces)
+  if (!m) return "prep";                 // no level number (test pieces)
   const n = Number(m[1]);
   return n === 0 ? "prep" : n <= 2 ? "1-2" : n <= 4 ? "3-4" : "5+";   // Level 0 is the first level (v0.57)
 }
