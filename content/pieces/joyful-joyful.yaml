@@ -14,6 +14,8 @@ song: joyful-joyful
 songTitle: "Joyful, Joyful"
 version: On the staff
 phraseBars: 2
+media:
+  backing: none            # a vocal only, like the other curriculum songs: the app's own piano plays the music
 abc: |
   X:1
   T:Joyful, Joyful

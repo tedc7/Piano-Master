@@ -25,25 +25,124 @@
  "hands": "R",
  "id": "joyful-joyful",
  "info": {
+  "checks": {
+   "bleedDb": -33.9,
+   "firstWordSung": true,
+   "flags": [],
+   "grid100": {
+    "median_ms": 3.2,
+    "p95_ms": 35.1,
+    "share_over_50ms": 0.0,
+    "windows": 35
+   },
+   "grid50": {
+    "median_ms": 15.1,
+    "p95_ms": 74.1,
+    "share_over_50ms": 0.143,
+    "windows": 35
+   },
+   "heard": "Joyful, joyful, we adore Thee, God of glory, Lord of love Hearts unfold like flows before Thee, opening to the sun above",
+   "melodyStretches": [],
+   "notesOnPitch": 0.967,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -2.5,
+   "voice": null,
+   "wordStretches": [],
+   "wordsHeard": 0.989,
+   "wordsOff": 0.045,
+   "worstPhraseMs": 8.8
+  },
+  "engine": "YuE2 vocal",
+  "flags": [
+   "no `tempoSource`: say where the 100% tempo came from (a metronome mark or recordings)"
+  ],
   "hands": "R",
   "level": "Level 0",
   "license": {
    "composition": "public-domain",
    "edition": "original (our own arrangement)"
   },
-  "seeded": true,
+  "lyrics": "1. Joyful, joyful, we adore Thee, God of glory, Lord of love; hearts unfold like flow'rs before Thee, op'ning to the sun above.",
+  "notes": [
+   "Curriculum song (Level 0, prep-a.d-e-f). Ode to Joy, Ludwig van Beethoven (1824); words Henry van Dyke (1907); public domain. Our own arrangement."
+  ],
   "songTitle": "Joyful, Joyful",
   "source": {
    "site": "Piano-Master",
    "url": "https://github.com/tedc7/Piano-Master/blob/main/content/pieces/joyful-joyful.yaml"
   },
+  "sourceIds": [],
   "version": "On the staff"
  },
  "keyboardSize": 61,
  "kind": "song",
  "level": "Level 0",
  "mapPoint": 270,
- "media": null,
+ "media": {
+  "bpm": 100.0,
+  "check": {
+   "bleedDb": -33.9,
+   "firstWordSung": true,
+   "flags": [],
+   "grid100": {
+    "median_ms": 3.2,
+    "p95_ms": 35.1,
+    "share_over_50ms": 0.0,
+    "windows": 35
+   },
+   "grid50": {
+    "median_ms": 15.1,
+    "p95_ms": 74.1,
+    "share_over_50ms": 0.143,
+    "windows": 35
+   },
+   "heard": "Joyful, joyful, we adore Thee, God of glory, Lord of love Hearts unfold like flows before Thee, opening to the sun above",
+   "melodyStretches": [],
+   "notesOnPitch": 0.967,
+   "pass": true,
+   "reasons": [],
+   "tuningCents": -2.5,
+   "voice": null,
+   "wordStretches": [],
+   "wordsHeard": 0.989,
+   "wordsOff": 0.045,
+   "worstPhraseMs": 8.8
+  },
+  "engine": "YuE2 vocal",
+  "padBeats": 4.0,
+  "presets": {
+   "100": {
+    "ratio": 1.0,
+    "vocals": {
+     "bytes": 461760,
+     "url": "/api/library/media/joyful-joyful/vocals_100.mp3"
+    }
+   },
+   "50": {
+    "ratio": 0.5,
+    "vocals": {
+     "bytes": 922560,
+     "url": "/api/library/media/joyful-joyful/vocals_50.mp3"
+    }
+   },
+   "75": {
+    "ratio": 0.75,
+    "vocals": {
+     "bytes": 615360,
+     "url": "/api/library/media/joyful-joyful/vocals_75.mp3"
+    }
+   },
+   "90": {
+    "ratio": 0.9,
+    "vocals": {
+     "bytes": 513120,
+     "url": "/api/library/media/joyful-joyful/vocals_90.mp3"
+    }
+   }
+  },
+  "take": "joyful-joyful-s1 (dtw)"
+ },
  "notation": {
   "chordSymbols": [],
   "graces": [],
