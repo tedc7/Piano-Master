@@ -703,3 +703,16 @@ unit. What came up:
     "skip"; the one take with every word right (take 12) failed on pitch. The line the parent named
     became "hop through the town" (four syllables, as before). Read the heard words of a passing
     take, not only its scores.
+19. **Two curriculum songs with words had never had a vocal.** Hot Cross Buns and Joyful, Joyful
+    (Level 0) date from before the media skill (M1) and were never rendered. Nothing in the build or
+    the review list points out a song with words and no media, so the gap went unnoticed until the
+    parent asked about it (Dec 5, 2026). The two wordless warm-ups (Quick Fist, Tied Pattern) need no
+    vocal. Both were rendered and passed on the first two takes. Being live, they could only go back
+    to the review list after the parent's Needs improvement on each: intake refuses a library id
+    without an open update request. A content-build warning for a song with words and no
+    `content/media/<id>/` would catch the next one.
+    The first requests landed on the wrong versions: tapping a song's card opens its
+    furthest-along version (here Left hand, Letter names), so Needs improvement under Song and
+    settings asked for those, with the note "All versions need vocals". A request covers one version
+    only; the version buttons under the card open the others. The card's "with singing" also speaks
+    for that one version, which hid the missing vocals.

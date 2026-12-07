@@ -2121,7 +2121,7 @@
    ],
    "genre": "kids",
    "hands": "R",
-   "hasMedia": false,
+   "hasMedia": true,
    "id": "hot-cross-buns",
    "keyboardSize": 61,
    "kind": "song",
@@ -2170,6 +2170,7 @@
    "tempo": 100,
    "timeSig": "4/4",
    "title": "Hot Cross Buns",
+   "updatedAt": "2026-12-06T07:58:46+00:00",
    "version": "Right hand",
    "words": "Hot cross buns, hot cross buns, one a penny, two a penny, hot cross buns!"
   },
@@ -5229,7 +5230,7 @@
    ],
    "genre": "classical",
    "hands": "R",
-   "hasMedia": false,
+   "hasMedia": true,
    "id": "joyful-joyful",
    "keyboardSize": 61,
    "kind": "song",
@@ -5293,6 +5294,7 @@
    "tempo": 100,
    "timeSig": "4/4",
    "title": "Joyful, Joyful",
+   "updatedAt": "2026-12-06T07:59:13+00:00",
    "version": "On the staff",
    "words": "Joyful, joyful, we adore Thee, God of glory, Lord of love; hearts unfold like flow'rs before Thee, op'ning to the sun above."
   },
