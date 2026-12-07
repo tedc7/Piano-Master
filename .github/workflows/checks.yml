@@ -1,0 +1,52 @@
+# The checks tools/deploy.sh runs before a deploy, run on every pull request and on main (arch
+# §11.4, v0.62), so a change is tested before another family's server pulls it. Nothing here
+# reaches a piano server or needs a secret. The songs' stems (Git LFS) aren't fetched: no check
+# reads them.
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"          # the API image's version (api/Dockerfile)
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: client/package-lock.json
+      - name: Set up the tools, as a new install does (docs/install-guide.md)
+        run: tools/setup.sh --no-browser
+      - name: Build the content (the skill map's and every song's checks)
+        run: tools/.venv/bin/python tools/build_content.py
+      - name: Content and tool tests
+        run: tools/.venv/bin/python -m pytest -q tools/tests
+      - name: App API tests (the lesson engine, the library, the practice simulator)
+        run: cd api && ../tools/.venv/bin/python -m pytest -q tests
+      - name: Client type check, tests and build
+        run: cd client && npm run --silent check && npm run --silent test && npm run --silent build
+      - name: Build the API's image and start it, as the piano server does
+        run: |
+          docker build -q -t piano-api api
+          docker run -d --name piano-api -e PIANO_DB=/tmp/piano.db -p 127.0.0.1:8000:8000 piano-api
+          for i in $(seq 30); do
+            if curl -fsS http://127.0.0.1:8000/api/health; then exit 0; fi
+            sleep 1
+          done
+          docker logs piano-api
+          exit 1

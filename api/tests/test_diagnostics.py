@@ -226,7 +226,7 @@ def test_the_api_stores_note_results_and_serves_the_remedy_drill(client, parent,
         a = attempt(studentId=sid, pieceId="tune", startedAt=when, noteResults=[[i, None if i in miss else 5.0] for i in range(len(TUNE_NOTA["notes"]))],
                     noteErrors=[{"kind": "wrong", "beat": 3, "pitch": 67, "expected": 65, "hand": "R", "bar": 1}] * len(miss))
         assert client.post("/api/attempts", json=a).status_code == 201
-    stored = client.get(f"/api/attempts/{a['id']}").json()
+    stored = client.get(f"/api/attempts/{a['id']}", headers=parent).json()
     assert stored["noteResults"][0] == [0, 5.0]
     s = client.get(f"/api/students/{sid}/state").json()["session"]
     focus = [i for i in s["items"] if i["reason"] == "Focus"]

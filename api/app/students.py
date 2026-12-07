@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import json
 import uuid
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from typing import Any, Literal
 
 from fastapi import APIRouter, Depends, Header, HTTPException, Path, Query
@@ -41,6 +41,33 @@ def today() -> date:
 
 def local_day(ts: datetime) -> date:
     return ts.astimezone().date()
+
+
+WRITE_DAYS = 90                # how long a client write's id is remembered (a resend is days late at most)
+
+
+def day_of(at: datetime | None) -> date:
+    """The day something from a device's outbox happened (v0.62): when the device says it did, as
+    with an attempt's startedAt, since it may arrive after a Wi-Fi drop. Never a day to come."""
+    t = today()
+    return t if at is None else min(local_day(at), t)
+
+
+def written(con, write_id: str | None, student_id: str) -> dict | None:
+    """What a client write was answered the first time, if this is a resend of it."""
+    if not write_id:
+        return None
+    r = con.execute("SELECT response FROM client_writes WHERE id = ? AND student_id = ?", (write_id, student_id)).fetchone()
+    return json.loads(r["response"]) if r else None
+
+
+def remember(con, write_id: str | None, student_id: str, kind: str, response: dict) -> None:
+    if not write_id:
+        return
+    now = datetime.now(timezone.utc)
+    con.execute("INSERT OR REPLACE INTO client_writes (id, student_id, kind, received_at, response) VALUES (?, ?, ?, ?, ?)",
+                (write_id, student_id, kind, now.isoformat(), json.dumps(response)))
+    con.execute("DELETE FROM client_writes WHERE received_at < ?", ((now - timedelta(days=WRITE_DAYS)).isoformat(),))
 
 
 def settings_of(raw: str | None) -> dict[str, Any]:
@@ -120,6 +147,10 @@ class CheckIn(BaseModel):
 
 
 class LessonDoneIn(BaseModel):
+    """`id` and `at` come from the device's outbox (v0.62): the id makes a resend harmless, and
+    `at` is when the lesson was finished, which may be before a Wi-Fi drop ended."""
+    id: str | None = Field(None, pattern=UUID)
+    at: datetime | None = None
     itemId: str | None = Field(None, max_length=40)
     seconds: float = Field(0, ge=0, le=3600)
     deviceId: str | None = Field(None, pattern=UUID)
@@ -128,6 +159,7 @@ class LessonDoneIn(BaseModel):
 
 class SkipIn(BaseModel):
     itemId: str = Field(max_length=40)
+    at: datetime | None = None          # when it was skipped (the outbox, v0.62)
 
 
 # ------------------------------------------------------------------------------ students (M4)
@@ -283,13 +315,17 @@ def lesson_done(student_id: str, skill_id: str, body: LessonDoneIn):
         c = library.content_for(con, student_id, c)
         with db.transaction(con):
             get_student(con, student_id)
+            again = written(con, body.id, student_id)
+            if again is not None:
+                return again                  # an outbox resend: already counted
             try:
-                out = engine.lesson_done(con, c, student_id, skill_id, today(), body.itemId, body.seconds,
+                out = engine.lesson_done(con, c, student_id, skill_id, day_of(body.at), body.itemId, body.seconds,
                                          caps_for(con, body.deviceId),
                                          (body.check.questions, body.check.points) if body.check else None)
             except KeyError:
                 raise HTTPException(404, "no such skill")
             out["awards"] = awards.check(con, c, student_id, today())    # a theory skill passes here
+            remember(con, body.id, student_id, "lesson", out)
             return out
     finally:
         con.close()
@@ -301,9 +337,9 @@ def skip(student_id: str, body: SkipIn):
     try:
         with db.transaction(con):
             get_student(con, student_id)
-            s = engine.skip_item(con, student_id, body.itemId, today())
+            s = engine.skip_item(con, student_id, body.itemId, day_of(body.at))
             if s is None:
-                raise HTTPException(404, "no session today")
+                raise HTTPException(404, "no session that day")
             return {"session": s}
     finally:
         con.close()

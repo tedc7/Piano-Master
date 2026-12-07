@@ -1,6 +1,6 @@
 # Family Piano Tutor — Implemented Features
 
-A summary of what the app does today, as of [architecture](architecture.md) **v0.58** (Dec 3, 2026). The architecture document has the full design; the numbers in brackets, like (§8.1), point to its sections. This page lists only what's built. What's waiting or not started is at the end.
+A summary of what the app does today, as of [architecture](architecture.md) **v0.62** (Dec 7, 2026). The architecture document has the full design; the numbers in brackets, like (§8.1), point to its sections. This page lists only what's built. What's waiting or not started is at the end.
 
 ## At a glance
 
@@ -40,7 +40,7 @@ A summary of what the app does today, as of [architecture](architecture.md) **v0
 - A reminder appears when MIDIWeb Browser's full-screen mode is off.
 - Nothing a child taps is placed in the top strip, where taps don't register in full-screen mode.
 - Back returns to the screen that opened the song, as it was left.
-- A play finished during a Wi-Fi drop waits in a small outbox and is sent when the connection returns.
+- A play, a concept lesson or a skip finished during a Wi-Fi drop waits in the outbox and is sent, in order, when the connection returns (v0.62). If the browser's storage is full, it is still sent, and Config › App status says so.
 
 ## 2. Scoring (§7)
 
@@ -227,10 +227,13 @@ All of the content work runs as Claude Code skills on the dev box. The server on
 - **Backup:**
   - The database, the library and staging are backed up together every night.
   - A restore test passed on Oct 5, 2026.
+  - Before a database migration, the API copies the database to `snapshots/` on the server and keeps the newest three (v0.62).
 - **Fresh install:**
   - The approved curriculum songs are kept in the repo (`content/library/`, 111 songs, with stems in Git LFS).
   - `tools/fresh_install.sh` rebuilds a server from the repo.
 - **Logging:** the client sends its logs to the server, and parent mode shows a "Recent problems" list.
+- **Reading what was recorded (v0.62):** attempts, the client log and the microphone's recordings need the parent's PIN or the dev box's own key (`tools/dev_key.sh`, `tools/api_get.py`); recordings are files on the server, not rows in the log.
+- **Versions and checks (v0.62):** a deploy stamps the app and the API with one build version (the architecture's version and the git commit); every API package is pinned; GitHub runs the deploy's checks on every pull request.
 
 ## 11. Another family's install (§11.7, v0.51)
 

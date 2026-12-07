@@ -1,8 +1,9 @@
 // A recording for tuning the microphone input (arch §4 "Microphone input"): what the microphone
 // hears and what the app played meanwhile, with the keys the app heard, sent to the piano
-// server's client log in 5-second parts for tools/mic_recording.py and tools/mic_replay.ts. Made
-// from the piano check, or from the Play screen's settings sheet while a song plays; it carries on
-// when the sheet closes.
+// server in 5-second parts for tools/mic_recording.py and tools/mic_replay.ts. Each part is a
+// file there (v0.62; until then an entry in the client log), sent with the parent's session and
+// read only with that or the dev box's key. Made from the piano check, or from the Play screen's
+// settings sheet while a song plays; it carries on when the sheet closes.
 import { api } from "./api";
 import { app } from "./app.svelte.js";
 
@@ -50,11 +51,16 @@ class MicRecorder {
     const per = rate * 5, parts = Math.ceil(mic.length / per);
     for (let k = 0; k < parts; k++) {
       const count = Math.min(per, mic.length - k * per);
-      const ok = await api.logNow("mic recording", {
-        id, part: k, parts, rate, pcm16: base64(mic, k * per, count), out16: base64(out, k * per, Math.min(count, out.length - k * per)),
+      const ok = await api.sendRecordingPart(id, k, {
+        parts, rate, pcm16: base64(mic, k * per, count), out16: base64(out, k * per, Math.min(count, out.length - k * per)),
         ...(k === 0 && { keys: rec.keys, settings: rec.settings, context }),
       });
-      if (!ok) { this.state = "failed"; this.note = `Sending part ${k + 1} of ${parts} failed: try again.`; return; }
+      if (!ok) {
+        this.state = "failed";
+        this.note = app.parentMode ? `Sending part ${k + 1} of ${parts} failed: try again.`
+          : "Parent mode ended before it was sent: enter the PIN and record again.";
+        return;
+      }
       this.progress = (k + 1) / parts;
     }
     this.state = "sent";

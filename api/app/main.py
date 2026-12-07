@@ -2,25 +2,43 @@
 parent.py and students.py) parent login, students and the lesson engine.
 
 Serves everything under /api (Caddy passes the prefix through). Home network only, behind Caddy;
-student functions need no login (§11.1); parent functions need a parent session.
+student functions need no login (§11.1); parent functions need a parent session. Reading what was
+recorded (attempts, the client log, microphone recordings) needs the parent's session or a dev
+key (devkeys.py, v0.62).
 """
 from __future__ import annotations
 
 import html
 import logging
 import json
+import os
 import re
+import zlib
 from contextlib import asynccontextmanager
 from datetime import datetime, timedelta, timezone
 from typing import Any, Literal
 
-from fastapi import FastAPI, Header, HTTPException, Query, Request, Response
+from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request, Response
 from fastapi.responses import HTMLResponse, JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 
-from . import content, db, library, parent, songtools, students
+from pathlib import Path
 
-VERSION = "0.6.0"
+from . import content, db, devkeys, library, parent, recordings, songtools, students
+from .devkeys import require_reader
+
+
+def build_version() -> str:
+    """The build this is (v0.62): the architecture's version and the git commit it was deployed
+    from, written by tools/deploy.sh into app/build.json ("0.62+1a2b3c4"; ".dirty" when the tree
+    had uncommitted changes). "dev" when run from the repo."""
+    try:
+        return str(json.loads((Path(__file__).resolve().parent / "build.json").read_text())["version"])
+    except (OSError, ValueError, KeyError):
+        return "dev"
+
+
+VERSION = build_version()
 log = logging.getLogger("piano.api")
 MAX_BODY = 4 * 1024 * 1024          # an attempt with every key press is well under this
 MAX_PACKAGE = 32 * 1024 * 1024      # a Skill API package: every piece's notation (its stems come one file at a time)
@@ -43,11 +61,15 @@ async def lifespan(_app: FastAPI):
     yield
 
 
+# The interactive docs load their script from the internet and list every route, so the piano
+# server doesn't serve them (v0.62); PIANO_API_DOCS=1 turns them on for development.
+DOCS = bool(os.environ.get("PIANO_API_DOCS"))
 app = FastAPI(title="Piano App API", version=VERSION, lifespan=lifespan,
-              docs_url="/api/docs", openapi_url="/api/openapi.json", redoc_url=None)
+              docs_url="/api/docs" if DOCS else None, openapi_url="/api/openapi.json" if DOCS else None, redoc_url=None)
 app.include_router(parent.router)
 app.include_router(students.router)
 app.include_router(library.router)
+app.include_router(recordings.router)
 
 
 @app.middleware("http")
@@ -67,6 +89,18 @@ def now() -> str:
 
 def dumps(v: Any) -> str | None:
     return None if v is None else json.dumps(v, separators=(",", ":"))
+
+
+def pack(v: Any) -> bytes:
+    """An attempt's key presses as they're stored since v0.62: JSON, compressed (about a tenth the
+    size). Only an opened attempt reads them."""
+    return zlib.compress(json.dumps(v, separators=(",", ":")).encode(), 6)
+
+
+def unpack(v: Any) -> Any:
+    if v is None or v == "":
+        return None
+    return json.loads(zlib.decompress(v) if isinstance(v, (bytes, memoryview)) else v)
 
 
 # ------------------------------------------------------------------------------------ models
@@ -164,54 +198,38 @@ def stars_text(v: float | None) -> str:
 
 @app.get("/api/", response_class=HTMLResponse)
 def index():
-    """A page for people: what the API is, recent attempts and problems, and the JSON endpoints."""
+    """A page for people: what the API is and how much it holds. What was recorded (attempts, the
+    client log) is the parent's and the dev box's to read (v0.62), so it isn't listed here."""
     con = db.connect()
     try:
-        attempts = con.execute(
-            "SELECT started_at, piece_id, mode, tempo_preset, completed, accuracy_stars, timing_stars, conditions_factor, "
-            "raw_accuracy, id FROM attempts ORDER BY started_at DESC LIMIT 25").fetchall()
         counts = con.execute("SELECT COUNT(*), COUNT(DISTINCT device_id) FROM attempts").fetchone()
         devices = con.execute("SELECT COUNT(*) FROM devices").fetchone()[0]
         kids = con.execute("SELECT COUNT(*) FROM students WHERE status = 'active'").fetchone()[0]
-        problems = con.execute(
-            "SELECT time, level, message FROM client_logs WHERE level != 'info' ORDER BY id DESC LIMIT 10").fetchall()
+        problems = con.execute("SELECT COUNT(*) FROM client_logs WHERE level != 'info' AND received_at >= ?",
+                               ((datetime.now(timezone.utc) - timedelta(days=7)).isoformat(),)).fetchone()[0]
     finally:
         con.close()
     e = html.escape
     c = content.load()
     cv = c.version if c else None
-    rows = "".join(
-        f"<tr><td>{e(local_time(a['started_at']))}</td><td>{e(a['piece_id'])}</td><td>{e(a['mode'])}</td>"
-        f"<td>{e(a['tempo_preset'])}%</td><td>{'done' if a['completed'] else 'stopped'}</td>"
-        f"<td class=s>{stars_text(a['accuracy_stars'])}</td><td class=s>{stars_text(a['timing_stars'])}</td>"
-        f"<td>{a['raw_accuracy'] * 100:.0f}% × {a['conditions_factor']:.2f}</td>"
-        f"<td><a href='attempts/{e(a['id'])}'>json</a></td></tr>"
-        for a in attempts) or "<tr><td colspan=9>No attempts yet: they arrive when a piece is played in Play or Loop mode.</td></tr>"
-    probs = "".join(f"<li>{e(local_time(x['time']))} <b>{e(x['level'])}</b> {e(x['message'])}</li>" for x in problems) \
-        or "<li>None</li>"
     return f"""<!doctype html><html lang=en><head><meta charset=utf-8>
 <meta name=viewport content="width=device-width, initial-scale=1"><title>Piano App API</title>
 <style>
  body {{ font: 16px/1.4 -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px; color: #1f1f24; background: #f7f5f0; }}
- table {{ border-collapse: collapse; background: #fff; }} td, th {{ padding: 6px 10px; border-bottom: 1px solid #e2dfd7; text-align: left; }}
- .s {{ color: #d99a00; white-space: nowrap; }} code {{ background: #ecebe6; padding: 1px 5px; border-radius: 4px; }}
+ code {{ background: #ecebe6; padding: 1px 5px; border-radius: 4px; }}
  .muted {{ color: #6c6a72; }}
 </style></head><body>
 <h1>Piano App API</h1>
-<p>Version {VERSION}, database schema {schema_version}, content {e(cv or "not deployed")}. {kids} student(s);
-{counts[0]} attempts from {counts[1]} device(s); {devices} device(s) registered.
+<p>Version {e(VERSION)}, database schema {schema_version}, content {e(cv or "not deployed")}. {kids} student(s);
+{counts[0]} attempts from {counts[1]} device(s); {devices} device(s) registered; {problems} client warning(s) and error(s) in the last 7 days.
 The app itself is at <a href="/app/">/app/</a>.</p>
-<h2>Recent attempts</h2>
-<table><tr><th>Started</th><th>Piece</th><th>Mode</th><th>Tempo</th><th></th><th>Notes</th><th>Timing</th><th>Accuracy × aids</th><th></th></tr>{rows}</table>
-<h2>Recent problems (client warnings and errors)</h2><ul>{probs}</ul>
-<h2>Endpoints (JSON)</h2>
+<h2>Where to read more</h2>
 <ul>
- <li><a href="health">GET /api/health</a></li>
- <li><a href="attempts">GET /api/attempts</a> <span class=muted>?piece_id=… &amp;device_id=… &amp;student_id=… &amp;limit=…</span>, and <code>GET /api/attempts/&lt;id&gt;</code> with every key press</li>
- <li><a href="students">GET /api/students</a>, and per student <code>/state</code> (skills and today's session) and <code>/progress</code></li>
- <li><a href="logs">GET /api/logs</a> <span class=muted>?level=error</span></li>
- <li><code>POST /api/attempts</code>, <code>PUT /api/devices/&lt;id&gt;</code>, <code>POST /api/logs</code>: used by the app</li>
- <li><a href="docs">Interactive docs</a> <span class=muted>(loads its script from the internet)</span></li>
+ <li><a href="health">GET /api/health</a> <span class=muted>(open: versions only)</span></li>
+ <li>In the app, with the parent's PIN: <b>Config › App status</b> (recent problems) and <b>Reports</b> (each child's plays).</li>
+ <li>From the dev box, with its dev key: <code>tools/api_get.py /attempts</code>, <code>/attempts/&lt;id&gt;</code> (every key press),
+  <code>/logs?level=error</code>, <code>/recordings</code>. The key is made on this server:
+  <code>python -m app.admin dev-key NAME</code> in the API container.</li>
 </ul>
 </body></html>"""
 
@@ -300,7 +318,7 @@ def post_attempt(a: AttemptIn, response: Response):
                  dumps(a.conditions.model_dump()), e.factor, e.rawAccuracy, e.rawTiming, e.accuracy, e.timing,
                  e.accuracyStars, e.timingStars, a.latencyOffsetMs, a.displayOffsetMs, dumps(a.section),
                  dumps(a.perPhraseErrors), dumps(a.noteErrors), dumps(a.tricky), dumps(e.model_dump()),
-                 dumps(a.rawEvents), dumps(a.passes), a.clientVersion, a.skillId, a.itemId, dumps(a.noteResults)),
+                 pack(a.rawEvents), dumps(a.passes), a.clientVersion, a.skillId, a.itemId, dumps(a.noteResults)),
             )
             effects = students.after_attempt(con, a.studentId, a, content.load()) if a.studentId else None
         return {"id": a.id, "stored": True, "effects": effects}
@@ -325,16 +343,17 @@ def attempt_out(row, full: bool) -> dict:
     }
     if full:
         for col, key in (("conditions", "conditions"), ("section", "section"), ("per_phrase_errors", "perPhraseErrors"),
-                         ("note_errors", "noteErrors"), ("evaluation", "evaluation"), ("raw_events", "rawEvents"),
+                         ("note_errors", "noteErrors"), ("evaluation", "evaluation"),
                          ("passes", "passes"), ("note_results", "noteResults")):
             out[key] = json.loads(row[col]) if row[col] else None
+        out["rawEvents"] = unpack(row["raw_events"])
         out.update({"arrangementId": row["arrangement_id"], "contentVersion": row["content_version"],
                     "receivedAt": row["received_at"], "latencyOffsetMs": row["latency_offset_ms"],
                     "displayOffsetMs": row["display_offset_ms"], "clientVersion": row["client_version"]})
     return out
 
 
-@app.get("/api/attempts")
+@app.get("/api/attempts", dependencies=[Depends(require_reader)])
 def list_attempts(piece_id: str | None = Query(None, pattern=SLUG), device_id: str | None = Query(None, pattern=UUID),
                   student_id: str | None = Query(None, pattern=UUID), limit: int = Query(50, ge=1, le=500)):
     where, args = [], []
@@ -353,7 +372,7 @@ def list_attempts(piece_id: str | None = Query(None, pattern=SLUG), device_id: s
         con.close()
 
 
-@app.get("/api/attempts/{attempt_id}")
+@app.get("/api/attempts/{attempt_id}", dependencies=[Depends(require_reader)])
 def get_attempt(attempt_id: str):
     con = db.connect()
     try:
@@ -382,7 +401,7 @@ def post_logs(body: LogsIn):
         con.close()
 
 
-@app.get("/api/logs")
+@app.get("/api/logs", dependencies=[Depends(require_reader)])
 def list_logs(level: Literal["info", "warning", "error"] | None = None, limit: int = Query(100, ge=1, le=1000)):
     con = db.connect()
     try:

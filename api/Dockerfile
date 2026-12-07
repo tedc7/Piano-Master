@@ -1,6 +1,8 @@
 # Piano App API (arch §4, §5). Built and started on the piano server by piano-api-redeploy;
 # the compose file runs it as uid 10001 with the database under /data (PIANO_DB).
-FROM python:3.12-slim
+# Python 3.13: the version the dev box's tests and the pull-request checks run on (v0.62), and
+# requirements.txt pins every package, so what was tested is what runs here.
+FROM python:3.13-slim
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
 WORKDIR /srv
 COPY requirements.txt .

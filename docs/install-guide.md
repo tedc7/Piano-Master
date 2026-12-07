@@ -338,7 +338,12 @@ tools/deploy.sh                                         # tests, builds, deploys
 ```
 
 - The API's database changes (migrations) run by themselves when it starts. There's no going back
-  to an older version except by restoring the backup.
+  to an older version except by restoring a copy from before. The API makes one itself just before
+  it changes the database, in `/opt/piano/data/snapshots/` (the newest three are kept), and
+  `tools/deploy.sh` says so if the API doesn't come back up. To go back to it: stop `piano-api`,
+  move `piano.db` (and any `piano.db-wal`, `piano.db-shm`) aside, copy the snapshot in as
+  `piano.db` (10001:10001), check out the version from before in the repository and deploy it. The
+  nightly backup is still the one that survives a failed disk: take it first, as above.
 - Then tell the parent to open **Config › Review list**. *Songs from the app* says what's new: new
   songs, and **updates** to songs they have (a fixed vocal, corrected notes). An update shows what
   changed, the children keep the old version until the parent approves it, and approving keeps
@@ -363,6 +368,7 @@ tools/deploy.sh                                         # tests, builds, deploys
 | "Microphone silent" | Another app (a call, Siri) has the microphone: close it, or reload |
 | A song is wrong (a note, a word, the vocal) | Note the song and the bar; it goes to the maintainers (§1's rules) |
 | Today's Practice says songs are waiting | Config › Review list: songs from the app to bring in and approve |
+| Something went wrong in the app and the parent asks you to look | The app's own log of problems. The parent sees the latest in **Config › App status**. To read it yourself: `tools/dev_key.sh` once (it makes a read-only key on the server; it may ask for the sudo password), then `tools/.venv/bin/python tools/api_get.py "/logs?level=error&limit=20"`. It holds nothing but the app's own events; keep it on this machine (§1's rules) |
 
 ## 12. What this app is
 

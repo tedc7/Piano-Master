@@ -11,7 +11,6 @@ from __future__ import annotations
 
 import json
 import sys
-import urllib.request
 from pathlib import Path
 
 import server_config as sc
@@ -21,8 +20,8 @@ OUT = ROOT / "client" / "tests" / "fixtures"
 
 
 def get(path: str):
-    with urllib.request.urlopen(sc.server() + "/api" + path, context=sc.ssl_context(), timeout=10) as r:
-        return json.load(r)
+    """Attempts are read with this machine's dev key (v0.62, tools/dev_key.sh)."""
+    return sc.api_get(path, timeout=10)
 
 
 def passes_of(a) -> list[list[dict]]:

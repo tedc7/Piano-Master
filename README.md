@@ -122,6 +122,26 @@ the result it should get, replayed through the same code as live play. Turn a re
 one with `tools/.venv/bin/python tools/fixture_from_attempt.py` (lists recent attempts), then
 `... fixture_from_attempt.py <id> <name>`, and review the expected stars before committing.
 
+**Every pull request** runs the same checks on GitHub (`.github/workflows/checks.yml`, arch §11.4):
+the content build, the tool and API tests, the client's type check, tests and build, and the API's
+image built and started. The API's packages are all pinned in `api/requirements.txt`, made from
+`api/requirements.in` (which says how to update one).
+
+## Reading what the app recorded
+
+Attempts with their key presses, the client log and the microphone's recordings are read only
+with the parent's PIN (in the app: Config > App status, Reports) or with this machine's **dev key**
+(arch §11.1). Make the key once; it is created on the piano server over the deploy's ssh and saved
+in `~/.config/piano-master/dev-key`:
+
+```sh
+tools/dev_key.sh                                                   # make (or replace) this machine's key
+tools/.venv/bin/python tools/api_get.py "/logs?level=error&limit=20"   # the client log
+tools/.venv/bin/python tools/api_get.py /attempts?limit=10             # recent plays; /attempts/<id> has every key press
+tools/.venv/bin/python tools/mic_recording.py                          # the microphone's recordings
+tools/dev_key.sh --list                                            # the keys the server has; --revoke removes this one
+```
+
 ## Deploy
 
 The scripts find your piano server in `~/.config/piano-master/server.env`: copy
@@ -136,6 +156,11 @@ tools/deploy.sh             # tests, then the API (/opt/piano/api) and the clien
 tools/deploy.sh client      # or just one of them
 tools/deploy.sh api
 ```
+
+A deploy stamps the app and the API with one build version, the architecture's version and the
+git commit (`0.62+1a2b3c4`; Config > App status and `/api/health` show it). When it brings a
+database migration, the API first copies the database to `/opt/piano/data/snapshots/` (the newest
+three are kept): migrations are one-way, and that copy is the way back.
 
 The API container, the Caddy route, the data directory and its backup are set up by the Server
 repo ([docs/server-brief-app-api.md](docs/server-brief-app-api.md),
