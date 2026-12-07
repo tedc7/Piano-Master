@@ -394,6 +394,8 @@ def test_melismas_are_found_with_their_notes(tmp_path):
 def test_a_held_melisma_is_bent_onto_its_notes_and_the_rest_is_left_alone(tmp_path):
     np = pytest.importorskip("numpy")
     melisma = pytest.importorskip("melisma")       # the media tools (tools/media/setup.sh): only on the dev box
+    pytest.importorskip("librosa")                 # ...and its pitch tracker, with them
+    pytest.importorskip("parselmouth")
     p = piece(tmp_path, MELISMA)
     found = melisma.melismas(p)
     sr = melisma.SR
@@ -420,6 +422,8 @@ def test_a_held_melisma_is_bent_onto_its_notes_and_the_rest_is_left_alone(tmp_pa
 def test_a_hold_piece_and_a_take_with_no_voice_there_are_left_as_sung(tmp_path):
     np = pytest.importorskip("numpy")
     melisma = pytest.importorskip("melisma")       # the media tools (tools/media/setup.sh): only on the dev box
+    pytest.importorskip("librosa")                 # ...and its pitch tracker, with them
+    pytest.importorskip("parselmouth")
     p = piece(tmp_path, MELISMA)
     found = melisma.melismas(p)
     sr = melisma.SR
@@ -433,6 +437,8 @@ def test_a_hold_piece_and_a_take_with_no_voice_there_are_left_as_sung(tmp_path):
 def test_the_bend_curve_is_zero_outside_its_regions_and_has_no_jumps(tmp_path):
     np = pytest.importorskip("numpy")
     melisma = pytest.importorskip("melisma")       # the media tools (tools/media/setup.sh): only on the dev box
+    pytest.importorskip("librosa")                 # ...and its pitch tracker, with them
+    pytest.importorskip("parselmouth")
     p = piece(tmp_path, MELISMA)
     found = melisma.melismas(p)
     at = melisma.stem_time(p, 0.0)
@@ -452,6 +458,8 @@ def test_a_quiet_melisma_in_a_loud_song_is_still_bent(tmp_path):
     resynthesised on its own stretch of the take."""
     np = pytest.importorskip("numpy")
     melisma = pytest.importorskip("melisma")       # the media tools (tools/media/setup.sh): only on the dev box
+    pytest.importorskip("librosa")                 # ...and its pitch tracker, with them
+    pytest.importorskip("parselmouth")
     p = piece(tmp_path, {**MELISMA, "abc": MELISMA["abc"].replace("(E D C) z |]", "(E D C) z | G4 | G4 | G4 |]")})
     found = melisma.melismas(p)
     sr = melisma.SR

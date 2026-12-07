@@ -21,6 +21,7 @@ import sys
 import tempfile
 import threading
 import time
+import urllib.error
 import urllib.request
 import uuid
 import wave
@@ -225,7 +226,28 @@ def serve(home: bool = False):
     threading.Thread(target=server.run, daemon=True).start()
     while not server.started:
         time.sleep(0.05)
+    # what was recorded (attempts, the client log, recordings) is read with a dev key (v0.62), as
+    # the dev box's tools do; the pages here get it as devFetch()
+    from app import db, devkeys
+    con = db.connect()
+    try:
+        DEV["Authorization"] = f"Bearer {devkeys.new_key(con, 'check_app')}"
+    finally:
+        con.close()
     return server, f"http://127.0.0.1:{port}/"
+
+
+DEV: dict[str, str] = {}
+
+
+def dev_script() -> str:
+    """devFetch(url): fetch with the check's dev key, for reading what the app stored."""
+    return f"window.devFetch = (u) => fetch(u, {{ headers: {{ Authorization: {json.dumps(DEV['Authorization'])} }} }});"
+
+
+def dev_get(url: str):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=DEV)) as r:
+        return json.loads(r.read())
 
 
 MIC_KEYS = [60, 64, 67, 72, 62]
@@ -317,6 +339,8 @@ def main():
         row = lambda title: page.locator(".item", has_text=title)
         row("Scale Song").get_by_role("button", name="Approve").click()
         page.wait_for_selector("text=is in the library")
+        # the note shows before the list is read again: wait for the list, not the note
+        page.wait_for_function("document.body.innerText.includes('Waiting for you (1)')", timeout=10000)
         check(row("Leap Song").count() == 1 and page.get_by_text("Waiting for you (1)").count() == 1,
               "review list: approving one song leaves the others waiting")
         row("Leap Song").get_by_role("button", name="Needs improvement").click()
@@ -656,8 +680,8 @@ def main():
             return [p.scrollWidth > p.clientWidth, p.scrollLeft, q.left >= r.left && q.right <= r.right]; })()""")
         page.set_viewport_size(size)
         check(seen[0] and seen[1] > 0 and seen[2], f"practice: a path wider than the screen scrolls to the step up next ({seen})")
-        wait_api(page, f"fetch('api/attempts?piece_id={first}').then(r => r.json()).then(j => j.attempts.some(a => a.studentId))", timeout=15000)
-        stored = page.evaluate(f"fetch('api/attempts?piece_id={first}').then(r => r.json())")["attempts"][0]
+        wait_api(page, f"devFetch('api/attempts?piece_id={first}').then(r => r.json()).then(j => j.attempts.some(a => a.studentId))", timeout=15000)
+        stored = page.evaluate(f"devFetch('api/attempts?piece_id={first}').then(r => r.json())")["attempts"][0]
         check(stored["context"] == "guided" and stored["itemId"] and stored["skillId"] == "prep-a.sitting",
               f"practice: the attempt is stored for Ada's session item ({stored['context']}, {stored['skillId']})")
         page.wait_for_timeout(600)          # the state refresh after the attempt reached the server
@@ -1021,6 +1045,7 @@ def main():
 
         # 1. no piano: Play mode refuses, Listen works
         ctx = browser.new_context(**ipad)
+        ctx.add_init_script(dev_script())
         ctx.add_init_script("navigator.requestMIDIAccess = () => Promise.resolve({ inputs: new Map([['1', {name: 'MIDIWeb Out / 5of12', state: 'connected'}]]), outputs: new Map(), onstatechange: null });")
         page = ctx.new_page()
         errors = []
@@ -1039,6 +1064,7 @@ def main():
 
         # 2. with the scripted keyboard
         ctx = browser.new_context(**ipad)
+        ctx.add_init_script(dev_script())
         ctx.add_init_script(FAKE_MIDI)
         page = ctx.new_page()
         page.on("pageerror", lambda e: errors.append(str(e)))
@@ -1191,11 +1217,11 @@ def main():
         check(page.locator(".result").count() == 1, "twinkle clean run: result card shown")
         check(page.locator('.result [aria-label="Notes: 5 of 5 stars"]').count() == 1 and
               page.locator('.result [aria-label="Timing: 5 of 5 stars"]').count() == 1, "twinkle clean run: 5 stars for notes and timing")
-        wait_api(page, "fetch('api/attempts?piece_id=twinkle-twinkle').then(r => r.json()).then(j => j.attempts.length > 0)", timeout=15000)
-        stored = page.evaluate("fetch('api/attempts?piece_id=twinkle-twinkle').then(r => r.json())")["attempts"]
+        wait_api(page, "devFetch('api/attempts?piece_id=twinkle-twinkle').then(r => r.json()).then(j => j.attempts.length > 0)", timeout=15000)
+        stored = page.evaluate("devFetch('api/attempts?piece_id=twinkle-twinkle').then(r => r.json())")["attempts"]
         check(len(stored) == 1 and stored[0]["completed"] and stored[0]["accuracyStars"] == 5 and stored[0]["tempoPreset"] == "100",
               f"twinkle clean run: attempt stored by the API ({[(a['completed'], a['accuracyStars']) for a in stored]})")
-        full = page.evaluate(f"fetch('api/attempts/{stored[0]['id']}').then(r => r.json())") if stored else {}
+        full = page.evaluate(f"devFetch('api/attempts/{stored[0]['id']}').then(r => r.json())") if stored else {}
         check(len([e for e in full.get("rawEvents", []) if e["type"] == "on"]) == 42, "twinkle clean run: all 42 key presses stored as raw events")
         page.get_by_role("button", name="Rewind").click()
         page.wait_for_timeout(100)
@@ -1245,8 +1271,8 @@ def main():
         check("6 of 6 notes" in note and page.locator(".result").count() == 0 and abs(at) < 1e-6
               and page.locator(".modes button.ready").count() == 1,
               f"tricky part: played well, back to bar 1 with Play ready, no result card and no going round ({note!r}, {at})")
-        wait_api(page, "fetch('api/attempts?piece_id=hot-cross-buns').then(r => r.json()).then(j => j.attempts.some(a => a.mode === 'loop'))", timeout=15000)
-        loops = [a for a in page.evaluate("fetch('api/attempts?piece_id=hot-cross-buns').then(r => r.json())")["attempts"] if a["mode"] == "loop"]
+        wait_api(page, "devFetch('api/attempts?piece_id=hot-cross-buns').then(r => r.json()).then(j => j.attempts.some(a => a.mode === 'loop'))", timeout=15000)
+        loops = [a for a in page.evaluate("devFetch('api/attempts?piece_id=hot-cross-buns').then(r => r.json())")["attempts"] if a["mode"] == "loop"]
         check(len(loops) == 1 and loops[0]["accuracyStars"] == 3.5 and loops[0]["tempoPreset"] == "90",
               f"tricky part: stored as a section attempt (0.9 x 0.92 = 83%, 3.5 stars: {[(a['accuracyStars'], a['tempoPreset']) for a in loops]})")
         # three wrong keys in the section: it rewinds like any phrase, then a clean pass ends it
@@ -1394,9 +1420,9 @@ def main():
         page.wait_for_selector(".result")
         page.screenshot(path=str(OUT / "drag-result.png"))
         check(page.get_by_text("Practice mode: one section").count() == 1, "drag ahead: the result says it was part of the song")
-        wait_api(page, "fetch('api/attempts?piece_id=twinkle-twinkle').then(r => r.json()).then(j => j.attempts.some(a => a.mode === 'loop'))", timeout=15000)
-        part = [a for a in page.evaluate("fetch('api/attempts?piece_id=twinkle-twinkle').then(r => r.json())")["attempts"] if a["mode"] == "loop"]
-        full = page.evaluate(f"fetch('api/attempts/{part[0]['id']}').then(r => r.json())") if part else {}
+        wait_api(page, "devFetch('api/attempts?piece_id=twinkle-twinkle').then(r => r.json()).then(j => j.attempts.some(a => a.mode === 'loop'))", timeout=15000)
+        part = [a for a in page.evaluate("devFetch('api/attempts?piece_id=twinkle-twinkle').then(r => r.json())")["attempts"] if a["mode"] == "loop"]
+        full = page.evaluate(f"devFetch('api/attempts/{part[0]['id']}').then(r => r.json())") if part else {}
         check(len(part) == 1 and part[0]["completed"] and full.get("section") == {"fromBeat": start, "toBeat": page.evaluate("__pm.tl.length")},
               f"drag ahead: stored as practice of part of the song, which never passes a skill ({len(part)}, {full.get('section')})")
 
@@ -1525,6 +1551,7 @@ def main():
         browser = p.chromium.launch(args=["--autoplay-policy=no-user-gesture-required", "--use-fake-ui-for-media-stream",
                                           "--use-fake-device-for-media-stream", f"--use-file-for-fake-audio-capture={wav}"])
         ctx = browser.new_context(**ipad)
+        ctx.add_init_script(dev_script())
         page = ctx.new_page()
         mic_errors = []
         page.on("pageerror", lambda e: mic_errors.append(str(e)))
@@ -1562,14 +1589,23 @@ def main():
               f"microphone: the piano check hears the recording's keys ({sorted(logged)}, {heard} marked)")
         page.get_by_role("button", name="Record and send").click()
         page.wait_for_selector("text=Sent (recording", timeout=90000)
-        with urllib.request.urlopen(url + "api/logs?limit=1000") as r:
-            parts = [l["context"] for l in json.loads(r.read())["logs"] if l["message"] == "mic recording"]
+        recs = dev_get(url + "api/recordings")["recordings"]
+        parts = [dev_get(url + f"api/recordings/{recs[-1]['id']}/parts/{k}") for k in range(recs[-1]["have"])] if recs else []
+        logs = dev_get(url + "api/logs?limit=1000")["logs"]
+        check(urllib.request.urlopen(urllib.request.Request(url + "api/health")).status == 200 and not any(l["message"] == "mic recording" for l in logs),
+              "microphone: the recording is files on the server, with none of it in the client log")
+        try:
+            urllib.request.urlopen(url + "api/recordings")
+            open_to_all = True
+        except urllib.error.HTTPError as e:
+            open_to_all = e.code != 401
+        check(not open_to_all, "what the app recorded is not served without the parent's session or a dev key")
         import base64
         audio = sum(len(base64.b64decode(c["pcm16"])) for c in parts)
         first = next((c for c in parts if c["part"] == 0), {})
         check(parts and len(parts) == parts[0]["parts"] and abs(audio / 2 / parts[0]["rate"] - 60) < 1.5
               and any(k["type"] == "on" for k in first.get("keys", [])) and "echoCancellation" in first.get("settings", {})
-              and all("out16" in c for c in parts) and first.get("context", {}).get("screen") == "piano check",
+              and all(c.get("out16") for c in parts) and first.get("context", {}).get("screen") == "piano check",
               f"microphone: a recording for tuning reaches the server whole, with the keys heard and what the app played ({len(parts)} parts, {audio / 2 / max(1, first.get('rate', 1)):.1f} s)")
         open_piece(page, "mary-had-a-little-lamb")
         check(not page.locator(".modes button").nth(0).is_disabled(), "microphone: Play is open with the microphone as the piano")
@@ -1609,6 +1645,7 @@ def home_main():
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
         ctx = browser.new_context(viewport={"width": 1180, "height": 820}, device_scale_factor=2, has_touch=True)
+        ctx.add_init_script(dev_script())
         ctx.add_init_script(FAKE_MIDI)
         page = ctx.new_page()
         errors = []

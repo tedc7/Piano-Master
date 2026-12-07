@@ -9,6 +9,11 @@
 # Songs aren't deployed: every song is in the server's library (v0.27), and the map may name only
 # songs the parent approved (tools/library_check.py stops the deploy otherwise).
 # Nothing else on the server is touched; the database in /opt/piano/data is never touched here.
+# When a deploy brings a database migration, the API copies the database to
+# /opt/piano/data/snapshots/ before applying it (api/app/db.py, v0.62): migrations are one-way.
+# Both parts carry one build version, the architecture's version and the git commit
+# (tools/build_version.py): the app shows it in Config > App status and records it with every
+# attempt, and the API reports it at /api/health.
 #   tools/deploy.sh            both
 #   tools/deploy.sh client     the client only (and the API too if its content is out of date)
 #   tools/deploy.sh api        the API only
@@ -55,6 +60,8 @@ curl_opts=(-s --cacert "$CA")
 "$ROOT/tools/.venv/bin/python" "$ROOT/tools/build_content.py"
 if [ "$SEED" = yes ] || [ "$TOOLS" != on ]; then "$ROOT/tools/.venv/bin/python" "$ROOT/tools/library_export.py" --verify; fi
 VERSION=$(python3 -c "import json; print(json.load(open('$ROOT/client/public/content/skillmap.json'))['contentVersion'])")
+BUILD=$("$ROOT/tools/.venv/bin/python" "$ROOT/tools/build_version.py" --api)     # also api/app/build.json
+export PIANO_BUILD_VERSION="$BUILD"                                               # client/vite.config.ts
 "$ROOT/tools/.venv/bin/python" "$ROOT/tools/library_check.py" $([ "$SEED" = yes ] && echo --seeding) $([ "$TOOLS" != on ] && echo --app-songs)
 if [ "$WHAT" = client ]; then
   served=$(curl "${curl_opts[@]}" "$SERVER/api/health" | python3 -c "import json,sys; print(json.load(sys.stdin).get('contentVersion'))" 2>/dev/null || true)
@@ -98,6 +105,14 @@ if [ "$WHAT" = all ] || [ "$WHAT" = api ]; then
     sudo find /opt/piano/api -type f -exec chmod 644 {} +
     rm -rf /tmp/piano-api
     sudo -n /usr/local/sbin/piano-api-redeploy'
+  running=$(curl "${curl_opts[@]}" "$SERVER/api/health" | python3 -c "import json,sys; print(json.load(sys.stdin).get('version'))" 2>/dev/null || true)
+  if [ "$running" != "$BUILD" ]; then
+    echo "the API on the server says version ${running:-unknown}, not $BUILD: it didn't restart with this build" >&2
+    echo "(a database migration that failed keeps it from starting: the server's piano-api logs say why, and" >&2
+    echo " /opt/piano/data/snapshots/ has the database as it was before)" >&2
+    exit 1
+  fi
+  echo "api $BUILD running"
   [ "$WHAT" = api ] && exit 0
 fi
 
@@ -124,4 +139,4 @@ map=$(curl "${curl_opts[@]}" "${URL}content/skillmap.json")
 lib=$(curl "${curl_opts[@]}" "$SERVER/api/library")
 echo "page $page, skill map $map, library $lib, api $health"
 "$ROOT/tools/.venv/bin/python" "$ROOT/tools/library_check.py"
-[ "$page" = 200 ] && [ "$map" = 200 ] && [ "$lib" = 200 ] && [ "$health" = 200 ] && echo "deployed: $URL"
+[ "$page" = 200 ] && [ "$map" = 200 ] && [ "$lib" = 200 ] && [ "$health" = 200 ] && echo "deployed: $URL (build $BUILD)"

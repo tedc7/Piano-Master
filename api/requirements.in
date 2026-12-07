@@ -1,0 +1,7 @@
+# The App API's own dependencies. requirements.txt is made from this file and pins every package,
+# these and what they bring with them, so the image the piano server builds is the one the tests
+# ran on (v0.62). To change or update one: edit here, then
+#   pip install pip-tools && pip-compile --no-header --strip-extras --output-file api/requirements.txt api/requirements.in
+# with Python 3.13 (the image's, api/Dockerfile), add the header back, run tools/setup.sh and the tests.
+fastapi==0.141.1
+uvicorn==0.54.0

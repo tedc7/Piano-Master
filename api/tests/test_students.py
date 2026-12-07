@@ -1,7 +1,7 @@
 """M4: parent login with lockout, students and their settings, favorites, device profiles, and
 attempts kept per student."""
 import uuid
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
 from app import db
 
@@ -86,7 +86,7 @@ def test_students_are_added_edited_archived_and_deleted(client, parent):
     client.post("/api/attempts", json=attempt(studentId=a["id"], pieceId="pa1"))
     client.put(f"/api/students/{a['id']}/favorites/pa1")
     assert client.delete(f"/api/students/{a['id']}", headers=parent).status_code == 200
-    assert client.get("/api/attempts", params={"student_id": a["id"]}).json()["attempts"] == []
+    assert client.get("/api/attempts", params={"student_id": a["id"]}, headers=parent).json()["attempts"] == []
     con = db.connect()
     assert con.execute("SELECT COUNT(*) FROM favorites").fetchone()[0] == 0
     assert con.execute("SELECT COUNT(*) FROM skill_states").fetchone()[0] == 0
@@ -157,8 +157,8 @@ def test_attempts_are_kept_per_student(client, parent):
     client.post("/api/attempts", json=attempt(studentId=a, pieceId="pa1"))
     client.post("/api/attempts", json=attempt(studentId=b, pieceId="pa2"))
     client.post("/api/attempts", json=attempt(pieceId="pa1"))                   # the parent: nobody's
-    assert [x["pieceId"] for x in client.get("/api/attempts", params={"student_id": a}).json()["attempts"]] == ["pa1"]
-    assert [x["pieceId"] for x in client.get("/api/attempts", params={"student_id": b}).json()["attempts"]] == ["pa2"]
+    assert [x["pieceId"] for x in client.get("/api/attempts", params={"student_id": a}, headers=parent).json()["attempts"]] == ["pa1"]
+    assert [x["pieceId"] for x in client.get("/api/attempts", params={"student_id": b}, headers=parent).json()["attempts"]] == ["pa2"]
     assert client.post("/api/attempts", json=attempt(studentId=str(uuid.uuid4()))).status_code == 422
 
 
@@ -228,3 +228,35 @@ def test_the_v061_migration_starts_lowered_lengths_again_at_15(tmp_path):
     db.migrate(path)
     con = db.connect(path)
     assert dict(con.execute("SELECT id, target_minutes FROM students").fetchall()) == {"a": 15.0, "b": 20.0}
+
+
+def test_a_lesson_resent_from_the_outbox_counts_once_on_the_day_it_was_finished(client, parent):
+    """v0.62 (arch §2.1): a finished concept lesson goes through the device's outbox like an
+    attempt. Its id makes a resend harmless, and `at` is when it was finished."""
+    from datetime import datetime, timedelta, timezone
+    sid = client.post("/api/students", json={"name": "Ada", "avatar": "🦊"}, headers=parent).json()["id"]
+    wid = str(uuid.uuid4())
+    yesterday = datetime.now(timezone.utc).astimezone() - timedelta(days=1)
+    body = {"id": wid, "at": yesterday.isoformat(), "seconds": 120, "check": {"questions": 2, "points": 2}}
+    first = client.post(f"/api/students/{sid}/lessons/t.a/done", json=body)
+    assert first.status_code == 200 and first.json()["status"] == "current"
+    again = client.post(f"/api/students/{sid}/lessons/t.a/done", json=body)        # the answer was lost: sent again
+    assert again.status_code == 200 and again.json() == first.json()
+    con = db.connect()
+    days = con.execute("SELECT date, free_sec FROM practice_days WHERE student_id = ?", (sid,)).fetchall()
+    assert [(r["date"], r["free_sec"]) for r in days] == [(yesterday.date().isoformat(), 120)]       # once, on its own day
+    assert con.execute("SELECT COUNT(*) FROM lesson_results WHERE student_id = ?", (sid,)).fetchone()[0] == 1
+    con.close()
+    # without an id (an older app) it counts each time, as before; a time to come counts as today
+    future = (datetime.now(timezone.utc) + timedelta(days=3)).isoformat()
+    assert client.post(f"/api/students/{sid}/lessons/t.a/done", json={"seconds": 30, "at": future}).status_code == 200
+    con = db.connect()
+    assert con.execute("SELECT MAX(date) FROM practice_days WHERE student_id = ?", (sid,)).fetchone()[0] == date.today().isoformat()
+    con.close()
+    # another student's resend with the same id is its own
+    other = client.post("/api/students", json={"name": "Ben", "avatar": "🐢"}, headers=parent).json()["id"]
+    assert client.post(f"/api/students/{other}/lessons/t.a/done", json=body).json()["status"] == "current"
+    client.delete(f"/api/students/{sid}", headers=parent)                            # its writes go with the student
+    con = db.connect()
+    assert con.execute("SELECT COUNT(*) FROM client_writes WHERE student_id = ?", (sid,)).fetchone()[0] == 0
+    con.close()

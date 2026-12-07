@@ -5,7 +5,7 @@ import uuid
 import pytest
 from fastapi.testclient import TestClient
 
-from app import main
+from app import db, devkeys, main
 
 # the placeholder map's shape: a -> b, a -> c, (a, c) -> d, b -> e (rhythm)
 SKILLS = [
@@ -56,6 +56,16 @@ def parent(client):
     r = client.post("/api/parent/pin", json={"pin": "2468"})
     assert r.status_code == 200
     return {"X-Parent-Token": r.json()["token"]}
+
+
+@pytest.fixture()
+def dev(client):
+    """Headers with a dev key (v0.62): what the dev box's tools send to read attempts and logs."""
+    con = db.connect()
+    try:
+        return {"Authorization": f"Bearer {devkeys.new_key(con, 'test box')}"}
+    finally:
+        con.close()
 
 
 def attempt(**over):

@@ -87,6 +87,8 @@ class AppState {
   private lastTouch = 0;
   private lastPing = 0;
   private refreshTimer = 0;
+  /** Finished lessons waiting in the outbox, by their id: what to celebrate when the server answers. */
+  private lessonsSent = new Map<string, { studentId: string; was: string | undefined; name: string }>();
   readonly isIPad = /iPad|iPhone|Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
   readonly audio = new AudioEngine();
   readonly midi: MidiInput;
@@ -133,9 +135,24 @@ class AppState {
       if (this.parentMode && performance.now() - this.lastTouch > this.autoLogoutMinutes * 60000) this.leaveParent();
     }, 15000);
     // an attempt reached the server: its state now includes it
-    api.onStored(() => {
+    const stored = () => {
       clearTimeout(this.refreshTimer);
       this.refreshTimer = window.setTimeout(() => void this.refresh(), 300);
+    };
+    api.onStored(stored);
+    // a finished concept lesson reached the server (through the outbox, v0.62): what it earned
+    api.onLessonStored((id, r) => {
+      const sent = this.lessonsSent.get(id);
+      this.lessonsSent.delete(id);
+      if (sent && r && sent.studentId === this.student?.id) {
+        // a theory skill passes (or is mastered) by its lesson's questions (arch §7.8)
+        const moved = r.status !== sent.was && (r.status === "passed" || r.status === "mastered");
+        const skill: Celebration[] = moved
+          ? [{ headline: r.status === "mastered" ? "Skill mastered" : "Skill passed", title: sent.name, detail: "", kind: null, tier: null }]
+          : [];
+        this.celebrate([...skill, ...((r.awards ?? []) as Award[]).map(awardMoment)]);
+      }
+      stored();
     });
     this.applyMix();
   }
@@ -372,9 +389,7 @@ class AppState {
     it.skipped = true;
     s.items.push(it);
     this.cache();
-    if (this.student) {
-      api.request(`/students/${this.student.id}/session/skip`, "POST", { itemId: id }).catch(() => {});
-    }
+    if (this.student) api.saveSkip(this.student.id, id);     // through the outbox: a Wi-Fi drop doesn't lose it
   }
 
   /** A concept lesson gone through: its skill becomes Current (§8.1). Parent reviews record nothing. */
@@ -390,20 +405,11 @@ class AppState {
       if (p.status === "locked" && p.lessonOpen) p.status = "current";
     }
     this.addPractice(seconds, !!itemId);
-    const sid = this.student.id;
+    // through the outbox (v0.62), ahead of any song played after it: sent once it used to be lost in
+    // a Wi-Fi drop, and the next state from the server closed the lesson's skill again
     const was = p?.status;
-    api.request<{ status: string; awards?: Award[] }>(`/students/${sid}/lessons/${encodeURIComponent(skillId)}/done`, "POST",
-      { itemId, seconds: Math.round(seconds), deviceId: api.deviceId, ...(check ? { check } : {}) })
-      .then((r) => {
-        // a theory skill passes (or is mastered) by its lesson's questions (arch §7.8)
-        const name = skillName ?? skillId;
-        const moved = r.status !== was && (r.status === "passed" || r.status === "mastered");
-        const skill: Celebration[] = moved
-          ? [{ headline: r.status === "mastered" ? "Skill mastered" : "Skill passed", title: name, detail: "", kind: null, tier: null }]
-          : [];
-        this.celebrate([...skill, ...(r.awards ?? []).map(awardMoment)]);
-        return this.refresh();
-      }).catch(() => {});
+    const id = api.saveLesson(this.student.id, skillId, { itemId, seconds: Math.round(seconds), ...(check ? { check } : {}) });
+    this.lessonsSent.set(id, { studentId: this.student.id, was, name: skillName ?? skillId });
   }
 
   /** Show these moments over the screen, one after another, with a short chime. */

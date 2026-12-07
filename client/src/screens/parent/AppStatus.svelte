@@ -13,18 +13,19 @@
   let contentVersion = $state("");
   let problems = $state<LogRow[] | null>(null);
   let pending = $state(api.pending);
+  let unsaved = $state(api.unsaved);
 
   onMount(() => {
-    const off = api.onChange(() => { pending = api.pending; });
+    const off = api.onChange(() => { pending = api.pending; unsaved = api.unsaved; });
     void (async () => {
       try {
         const r = await fetch("/api/health");
         health = await r.json();
       } catch (e) { healthError = (e as Error).message; }
       try { contentVersion = (await loadContent()).version; } catch { /* shown as unknown */ }
+      // the client log is the parent's to read (v0.62): sent with the parent's session
       try {
-        const r = await fetch("/api/logs?level=error&limit=10");
-        if (r.ok) problems = (await r.json()).logs ?? [];
+        problems = (await api.request<{ logs: LogRow[] }>("/logs?level=error&limit=10")).logs ?? [];
       } catch { /* shown as unknown */ }
     })();
     return off;
@@ -40,7 +41,7 @@
       <span>Piano server</span>
       <b>{health ? `${health.ok ? "✓ running" : "problem"} · API ${health.version} · database ${health.schema}` : healthError ? `not reachable (${healthError})` : "checking…"}</b>
       <span>This device</span><span class="mono">{api.deviceId}</span>
-      <span>Plays to send</span><b>{pending}{pending ? " (sent when the server is reachable)" : ""}</b>
+      <span>Waiting to send</span><b>{pending}{pending ? " (plays and lessons, sent when the server is reachable)" : ""}{unsaved ? " · this browser's storage is full or blocked: keep the app open until they're sent" : ""}</b>
       <span>Full screen</span><b>{app.isIPad ? (app.needsFullScreen ? "off" : "on") : "not an iPad"}</b>
     </div>
     <p><a href="/api/" target="_blank" rel="noopener">Open the API status page</a></p>

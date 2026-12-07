@@ -28,3 +28,5 @@ Background/
 content/private/
 # every song built for the library (tools/build_content.py): submitted or seeded, never deployed
 /build/
+# the API's build version, written at deploy (tools/build_version.py --api, v0.62)
+api/app/build.json
