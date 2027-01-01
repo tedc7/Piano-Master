@@ -8,9 +8,9 @@ cards:
   text: Both hands can play at the same time. Here one hand holds a long note while the other hand keeps playing.
 - kind: show
   text: The left hand holds Bass F while the right hand plays Middle C and Treble G.
-  notes: '[F3,C4] G4'
+  notes: '[F3:2,C4] G4'
   fingers:
-  - 5
+  - [5, 1]
   - 5
   hand: RL
   clef: grand
@@ -22,7 +22,7 @@ cards:
   text: Hold Bass F with left-hand finger 5, and play Middle C with your right thumb.
   notes: '[F3,C4]'
   fingers:
-  - 5
+  - [5, 1]
   hand: RL
   clef: grand
 - kind: check

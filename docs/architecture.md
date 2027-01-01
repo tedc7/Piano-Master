@@ -1,6 +1,6 @@
 # Family Piano Tutor — Architecture
 
-**Version 0.62** · Dec 7, 2026
+**Version 0.63** · Jan 1, 2027
 
 The design of the Family Piano Tutor app, as it stands at this version. What changed in each version is in the [change log](architecture-changelog.md), and every earlier version of this file is in its git history (`git log --follow docs/architecture.md`).
 
@@ -221,6 +221,8 @@ Every new concept (for example the I chord) is taught inside the app by a **conc
 | Try | The student plays it on the piano; MIDI confirms, with hints until correct |
 | Check | 1 to 2 quick questions (tap the right keys on screen or on the piano); wrong answers loop back to Show |
 | Watch (optional) | A parent-approved video on the topic, if one has been added. The card is built; the videos are a potential feature (section 14) |
+
+**The staff shows what the lesson teaches (v0.63).** A Show or Try card's staff draws the mark its words describe, as the songs draw it: the slur, staccato dots, accent, fermata, pedal line, rest, tie, dynamic mark, tempo word, time signature, bar line, finger numbers, letter names (in the lessons that teach them) or chord numerals, and the grand staff with each hand on its own staff. The lesson's file names the marks (`staff:`, 6.9), and the content build stops on one it can't draw.
 
 **Reading aloud (v0.34).** Every line a lesson reads (each card's words, Check questions, a Hear card's contrast, and the screen's praise: "You did it!", "Good try!…") is a recording made ahead of time by the lesson voice (10.5, "The lesson voice"), played by the Audio Engine like a song's vocal; the device's own voice, which sounded mechanical, now reads only a line with no recording yet. A card is read 0.8 s after it appears, so the child sees the page and its words first; a Show card is read, then the voice says "I'll show you" and the keys play (Show me again says it too), and a Hear or Echo card is read, then the voice says "Here it is" and the tune plays by itself (a Hear card's contrast is read before it plays, too). With Auto-read off, a Show card's keys and an Echo card's phrase play at once and a Hear card waits for Play it, as before. On an Echo card, keys pressed before the phrase has played don't count. Two controls sit together on the card: **Read it to me** reads the card again (a Check card's current question) and becomes **Stop reading** while anything is being read; **Auto-read** (on or off, like Metro on the Play screen) is the student's one choice for every lesson, remembered in their settings (`autoRead`, default on). With it off the lesson says nothing by itself, praise included, and Read it to me still reads on request; turning it on reads the card at once. The parent can also change it in Config › Students. The first tap anywhere in the app starts its audio (iPadOS starts audio only from a tap), so a lesson opened by a tap can read its first card.
 
@@ -651,7 +653,7 @@ For the earliest skills (for example three black keys, or five notes in C positi
 | Content | Authored as | Notes |
 | --- | --- | --- |
 | Skill map | One YAML file per level: skills with id, sequence, track, constraints, prerequisites, capabilities | Drafted by Claude from the reference photos and standard teaching practice |
-| Concept lessons | YAML, one file per skill in `content/lessons/`, with a list of cards (explain, show, hear, try, check, watch); notes as `C4 D4:2 [C4,E4,G4]` (v0.20) | The Show card is declarative (keys to light, staff notes, order and timing), so no animation authoring is needed. Every line read aloud is recorded with the lesson voice when it is written or changed (the `lesson-voice` skill, 10.5, v0.34); `say:` beside a `text` gives the words to read when they differ from what is shown |
+| Concept lessons | YAML, one file per skill in `content/lessons/`, with a list of cards (explain, show, hear, try, check, watch); notes as `C4 D4:2 [C4,E4,G4]` (v0.20) | The Show card is declarative (keys to light, staff notes, order and timing), so no animation authoring is needed. On Show and Try cards (v0.63) the notes can also have `|` (a bar line), `G4:2-` (a tie to the next note), `[F3:2,C4]` (one note held longer than the other) and, on Show, `r` (a rest); `staff:` adds the marks the lesson teaches: `time`, `slurs`, `staccato`, `accent`, `fermata`, `dynamic`, `tempo`, `words`, `labels`, `pedal`, `fingers`, `letters`. A chord's `fingers` are a list, one for each key. Every line read aloud is recorded with the lesson voice when it is written or changed (the `lesson-voice` skill, 10.5, v0.34); `say:` beside a `text` gives the words to read when they differ from what is shown |
 | Songs | MusicXML (e.g. from MuseScore) or ABC, with a small YAML header (title, composer, genre, level, hands, source, license), one file per song in `content/pieces/` | Converted to the notation format by the shared converter. Every song's source is kept in git, whether it was written here or imported (`promote` moves an approved import's source in); the songs themselves reach the app through the library (10.7) |
 | Drills | Parameters only (6.6); built by the generators | No notation files |
 

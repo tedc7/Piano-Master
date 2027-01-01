@@ -16,6 +16,8 @@ cards:
   - 3
   - 4
   hand: R
+  staff:
+    time: 4/4
 - kind: hear
   text: 'Count along: 1, 2, 3, 4, in every measure.'
   play: C4 D4 E4 F4 G4:2 E4:2 C4:4
@@ -29,6 +31,8 @@ cards:
   - 3
   - 4
   hand: R
+  staff:
+    time: 4/4
 - kind: check
   questions:
   - text: How many beats are in each measure of 4/4 time?

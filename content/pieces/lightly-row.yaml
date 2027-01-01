@@ -18,6 +18,7 @@ license:
   evidence: "tune traditional German (Hänschen klein, credited to Franz Wiedemann, 1821-1882); English words anonymous, printed in 1854 (Mason and Webb, The Song-book of the School-room) and in school songbooks of 1914-1915 (SingPraises.net lists the author as Unknown, no copyright)"
 tempoSource: "Allegro, as the skill it practises asks: quarter = 116, the curriculum's quick tempo (When the Saints, which it replaces, was 112)"
 phraseBars: 2
+marks: {1: Allegro}
 abc: |
   X:1
   T:Lightly Row

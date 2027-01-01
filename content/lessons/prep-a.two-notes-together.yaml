@@ -11,7 +11,7 @@ cards:
   text: 'Middle C and Treble G at once: fingers 1 and 5.'
   notes: '[C4,G4]'
   fingers:
-  - 1
+  - [1, 5]
   hand: R
 - kind: hear
   text: Two notes together, like a doorbell.
@@ -21,15 +21,15 @@ cards:
   text: Play Middle C and Treble G together. Drop, then lift.
   notes: '[C4,G4] [C4,G4]'
   fingers:
-  - 1
-  - 1
+  - [1, 5]
+  - [1, 5]
   hand: R
 - kind: try
   text: 'Left hand: Bass F and Middle C together, fingers 5 and 1.'
   notes: '[F3,C4] [F3,C4]'
   fingers:
-  - 5
-  - 5
+  - [5, 1]
+  - [5, 1]
   hand: L
   clef: bass
 - kind: check

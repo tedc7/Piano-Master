@@ -7,6 +7,18 @@ cards:
 - kind: explain
   text: A whole rest hangs below the fourth line, like a hole dug in the ground. It means four beats of silence,
     or a whole measure of silence in any time signature.
+- kind: show
+  text: One measure of notes, then a whole rest, hanging from line four. Lift your hand for the whole measure.
+  notes: C4 D4 E4 F4 | r:4
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - null
+  hand: R
+  staff:
+    time: 4/4
 - kind: hear
   text: One measure of notes, then a whole measure of rest.
   play: C4 D4 E4 F4 r:4 G4:4

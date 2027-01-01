@@ -16,6 +16,8 @@ cards:
   - 4
   - 5
   hand: R
+  staff:
+    letters: true
 - kind: hear
   text: Up F, G, A, B and back down.
   play: F4 G4 A4 B4:2 A4 G4 F4:2
@@ -29,6 +31,8 @@ cards:
   - 4
   - 5
   hand: R
+  staff:
+    letters: true
 - kind: try
   text: 'Left hand: F and G.'
   notes: F3 G3 F3 G3
@@ -39,6 +43,8 @@ cards:
   - 1
   hand: L
   clef: bass
+  staff:
+    letters: true
 - kind: check
   questions:
   - text: F is just to the left of the three black keys. Play the F above Middle C.

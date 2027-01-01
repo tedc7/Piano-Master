@@ -14,6 +14,8 @@ cards:
   - 1
   - 5
   hand: R
+  staff:
+    labels: [tonic, dominant]
 - kind: hear
   text: 'Ending on the dominant: it sounds unfinished.'
   play: E4 D4 C4 D4 E4 F4 G4:2
@@ -29,6 +31,8 @@ cards:
   - 5
   - 1
   hand: R
+  staff:
+    labels: [tonic, dominant, tonic]
 - kind: check
   questions:
   - text: In C, the tonic is...

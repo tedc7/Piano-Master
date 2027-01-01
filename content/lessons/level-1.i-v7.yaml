@@ -18,13 +18,15 @@ cards:
   text: 'Change between I and V7 four times: 5-3-1, then 2-1.'
   notes: '[C3,E3,G3] [F3,G3] [C3,E3,G3] [F3,G3]'
   fingers:
-  - 5
-  - 2
-  - 5
-  - 2
+  - [5, 3, 1]
+  - [2, 1]
+  - [5, 3, 1]
+  - [2, 1]
   hand: L
   clef: bass
   say: 'Change between one and five-seven four times: 5-3-1, then 2-1.'
+  staff:
+    labels: [I, V7, I, V7]
 - kind: check
   questions:
   - text: Which chord sounds like home?

@@ -13,10 +13,12 @@ cards:
   text: 'V7 in C, two notes: F and G.'
   notes: '[F3,G3]'
   fingers:
-  - 2
+  - [2, 1]
   hand: L
   clef: bass
   say: 'Five-seven in C, two notes: F and G.'
+  staff:
+    labels: [V7]
 - kind: hear
   text: I, then V7, then home to I.
   play: '[C3,E3,G3]:2 [F3,G3]:2 [C3,E3,G3]:4'
@@ -26,12 +28,14 @@ cards:
   text: 'Play I, V7, I with your left hand: fingers 5-3-1, then 2-1.'
   notes: '[C3,E3,G3] [F3,G3] [C3,E3,G3]'
   fingers:
-  - 5
-  - 2
-  - 5
+  - [5, 3, 1]
+  - [2, 1]
+  - [5, 3, 1]
   hand: L
   clef: bass
   say: 'Play one, five-seven, one with your left hand: fingers 5-3-1, then 2-1.'
+  staff:
+    labels: [I, V7, I]
 - kind: check
   questions:
   - text: V7 is built on the...

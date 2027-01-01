@@ -9,11 +9,12 @@ cards:
     hand and keep counting, then come back in on time.
 - kind: show
   text: Play, play, play, then lift your hand for the rest on beat four.
-  notes: C4 D4 E4
+  notes: C4 D4 E4 r
   fingers:
   - 1
   - 2
   - 3
+  - null
   hand: R
 - kind: hear
   text: Listen for the silent beat after each group of three.

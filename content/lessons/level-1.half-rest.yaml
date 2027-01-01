@@ -7,6 +7,16 @@ cards:
 - kind: explain
   text: A half rest is two beats of silence. It looks like a little hat sitting on top of the third line of the
     staff.
+- kind: show
+  text: Two notes, then a half rest, the little hat on line three. Lift your hand for two beats.
+  notes: C4 E4 r:2
+  fingers:
+  - 1
+  - 3
+  - null
+  hand: R
+  staff:
+    time: 4/4
 - kind: hear
   text: Play, play, then two beats of rest.
   play: C4 E4 r:2 G4 E4 r:2

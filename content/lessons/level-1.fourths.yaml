@@ -24,7 +24,7 @@ cards:
   fingers:
   - 1
   - 4
-  - 1
+  - [1, 4]
   hand: R
 - kind: check
   questions:

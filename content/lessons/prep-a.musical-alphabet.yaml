@@ -19,6 +19,8 @@ cards:
   - 3
   - 4
   hand: R
+  staff:
+    letters: true
 - kind: try
   text: '...and C, D, E again, one set of keys higher.'
   notes: C5 D5 E5
@@ -27,6 +29,8 @@ cards:
   - 3
   - 4
   hand: R
+  staff:
+    letters: true
 - kind: check
   questions:
   - text: How many letters are in the musical alphabet?

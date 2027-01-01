@@ -693,6 +693,17 @@
    "seconds": 7.15,
    "where": "prep-a.allegro.yaml card 1"
   },
+  "Allegro is written above the start of the music. It tells you to play fast and lively.": {
+   "check": {
+    "flag": false,
+    "heard": "Allegro is written above the start of the music. It tells you to play fast and lively.",
+    "off": 0.0
+   },
+   "file": "806af759d029ed13.mp3",
+   "say": "Allegro is written above the start of the music. It tells you to play fast and lively.",
+   "seconds": 6.95,
+   "where": "prep-a.allegro.yaml card 2"
+  },
   "An accent is a sideways V above or below the note. It means: play that note louder than the notes around it.": {
    "check": {
     "flag": false,
@@ -1683,6 +1694,17 @@
    "seconds": 2.77,
    "where": "prep-a.forte-piano.yaml card 2"
   },
+  "Four marks from soft to loud: p, then mp, then mf, then f.": {
+   "check": {
+    "flag": false,
+    "heard": "Four marks from soft to loud. The letter P, then MP, then MF, then the letter F.",
+    "off": 0.0
+   },
+   "file": "319e038153bad255.mp3",
+   "say": "Four marks from soft to loud: the letter P, then M P, then M F, then the letter F.",
+   "seconds": 7.28,
+   "where": "level-1.mezzo-piano.yaml card 2"
+  },
   "Four notes under one slur: play them smoothly, then lift.": {
    "check": {
     "flag": false,
@@ -1759,6 +1781,17 @@
    "say": "From one line to the next line is a.",
    "seconds": 3.17,
    "where": "level-1.treble-lines.yaml card 4"
+  },
+  "From soft to loud: first p, then mf in the middle, then f.": {
+   "check": {
+    "flag": false,
+    "heard": "From soft to loud first the letter P then M F in the middle then the letter F",
+    "off": 0.0
+   },
+   "file": "b470b30faa15bd03.mp3",
+   "say": "From soft to loud: first the letter P, then M F in the middle, then the letter F.",
+   "seconds": 6.6,
+   "where": "prep-a.mezzo-forte.yaml card 2"
   },
   "From softest to loudest:": {
    "check": {
@@ -3454,17 +3487,6 @@
    "seconds": 3.85,
    "where": "prep-a.four-four.yaml card 2"
   },
-  "One measure of four quarter notes.": {
-   "check": {
-    "flag": false,
-    "heard": "One measure of four quarter notes.",
-    "off": 0.0
-   },
-   "file": "7ea940a0c39e8278.mp3",
-   "say": "One measure of four quarter notes.",
-   "seconds": 2.95,
-   "where": "prep-a.the-measure.yaml card 2"
-  },
   "One measure of notes, then a whole measure of rest.": {
    "check": {
     "flag": false,
@@ -3474,6 +3496,17 @@
    "file": "88ecfc0ae862430a.mp3",
    "say": "One measure of notes, then a whole measure of rest.",
    "seconds": 4.15,
+   "where": "level-1.whole-rest.yaml card 2"
+  },
+  "One measure of notes, then a whole rest, hanging from line four. Lift your hand for the whole measure.": {
+   "check": {
+    "flag": false,
+    "heard": "One measure of notes, then a whole rest hanging from line four. Lift your hand for the whole measure.",
+    "off": 0.0
+   },
+   "file": "dd2b3291dc2a011a.mp3",
+   "say": "One measure of notes, then a whole rest, hanging from line four. Lift your hand for the whole measure.",
+   "seconds": 7.55,
    "where": "level-1.whole-rest.yaml card 2"
   },
   "Perfect!": {
@@ -4521,6 +4554,17 @@
    "seconds": 3.23,
    "where": "level-1.half-rest.yaml card 2"
   },
+  "Press the pedal down at Ped., hold it along the line, and lift it where the line ends.": {
+   "check": {
+    "flag": false,
+    "heard": "Press the pedal down at the letters P-E-D, hold it along the line, and lift it where the line ends.",
+    "off": 0.0
+   },
+   "file": "c9a857b0f472a094.mp3",
+   "say": "Press the pedal down at the letters P E D, hold it along the line, and lift it where the line ends.",
+   "seconds": 8.12,
+   "where": "level-1.damper-pedal.yaml card 4"
+  },
   "Put both hands on their two black keys. Play with the right hand, hold the long note, then play with the left.": {
    "check": {
     "flag": false,
@@ -4663,6 +4707,17 @@
    "say": "Ritardando, written R I T, means slow down little by little. It's often near the end of a piece, like a train coming into the station.",
    "seconds": 11.05,
    "where": "level-1.ritardando.yaml card 1"
+  },
+  "See the dot by each note? It means staccato: short and bouncy.": {
+   "check": {
+    "flag": false,
+    "heard": "See the dot by each note. It means staccato, short and bouncy.",
+    "off": 0.0
+   },
+   "file": "6f8a1b6a8f6e818e.mp3",
+   "say": "See the dot by each note? It means staccato: short and bouncy.",
+   "seconds": 5.38,
+   "where": "level-1.staccato.yaml card 2"
   },
   "Sit like a pianist: tall and relaxed, on the front part of the bench, in the middle of the keyboard. Stretch your arms out: your knuckles should just reach the edge behind the keys. Your arms should be level with the keys; if they're lower, sit on a cushion.": {
    "check": {
@@ -5082,6 +5137,17 @@
    "seconds": 12.03,
    "where": "prep-a.two-black-keys.yaml card 1"
   },
+  "The curved line with a dot over the last note is the fermata. Hold that note longer.": {
+   "check": {
+    "flag": false,
+    "heard": "The curved line with a dot over the last note is the fermata. Hold that note longer.",
+    "off": 0.0
+   },
+   "file": "b17f19c3d97abb9e.mp3",
+   "say": "The curved line with a dot over the last note is the fermata. Hold that note longer.",
+   "seconds": 6.62,
+   "where": "level-1.fermata.yaml card 2"
+  },
   "The damper pedal is the pedal on the right. Press it down with your right foot, keeping your heel on the floor, and the notes keep ringing after you lift your fingers. Lift the pedal and they stop.": {
    "check": {
     "flag": false,
@@ -5114,6 +5180,28 @@
    "say": "The distance from one note to another is called an interval. A step is a 2nd: it goes to the next letter, from a line to the next space or a space to the next line. Two keys a 2nd apart played together make a crunchy sound.",
    "seconds": 18.15,
    "where": "level-1.seconds.yaml card 1"
+  },
+  "The f under the first note means forte, loud. Then the p means piano, soft.": {
+   "check": {
+    "flag": false,
+    "heard": "The letter F under the first note means forte, loud, then the letter P means piano, soft.",
+    "off": 0.0
+   },
+   "file": "74c0f842e769deec.mp3",
+   "say": "The letter F under the first note means forte, loud. Then the letter P means piano, soft.",
+   "seconds": 7.58,
+   "where": "prep-a.forte-piano.yaml card 2"
+  },
+  "The first G is the upbeat, before the first bar line. The last measure has only three beats.": {
+   "check": {
+    "flag": false,
+    "heard": "The first G is the upbeat before the first bar line the last measure has only three beats",
+    "off": 0.0
+   },
+   "file": "0038a5dfa6cf6b6b.mp3",
+   "say": "The first G is the upbeat, before the first bar line. The last measure has only three beats.",
+   "seconds": 7.62,
+   "where": "level-1.upbeat.yaml card 2"
   },
   "The five lines of the treble staff, from the bottom up, are E, G, B, D and F. Remember them as Every Good Bird Does Fly.": {
    "check": {
@@ -5203,6 +5291,28 @@
    "seconds": 5.62,
    "where": "prep-a.middle-c-position.yaml card 3"
   },
+  "The letters rit. are above the music. Start slowing down there, all the way to the last note.": {
+   "check": {
+    "flag": false,
+    "heard": "The letters R-I-T are above the music. Start slowing down there, all the way to the last note.",
+    "off": 0.0
+   },
+   "file": "3e952ff288c4a718.mp3",
+   "say": "The letters R I T are above the music. Start slowing down there, all the way to the last note.",
+   "seconds": 7.75,
+   "where": "level-1.ritardando.yaml card 2"
+  },
+  "The long curved line joins the notes together. Play them legato, smooth and connected.": {
+   "check": {
+    "flag": false,
+    "heard": "The long curved line joins the notes together. Play them legato, smooth, and connected.",
+    "off": 0.0
+   },
+   "file": "62654348ded39632.mp3",
+   "say": "The long curved line joins the notes together. Play them legato, smooth and connected.",
+   "seconds": 7.3,
+   "where": "level-1.legato.yaml card 2"
+  },
   "The pattern of a major 5-finger scale is...": {
    "check": {
     "flag": false,
@@ -5279,6 +5389,17 @@
    "say": "The same tune, transposed to G.",
    "seconds": 3.33,
    "where": "level-1.transposing.yaml card 2"
+  },
+  "The sideways V under the first note is the accent. Play that note louder.": {
+   "check": {
+    "flag": false,
+    "heard": "The sideways V under the first note is the accent. Play that note louder.",
+    "off": 0.0
+   },
+   "file": "dbc3f15416e8c82b.mp3",
+   "say": "The sideways V under the first note is the accent. Play that note louder.",
+   "seconds": 5.9,
+   "where": "level-1.accent.yaml card 2"
   },
   "The spaces, bottom to top: F, A, C, E.": {
    "check": {
@@ -5555,6 +5676,17 @@
    "seconds": 4.25,
    "where": "prep-a.low-and-high.yaml card 2"
   },
+  "Two measures of four beats, with a bar line between them.": {
+   "check": {
+    "flag": false,
+    "heard": "Two measures of four beats with a bar line between them.",
+    "off": 0.0
+   },
+   "file": "5094835dbf095eb0.mp3",
+   "say": "Two measures of four beats, with a bar line between them.",
+   "seconds": 4.67,
+   "where": "prep-a.the-measure.yaml card 2"
+  },
   "Two measures: four beats, then four beats. Can you hear where the second one starts?": {
    "check": {
     "flag": false,
@@ -5587,6 +5719,17 @@
    "say": "Two notes together, like a doorbell.",
    "seconds": 3.33,
    "where": "prep-a.two-notes-together.yaml card 3"
+  },
+  "Two notes, then a half rest, the little hat on line three. Lift your hand for two beats.": {
+   "check": {
+    "flag": false,
+    "heard": "Two notes then a half rest the little hat on line three lift your hand for two beats",
+    "off": 0.0
+   },
+   "file": "a5cf4512aa3510f5.mp3",
+   "say": "Two notes, then a half rest, the little hat on line three. Lift your hand for two beats.",
+   "seconds": 6.53,
+   "where": "level-1.half-rest.yaml card 2"
   },
   "Two quarter notes, then a half note.": {
    "check": {

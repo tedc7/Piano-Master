@@ -9,13 +9,15 @@ cards:
     The quarter note still gets one beat.'
 - kind: show
   text: 'Three quarter notes, then a dotted half note: two measures of 3/4.'
-  notes: C4 D4 E4 F4:3
+  notes: C4 D4 E4 | F4:3
   fingers:
   - 1
   - 2
   - 3
   - 4
   hand: R
+  staff:
+    time: 3/4
 - kind: hear
   text: Listen for the strong first beat in every measure.
   play: C4 D4 E4 F4 E4 D4 C4:3
@@ -25,13 +27,15 @@ cards:
     play: C4 D4 E4 F4 E4 D4 C4:2 C4:4
 - kind: try
   text: Play C D E, then hold F for three beats.
-  notes: C4 D4 E4 F4:3
+  notes: C4 D4 E4 | F4:3
   fingers:
   - 1
   - 2
   - 3
   - 4
   hand: R
+  staff:
+    time: 3/4
 - kind: check
   questions:
   - text: How many beats are in each measure of 3/4 time?

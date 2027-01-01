@@ -23,8 +23,8 @@ cards:
   text: Play C and D together with fingers 1 and 2.
   notes: '[C4,D4] [C4,D4]'
   fingers:
-  - 1
-  - 1
+  - [1, 2]
+  - [1, 2]
   hand: R
 - kind: check
   questions:

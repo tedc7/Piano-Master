@@ -9,6 +9,18 @@ cards:
     forte, mf.'
   say: 'M P stands for mezzo piano: medium soft. It''s a little louder than piano, and a little softer than mezzo
     forte.'
+- kind: show
+  text: 'Four marks from soft to loud: p, then mp, then mf, then f.'
+  say: 'Four marks from soft to loud: the letter P, then M P, then M F, then the letter F.'
+  notes: C4 D4 E4 F4
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  hand: R
+  staff:
+    dynamic: {1: p, 2: mp, 3: mf, 4: f}
 - kind: hear
   text: Here it is played piano, soft.
   play: C4 E4 G4:2
@@ -35,6 +47,8 @@ cards:
   - 3
   - 5
   hand: R
+  staff:
+    dynamic: mp
 - kind: check
   questions:
   - text: mp means...

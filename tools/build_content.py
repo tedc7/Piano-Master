@@ -367,11 +367,23 @@ LESSONS = CONTENT / "lessons"
 CARD_KINDS = {"explain", "show", "hear", "try", "check", "echo", "watch"}
 
 
-def parse_notes(text, rests=False):
+def parse_notes(text, rests=False, staff=False):
     """'C4 D4:2 [C4,E4,G4]' -> [{pitches, spelled, beats}]: a note or chord, and its beats (default 1).
-    With `rests` (what the lesson plays, not what the child plays), `r` or `r:2` is a silence."""
-    out = []
+    With `rests` (what the lesson plays or shows, not what the child plays), `r` or `r:2` is a silence.
+    With `staff` (the notes of a Show or Try card, v0.63), also: `|` a bar line, `G4:2-` a tie to the
+    next note, and `[F3:2,C4]` a note of the chord held longer than the step."""
+    out, bar = [], False
     for tok in str(text).split():
+        if staff and tok == "|":
+            if bar or not out:
+                raise ValueError("a bar line goes between two notes")
+            bar = True
+            continue
+        if staff:
+            out.append(staff_note(tok, rests))
+            if bar:
+                out[-1]["bar"], bar = True, False
+            continue
         m = re.fullmatch(r"(\[[^\]]+\]|[^:\s]+)(?::([\d.]+))?", tok)
         if not m:
             raise ValueError(f"can't read {tok!r}")
@@ -388,6 +400,90 @@ def parse_notes(text, rests=False):
         if any(not 21 <= p <= 108 for p in pitches):
             raise ValueError(f"{tok} is off the piano")
         out.append({"pitches": pitches, "spelled": spelled, "beats": float(m.group(2) or 1)})
+    if bar:
+        raise ValueError("a bar line goes between two notes")
+    for a, b in zip(out, [*out[1:], None]):
+        if a.get("tie") and (b is None or b["pitches"] != a["pitches"]):
+            raise ValueError("a tie joins two notes of the same pitch")
+    return out
+
+
+STAFF_BEATS = {0.5, 1, 1.5, 2, 3, 4}       # the lengths the lesson staff can write (renderMini)
+
+
+def staff_note(tok, rests):
+    """One step of a Show or Try card's staff (parse_notes, `staff`)."""
+    tie = tok.endswith("-")
+    holds = None
+    if m := re.fullmatch(r"\[([^\]]*:[^\]]*)\](:[\d.]+)?", tok.rstrip("-")):
+        names = [n.partition(":") for n in m.group(1).split(",")]
+        step = m.group(2) or ""
+        holds = [float(h or step[1:] or 1) for _, _, h in names]
+        tok = f"[{','.join(n for n, _, _ in names)}]{step}"
+    note = parse_notes(tok.rstrip("-"), rests)[0]
+    if holds:
+        note["holds"] = holds
+    if tie:
+        note["tie"] = True
+    for b in [note["beats"], *(holds or [])]:
+        if b not in STAFF_BEATS:
+            raise ValueError(f"{tok}: one note can't last {b:g} beats on the staff (tie two)")
+    return note
+
+
+def staff_marks(card, marks):
+    """A Show or Try card's `staff:` (v0.63): the marks its lesson teaches, drawn on its staff.
+    `time: 3/4` (its bars are then checked), `slurs: [[1, 4]]`, `staccato:`, `accent:` and `fermata:`
+    (`all`, or a list), `dynamic: f` (from the first note, or `{1: f, 4: p}`), `tempo: Allegro`, `words: {4: rit.}` (above that note), `labels: [I, V7]` (one a note), and `pedal`,
+    `fingers` and `letters` (true). Notes are counted from 1 here, from 0 in the app."""
+    notes, out = card["notes"], {}
+
+    def places(v):
+        v = list(range(1, len(notes) + 1)) if v == "all" else v
+        if not isinstance(v, list) or any(not isinstance(i, int) or not 1 <= i <= len(notes) for i in v):
+            raise ValueError(f"staff: {v!r} should be the numbers of notes, 1 to {len(notes)}")
+        return [i - 1 for i in v]
+    for k, v in marks.items():
+        if k in ("staccato", "accent", "fermata"):
+            out[k] = places(v)
+        elif k == "slurs":
+            out[k] = [places(s) for s in v]
+            if any(len(s) != 2 or s[0] >= s[1] for s in out[k]):
+                raise ValueError(f"staff: a slur is [first note, last note], not {v!r}")
+        elif k == "labels":
+            if len(v) != len(notes):
+                raise ValueError("staff: labels and notes differ in length")
+            out[k] = [str(x) for x in v]
+        elif k == "dynamic":
+            out[k] = [[places([i])[0], d] for i, d in (v if isinstance(v, dict) else {1: v}).items()]
+            for _, d in out[k]:
+                if d not in DYNAMIC_VELOCITY:
+                    raise ValueError(f"staff: {d!r} is not one of {', '.join(DYNAMIC_VELOCITY)}")
+        elif k == "time":
+            if not re.fullmatch(r"\d/4", str(v)):
+                raise ValueError(f"staff: can't write the time signature {v!r}")
+            out[k] = v
+        elif k == "tempo":
+            out[k] = str(v)
+        elif k == "words":
+            out[k] = [[places([i])[0], str(w)] for i, w in v.items()]
+        elif k in ("pedal", "fingers", "letters"):
+            out[k] = bool(v)
+        else:
+            raise ValueError(f"staff: unknown mark {k!r}")
+    if out.get("fingers") and not card.get("fingers"):
+        raise ValueError("staff: the card has no fingers to show")
+    if "time" in out:
+        bars = [0.0]
+        for n in notes:
+            if n.get("bar"):
+                bars.append(0.0)
+            bars[-1] += n["beats"]
+        full = int(out["time"][0])
+        # an upbeat: a short first bar, which the last one makes up
+        upbeat = len(bars) > 2 and bars[0] < full and bars[0] + bars[-1] == full
+        if any(b != full for b in (bars[1:-1] if upbeat else bars)):
+            raise ValueError(f"staff: its bars have {', '.join(f'{b:g}' for b in bars)} beats, not {out['time'][0]}")
     return out
 
 
@@ -421,11 +517,18 @@ def build_lesson(path, skill_ids):
         card = {"kind": kind, "text": c.get("text", "")}
         try:
             if kind in ("show", "try"):
-                card["notes"] = parse_notes(c["notes"])
+                card["notes"] = parse_notes(c["notes"], rests=kind == "show", staff=True)
                 fingers = c.get("fingers")
                 if fingers is not None and len(fingers) != len(card["notes"]):
                     raise ValueError("fingers and notes differ in length")
+                # a chord has a list: a finger for each of its notes, as written
+                if any(len(n["pitches"]) > 1 and f is not None and not isinstance(f, list) for f, n in zip(fingers or [], card["notes"])):
+                    raise ValueError("a chord needs a list of fingers, one for each of its notes")
+                if any(isinstance(f, list) and len(f) != len(n["pitches"]) for f, n in zip(fingers or [], card["notes"])):
+                    raise ValueError("a step's list of fingers needs one for each of its notes")
                 card.update(fingers=fingers, hand=c.get("hand", "R"), clef=c.get("clef", "treble"))
+                if c.get("staff"):
+                    card["marks"] = staff_marks(card, c["staff"])
             if kind == "hear":
                 # `level` (0 to 1): how hard the app's piano plays it, for loud and soft (forte, piano)
                 card.update(play=parse_notes(c["play"], rests=True), tempo=c.get("tempo", 90), level=c.get("level", 1))
