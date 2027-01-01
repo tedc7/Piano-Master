@@ -6,6 +6,7 @@ What changed in each version of [architecture.md](architecture.md), newest first
 
 | Version | Date | Summary |
 | --- | --- | --- |
+| v0.63 | Jan 1, 2027 | From family practice: the staff on a lesson's Show and Try cards draws the mark the lesson teaches (slur, staccato, accent, fermata, pedal, rest, tie, dynamics, Allegro, time signature, bar line, finger numbers, letter names, chord numerals), and the grand staff puts each hand on its own staff; chords light up with a finger for each key; a whole rest hangs from the fourth line, and is the rest for a silent bar in any time signature |
 | v0.62 | Dec 7, 2026 | From a review of the design and the code for flaws: the database copied before a migration; one outbox for attempts, finished lessons and skips, kept in memory when the storage won't save; what was recorded (attempts, the client log, microphone recordings) read only with the parent's session or the dev box's own key; recordings as files, key presses compressed; one build version on the app and the API; every API package pinned and the same checks on every pull request; this document's history moved to the change log |
 | v0.61 | Dec 5, 2026 | From the parent: the session's length follows the student's own pattern within their level's range (finishing, playing on, stopping early, ending on weak tries), and days off no longer shorten it; a quick learner clearly ready for more gets the next skill whole in the same session, once a day |
 | v0.60 | Dec 5, 2026 | From the parent: under each level's name the Journey map says about how many practice days it takes at the student's pace, or how many a finished level took; the practice simulator runs on the real map for estimates; more new skills per session for quick learners noted for review |
@@ -57,6 +58,22 @@ What changed in each version of [architecture.md](architecture.md), newest first
 | v0.14 | Sep 23, 2026 | Skill API for the dev box and parent work requests; tempo presets; smooth automatic rewind as the main practice mode; wait mode optional |
 | v0.13 | Sep 23, 2026 | Review changes: server database and home-network model, evaluator spec, practice-aid factor, map-point unlocking, media and video skills with single approval, parent mode, security, backup, logging, testing, later-phase milestones, future enhancements |
 | v0.12 | Sep 20, 2026 | Baseline reviewed in "Architecture v0.12 — Review Findings" |
+
+## v0.63 (Jan 1, 2027)
+
+From family practice: a lesson's staff showed only plain notes, without the mark the lesson was teaching (the long curve of a slur, the staccato dot). All 84 lessons were reviewed, and 44 changed.
+
+- **The lesson staff draws marks (3 "Teaching concepts", 6.9):** `renderMini` (`client/src/lib/staff.ts`) had only notes and accidentals. It now draws what a card's `staff:` asks for, as the songs draw it, plus rests, ties and bar lines written in the notes. A tied note on a Try card is played once.
+- **The lessons:** slur, legato, staccato, accent, fermata, damper pedal, quarter rest, tie, forte and piano, mezzo forte, mezzo piano, Allegro, 4/4, 3/4, the measure (its Show card now has two measures with a bar line between them, its line recorded again), finger numbers, hand shift, crossing, the five lessons that teach letter names, and the I and V7, tonic and dominant lessons.
+- **Four lessons with no staff on any card** (half rest, whole rest, ritardando, upbeat) have a new Show card with one, its line recorded.
+- **The mark seen before it is heard or played:** staccato, accent, fermata, legato, Allegro, forte and piano, mezzo forte and mezzo piano described their mark on Explain and first showed it on Try. Each has a new Show card right after Explain, its line recorded, and the damper pedal has one after the card that explains its line. The loud and soft cards put their marks side by side on one staff.
+- **Fingers on a chord:** a lesson gave a chord one finger number, and every lit key showed it (the C chord as 1, 1, 1). A chord now lists a finger for each key (`[1, 3, 5]`), and the build refuses a single number.
+- **The whole rest, in lessons and songs:** it was drawn hanging from the third line, where the lesson says the fourth, and a silent bar of 3/4 was a dotted half rest. It hangs from the fourth line, and a whole bar of silence is a whole rest in any time signature. Drawing only: no song's notes or version change.
+- **An updated lesson shows at once:** after the deploy, the iPad still showed the Staccato lesson without its dots. The server gives the app's files no lifetime, so a browser chose one itself and kept a lesson it had opened before for days. The app now asks the server whether its copy of a lesson, the map or the song list is still good each time (`cache: "no-cache"`, as the voice index did).
+- **Allegro on its songs:** Lightly Row and Are You Sleeping? have `marks: {1: Allegro}`, since the lesson says the word is at the start of a piece; they go through the review list as updates, with the same audio. A mark with a capital is a tempo word, drawn upright; the others stay in italics.
+- **The grand staff:** the staff, Middle C, three C's and hands together show it where they showed one staff. Both hands at once puts Bass F on the bass staff as a half note under the right hand's two quarters (Bass F and Middle C were both on the bass staff, as quarter notes). On every grand staff the hands' notes line up and the brace isn't cut off.
+- **Fixed on the way:** the tie lesson's Try card drew its six beats as a quarter note. The build now refuses a length the staff can't write, bars that don't add up, and unknown marks.
+- **Tests:** `tools/tests/test_content.py` (the notes and marks read, errors, a finger for each key of a chord, an upbeat made up by the last bar, and the lessons about a mark or a rest show it). `tools/check_app.py` checks that Lightly Row and The Slowing Train draw their words; it named songs no longer in the library, so that check was skipped.
 
 ## v0.62 (Dec 7, 2026)
 

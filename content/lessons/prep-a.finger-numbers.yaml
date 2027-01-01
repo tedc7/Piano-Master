@@ -14,6 +14,8 @@ cards:
   - 2
   - 3
   hand: R
+  staff:
+    fingers: true
 - kind: try
   text: 'Play with the fingers the numbers say: 2, 3, 2, 3.'
   notes: C#4 D#4 C#4 D#4
@@ -23,6 +25,8 @@ cards:
   - 2
   - 3
   hand: R
+  staff:
+    fingers: true
 - kind: try
   text: 'Now finger 3 first, then finger 2.'
   notes: D#4 C#4 D#4 C#4
@@ -32,6 +36,8 @@ cards:
   - 3
   - 2
   hand: R
+  staff:
+    fingers: true
 - kind: check
   questions:
   - text: Which finger is number 1?

@@ -7,6 +7,20 @@ cards:
 - kind: explain
   text: Loud and soft make music more interesting. Forte means loud, and it's written f. Piano means soft, and it's
     written p.
+- kind: show
+  text: 'The f under the first note means forte, loud. Then the p means piano, soft.'
+  say: 'The letter F under the first note means forte, loud. Then the letter P means piano, soft.'
+  notes: F#4 G#4 A#4 F#4 G#4 A#4
+  fingers:
+  - 2
+  - 3
+  - 4
+  - 2
+  - 3
+  - 4
+  hand: R
+  staff:
+    dynamic: {1: f, 4: p}
 - kind: hear
   text: 'Forte: loud and strong.'
   play: F#4 G#4 A#4:2
@@ -23,6 +37,8 @@ cards:
   - 3
   - 4
   hand: R
+  staff:
+    dynamic: f
 - kind: try
   text: Now play them piano, soft and gentle.
   notes: F#4 G#4 A#4
@@ -31,6 +47,8 @@ cards:
   - 3
   - 4
   hand: R
+  staff:
+    dynamic: p
 - kind: check
   questions:
   - text: What does f mean?

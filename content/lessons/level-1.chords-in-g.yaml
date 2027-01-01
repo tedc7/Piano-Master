@@ -13,10 +13,12 @@ cards:
   text: 'The I chord in G: G, B, D.'
   notes: '[G2,B2,D3]'
   fingers:
-  - 5
+  - [5, 3, 1]
   hand: L
   clef: bass
   say: 'The one chord in G: G, B, D.'
+  staff:
+    labels: [I]
 - kind: hear
   text: I, V7, I in G.
   play: '[G2,B2,D3]:2 [C3,D3]:2 [G2,B2,D3]:4'
@@ -26,12 +28,14 @@ cards:
   text: Play I, V7, I in G with your left hand.
   notes: '[G2,B2,D3] [C3,D3] [G2,B2,D3]'
   fingers:
-  - 5
-  - 2
-  - 5
+  - [5, 3, 1]
+  - [2, 1]
+  - [5, 3, 1]
   hand: L
   clef: bass
   say: Play one, five-seven, one in G with your left hand.
+  staff:
+    labels: [I, V7, I]
 - kind: check
   questions:
   - text: The I chord in G is...

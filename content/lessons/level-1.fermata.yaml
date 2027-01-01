@@ -7,6 +7,16 @@ cards:
 - kind: explain
   text: 'A fermata is a curved line with a dot, like an eye watching over the note. It means: hold this note longer
     than its value. Let it ring, then go on.'
+- kind: show
+  text: 'The curved line with a dot over the last note is the fermata. Hold that note longer.'
+  notes: C4 E4 G4:2
+  fingers:
+  - 1
+  - 3
+  - 5
+  hand: R
+  staff:
+    fermata: [3]
 - kind: hear
   text: 'A fermata on the last note: it''s held longer.'
   play: C4 E4 G4:1 G4:4
@@ -22,6 +32,8 @@ cards:
   - 3
   - 5
   hand: R
+  staff:
+    fermata: [3]
 - kind: check
   questions:
   - text: A fermata means...

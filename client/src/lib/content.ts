@@ -24,7 +24,9 @@ export interface Rules { curriculum: string[]; genres: Record<string, boolean>; 
 let loading: Promise<Content> | null = null;
 
 async function json<T>(url: string): Promise<T> {
-  const r = await fetch(url);
+  // "no-cache": the browser asks the server whether its copy is still good. The server gives the app's
+  // files no lifetime, so the browser would choose one itself and show an old map or lesson for days
+  const r = await fetch(url, { cache: "no-cache" });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.json() as Promise<T>;
 }

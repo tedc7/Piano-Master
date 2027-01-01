@@ -28,7 +28,7 @@
   import { KeyboardView, keyboardRange, noteName } from "../lib/keyboard";
   import type { MidiNote, MidiPedal } from "../lib/midi";
   import { go } from "../lib/route";
-  import { renderMini, type MiniNote } from "../lib/staff";
+  import { renderMini, type MiniMarks, type MiniNote } from "../lib/staff";
   import { stars } from "../lib/scoring";
   import { echoScore, MAX_REPLAYS, questionPoints } from "../lib/theory";
   import { SAY } from "../lib/lessonPhrases";
@@ -43,7 +43,8 @@
     kind: "explain" | "show" | "hear" | "try" | "check" | "echo" | "watch";
     text: string;
     notes?: MiniNote[];
-    fingers?: number[] | null;
+    fingers?: (number | number[] | null)[] | null;   // one for the step, or one for each of its pitches
+    marks?: MiniMarks;               // what the lesson teaches, drawn on the staff (v0.63)
     hand?: "R" | "L" | "RL";
     clef?: "treble" | "bass" | "grand";
     play?: MiniNote[];
@@ -105,7 +106,7 @@
     void (async () => {
       try { skill = (await loadContent()).map.skills.find((s) => s.id === skillId) ?? null; } catch { /* title only */ }
       try {
-        const r = await fetch(`content/lessons/${encodeURIComponent(skillId)}.json`);
+        const r = await fetch(`content/lessons/${encodeURIComponent(skillId)}.json`, { cache: "no-cache" });   // ask for a newer copy: an update must show at once
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         lesson = await r.json();
         done = lesson!.cards.map((c) => c.kind !== "try" && c.kind !== "check" && c.kind !== "echo");
@@ -157,7 +158,7 @@
       kb = new KeyboardView(kbHost, lo, hi);
       if (c.kind === "check") kb.onTap((p) => answer(p));
     }
-    if (staffHost && c.notes) heads = renderMini(staffHost, c.notes, c.clef ?? "treble");
+    if (staffHost && c.notes) heads = renderMini(staffHost, c.notes, c.clef ?? "treble", c.marks, c.fingers, c.hand);
     if (c.kind === "show") void readThen(true, SAY.showYou, showMe);
     if (c.kind === "hear" && autoRead) void readThen(true, SAY.hereItIs, () => void hear(c.play ?? [], c.tempo, c.level));
     if (c.kind === "try") hint();
@@ -178,14 +179,28 @@
     return [...(c.notes ?? []), ...(c.play ?? []), ...answers, ...(c.contrast?.play ?? [])];
   }
 
-  const handOf = (c: Card, i: number): Hand => (c.hand === "RL" ? (Math.min(...c.notes![i].pitches) < 60 ? "L" : "R") : (c.hand ?? "R") as Hand);
+  const handOf = (c: Card, pitch: number): Hand => (c.hand === "RL" ? (pitch < 60 ? "L" : "R") : (c.hand ?? "R") as Hand);
+
+  /** The keys down at step `i`, with their fingers: its own, and any still held from a step before. */
+  function keysAt(c: Card, i: number): { pitch: number; hand: Hand; finger?: number }[] {
+    const keys: { pitch: number; hand: Hand; finger?: number }[] = [];
+    for (let j = i; j >= 0; j--) {
+      const n = c.notes![j], f = c.fingers?.[j];
+      const gone = c.notes!.slice(j, i).reduce((t, x) => t + x.beats, 0);
+      for (const [k, pitch] of n.pitches.entries()) {
+        if (j < i && !(n.holds && n.holds[k] > gone + 1e-6)) continue;
+        keys.push({ pitch, hand: handOf(c, pitch), finger: (Array.isArray(f) ? f[k] : f) ?? undefined });
+      }
+    }
+    return keys;
+  }
 
   function light(i: number | null): void {
     const c = card!;
     heads.flat().forEach((h) => h.classList.remove("pm-glow"));
     if (i === null) { kb?.setTargets([]); return; }
     heads[i]?.forEach((h) => h.classList.add("pm-glow"));
-    kb?.setTargets(c.notes![i].pitches.map((p) => ({ pitch: p, hand: handOf(c, i), finger: c.fingers?.[i] })));
+    kb?.setTargets(keysAt(c, i));
   }
 
   /** With Auto-read on: read the card (on arriving, after the pause), say `cue` ("I'll show you",
@@ -310,7 +325,8 @@
     if (want.includes(pitch)) {
       kb?.press(pitch, "ok");
       if (want.every((p) => held.has(p))) {
-        progress++;
+        // a tied note is held on, not played again
+        do progress++; while (c.notes![progress - 1].tie);
         feedback = progress < c.notes!.length ? "Yes!" : `${SAY.tryDone} 🎉`;
         if (progress >= c.notes!.length) { done[step] = true; say(SAY.tryDone); }
         hint();

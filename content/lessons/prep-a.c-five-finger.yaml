@@ -17,6 +17,8 @@ cards:
   - 4
   - 5
   hand: R
+  staff:
+    letters: true
 - kind: show
   text: 'Left hand, one C lower: finger 5 on C, up to the thumb on G.'
   notes: C3 D3 E3 F3 G3
@@ -28,6 +30,8 @@ cards:
   - 1
   hand: L
   clef: bass
+  staff:
+    letters: true
 - kind: hear
   text: Up the C 5-finger scale and back down to the home note.
   play: C4 D4 E4 F4 G4:2 F4 E4 D4 C4:2
@@ -42,6 +46,8 @@ cards:
   - 4
   - 5
   hand: R
+  staff:
+    letters: true
 - kind: try
   text: 'Now the left hand: C D E F G with fingers 5 to 1.'
   notes: C3 D3 E3 F3 G3
@@ -53,6 +59,8 @@ cards:
   - 1
   hand: L
   clef: bass
+  staff:
+    letters: true
 - kind: check
   questions:
   - text: In the right-hand C 5-finger scale, which finger plays G?

@@ -1089,7 +1089,7 @@ def main():
         # Level 1's marks (v0.58): the pedal and the words of expression are drawn, and staccato,
         # accents and slurs reach the staff from the song's file
         have = {e["id"] for e in index["pieces"]}
-        for pid, what in (("bells-in-the-valley", "pedal"), ("shepherd-evening", "mark"), ("paper-boats", "slurs"),
+        for pid, what in (("bells-in-the-valley", "pedal"), ("lightly-row", "mark"), ("slowing-train", "mark"), ("paper-boats", "slurs"),
                           ("popcorn-pops", "staccato"), ("stomping-dinosaur", "accent")):
             if pid not in have:
                 continue

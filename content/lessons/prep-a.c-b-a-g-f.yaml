@@ -18,6 +18,8 @@ cards:
   - 5
   hand: L
   clef: bass
+  staff:
+    letters: true
 - kind: hear
   text: The left hand from Middle C, down to F and back up.
   play: C4 B3 A3 G3 F3:2 G3 A3 B3 C4:2
@@ -31,6 +33,8 @@ cards:
   - 3
   hand: L
   clef: bass
+  staff:
+    letters: true
 - kind: echo
   text: Listen, then play it back with your left hand.
   play: B3 A3 G3 A3 B3

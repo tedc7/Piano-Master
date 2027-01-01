@@ -7,6 +7,17 @@ cards:
 - kind: explain
   text: 'Staccato means short and detached. A dot above or below a note says: bounce off the key quickly, as if
     it were hot. It''s the opposite of legato.'
+- kind: show
+  text: 'See the dot by each note? It means staccato: short and bouncy.'
+  notes: C4 E4 G4 E4
+  fingers:
+  - 1
+  - 3
+  - 5
+  - 3
+  hand: R
+  staff:
+    staccato: all
 - kind: hear
   text: 'Staccato: short and bouncy.'
   play: C4:0.4 r:0.6 E4:0.4 r:0.6 G4:0.4 r:0.6 E4:0.4 r:0.6 C4:2
@@ -24,6 +35,8 @@ cards:
   - 3
   - 5
   hand: R
+  staff:
+    staccato: all
 - kind: try
   text: Now bounce the left hand.
   notes: G3 E3 C3
@@ -33,6 +46,8 @@ cards:
   - 5
   hand: L
   clef: bass
+  staff:
+    staccato: all
 - kind: check
   questions:
   - text: A dot over or under a note means...

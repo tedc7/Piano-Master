@@ -1,7 +1,7 @@
 // The moving staff: the whole piece in playback order rendered once by VexFlow into one wide SVG
 // (arch §3; tested at 60 fps with glides on the iPad A16). Ported from the sync probe.
 import {
-  Accidental, Articulation, Beam, Curve, Dot, Formatter, FretHandFinger, GraceNote, GraceNoteGroup, Modifier, Renderer, Stave,
+  Accidental, Articulation, BarNote, Beam, Curve, Dot, Formatter, Fraction, FretHandFinger, GraceNote, GraceNoteGroup, Modifier, Renderer, Stave,
   StaveConnector, StaveNote, StaveTie, Tuplet, Voice, type RenderContext, type Tickable,
 } from "vexflow/bravura";
 import type { Grace, Notation, Piece, Spelled } from "./types";
@@ -101,6 +101,17 @@ function slope(map: [number, number][], i: number): number {
   return map.length > i + 1 ? (map[i + 1][1] - map[i][1]) / Math.max(map[i + 1][0] - map[i][0], 1e-6) : 40;
 }
 
+/** A full bar's length in quarter-note beats: "6/8" is 3. */
+const beatsIn = (timeSig: string) => { const [n, d] = timeSig.split("/").map(Number); return n * 4 / d; };
+
+/** Where a rest is drawn: a whole rest hangs from the fourth line, a line above the others, which
+ *  are centred on the third (v0.63). A staff's second voice has its rests lower down. */
+function restKey(clef: Clef, duration: string, lower = false): string {
+  const whole = duration === "w";
+  if (clef === "bass") return lower ? (whole ? "a/2" : "f/2") : whole ? "f/3" : "d/3";
+  return lower ? (whole ? "g/4" : "e/4") : whole ? "d/5" : "b/4";
+}
+
 interface MeasureDraw {
   e: Timeline["entries"][number];
   perStaff: { voice: Voice; beams: Beam[]; tuplets: Tuplet[] }[][];
@@ -173,6 +184,7 @@ export function renderStaff(host: HTMLElement, tl: Timeline, nota: Notation, box
   }
   let drawnClefs: Clef[] = [...staves];
   let fifths = h.keySig;
+  let barBeats = beatsIn(ts);                   // a full bar's length in the time signature in force
   let graceCount = 0;
 
   // pass 1: notes, voices and widths
@@ -182,6 +194,7 @@ export function renderStaff(host: HTMLElement, tl: Timeline, nota: Notation, box
     const clefChange = clefs.map((c, i) => k > 0 && c !== drawnClefs[i]);
     drawnClefs = clefs;
     if (e.m.keySig !== undefined) fifths = e.m.keySig;
+    if (e.m.timeSig !== undefined) barBeats = beatsIn(e.m.timeSig);
     const perStaff = staves.map((_, s) => {
       const clef = clefs[s];
       const voices = new Map<number, TimelineNote[]>();
@@ -206,7 +219,6 @@ export function renderStaff(host: HTMLElement, tl: Timeline, nota: Notation, box
         let cursor = e.start;
         const end = e.start + e.duration;
         const dir = multi ? (vi === 0 ? 1 : -1) : 0;
-        const restKey = clef === "bass" ? (vi ? "f/2" : "d/3") : (vi ? "e/4" : "b/4");
         // tuplets: consecutive tuplet notes grouped until they fill their span (3 eighths in a beat)
         const tuplets: Tuplet[] = [];
         let run: { notes: StaveNote[]; acc: number; base: number; tup: [number, number] } | null = null;
@@ -222,10 +234,18 @@ export function renderStaff(host: HTMLElement, tl: Timeline, nota: Notation, box
           if (run.acc >= run.base * run.tup[1] - 1e-6) flush();
         };
         const rest = (len: number) => {
+          // a whole bar of silence is a whole rest in any time signature (v0.63), not a dotted half in 3/4
+          if (Math.abs(len - e.duration) < 1e-6 && Math.abs(len - barBeats) < 1e-6) {
+            const r = new StaveNote({ keys: [restKey(clef, "w", vi > 0)], duration: "wr", clef, duration_override: new Fraction(Math.round(len * 4096), 1) });
+            tick.push(r);
+            tickInfo.push({ vf: r, beat: cursor });
+            cursor += len;
+            return;
+          }
           const tup: [number, number] | null = isTriplet(len) ? [3, 2] : null;
           const f = tup ? 2 / 3 : 1;
           for (const p of durPieces(len / f)) {
-            const r = new StaveNote({ keys: [restKey], duration: p[1] + "r", dots: p[2], clef });
+            const r = new StaveNote({ keys: [restKey(clef, p[1], vi > 0)], duration: p[1] + "r", dots: p[2], clef });
             if (p[2]) Dot.buildAndAttach([r], { all: true });
             tick.push(r);
             tickInfo.push({ vf: r, beat: cursor });
@@ -459,12 +479,13 @@ export function renderStaff(host: HTMLElement, tl: Timeline, nota: Notation, box
       }
     }
   }
-  // words of expression (rit., grow louder) above the upper staff, in italics (v0.58)
+  // words above the upper staff (v0.58): expression (rit., grow louder) in italics, and a tempo word,
+  // which has a capital (Allegro), upright, as in printed music (v0.63)
   for (const mk of nota.marks ?? []) {
     for (const e of tl.entries) {
       if (mk.beat >= e.m.start - 1e-6 && mk.beat < e.m.start + e.m.duration - 1e-6) {
         const t = addText(mk.text, xAt(map, e.start + mk.beat - e.m.start), TOP - 40, 15, "bold");
-        t.setAttribute("font-style", "italic");
+        if (!/^[A-Z]/.test(mk.text)) t.setAttribute("font-style", "italic");
         t.setAttribute("text-anchor", "start");
         t.classList.add("mark");
       }
@@ -573,56 +594,188 @@ export function renderStaff(host: HTMLElement, tl: Timeline, nota: Notation, box
 }
 
 
-export interface MiniNote { pitches: number[]; spelled: Spelled[]; beats: number }
+/** One step of a lesson card: a note, a chord, or (no pitches) a rest. On Show and Try cards (v0.63):
+ *  `holds` gives each pitch its own length when they differ (one hand holding while the other goes
+ *  on), `tie` joins it to the next note, and `bar` puts a bar line before it. */
+export interface MiniNote { pitches: number[]; spelled: Spelled[]; beats: number; holds?: number[]; tie?: boolean; bar?: boolean }
+
+/** The marks on a lesson card's staff (v0.63), drawn as the songs draw them. Numbers are places in
+ *  the card's notes, from 0. */
+export interface MiniMarks {
+  time?: string;                                // the time signature, "3/4"
+  slurs?: [number, number][];
+  staccato?: number[];
+  accent?: number[];
+  fermata?: number[];
+  dynamic?: [number, string][];                 // under the note it starts from: f, mp
+  tempo?: string;                               // a tempo word above the start: Allegro
+  words?: [number, string][];                   // words of expression above a note: rit.
+  pedal?: boolean;                              // held down for the whole card
+  fingers?: boolean;                            // the card's finger numbers, at the note heads
+  letters?: boolean;                            // letter names under the heads, as in the pre-staff songs
+  labels?: string[];                            // a word under each note: I, V7
+}
 
 const MINI_DUR: Record<number, [string, number]> = { 0.5: ["8", 0], 1: ["q", 0], 1.5: ["q", 1], 2: ["h", 0], 3: ["h", 1], 4: ["w", 0] };
 
-/** A small staff for a concept lesson's Show card: the notes in order, on the treble, bass or
- *  grand staff (a note goes on the bass staff below middle C). Returns each note's note-head
- *  group, to light up in turn. */
-export function renderMini(host: HTMLElement, notes: MiniNote[], clef: "treble" | "bass" | "grand"): Element[][] {
+/** A small staff for a concept lesson's Show and Try cards: the notes in order, on the treble, bass
+ *  or grand staff (there, pitches below middle C go on the bass staff), with the marks the lesson
+ *  teaches. Returns each note's note-head group, to light up in turn. */
+export function renderMini(host: HTMLElement, notes: MiniNote[], clef: "treble" | "bass" | "grand", marks: MiniMarks = {},
+                           fingers?: (number | number[] | null)[] | null, hand: "R" | "L" | "RL" = "R"): Element[][] {
   host.innerHTML = "";
   const grand = clef === "grand";
-  const width = Math.max(260, 90 + notes.length * 62);
+  const before = marks.time ? 130 : 100;        // the clef, and the time signature
+  const width = Math.max(260, before - 10 + notes.length * 62 + notes.filter((n) => n.bar).length * 20);
   const renderer = new Renderer(host as HTMLDivElement, Renderer.Backends.SVG);
   renderer.resize(width, grand ? 250 : 150);
   const ctx = renderer.getContext();
   const staves = grand ? [new Stave(10, 10, width - 20), new Stave(10, 120, width - 20)] : [new Stave(10, 20, width - 20)];
   const clefs: ("treble" | "bass")[] = grand ? ["treble", "bass"] : [clef];
-  staves.forEach((st, i) => st.addClef(clefs[i]).setContext(ctx).draw());
-  if (grand) new StaveConnector(staves[0], staves[1]).setType(StaveConnector.type.BRACE).setContext(ctx).draw();
-  const staffOf = (n: MiniNote) => (grand ? (Math.min(...n.pitches) < 60 ? 1 : 0) : 0);
+  staves.forEach((st, i) => {
+    st.addClef(clefs[i]);
+    if (marks.time) st.addTimeSignature(marks.time);
+    st.setContext(ctx).draw();
+  });
+  if (grand) {
+    for (const t of [StaveConnector.type.BRACE, StaveConnector.type.SINGLE_LEFT, StaveConnector.type.SINGLE_RIGHT]) {
+      new StaveConnector(staves[0], staves[1]).setType(t).setContext(ctx).draw();
+    }
+  }
+  const staffOf = (p: number) => (grand && p < 60 ? 1 : 0);
+  const starts: number[] = [];
+  notes.reduce((t, n) => { starts.push(t); return t + n.beats; }, 0);
   const voices = staves.map((_, si) => {
-    const tick: StaveNote[] = notes.map((n) => {
-      const [d, dots] = MINI_DUR[n.beats] ?? ["q", 0];
-      const mine = staffOf(n) === si;
-      const vn = mine
-        ? new StaveNote({ keys: n.spelled.map((x) => vexKey({ spelled: x })), duration: d, dots, clef: clefs[si], auto_stem: true })
-        : new StaveNote({ keys: [clefs[si] === "bass" ? "d/3" : "b/4"], duration: d + "r", dots, clef: clefs[si] });
+    const ticks: Tickable[] = [];
+    const at: (StaveNote | null)[] = [];        // each step's note on this staff
+    const heads: number[][] = [];               // its pitches there, as places in the step's pitches
+    const silent = !notes.some((n) => n.pitches.some((p) => staffOf(p) === si));
+    let until = 0;                              // this staff is taken up to here by a held note
+    notes.forEach((n, i) => {
+      if (n.bar) ticks.push(new BarNote());
+      const mine = n.pitches.map((_p, k) => k).filter((k) => staffOf(n.pitches[k]) === si);
+      heads.push(mine);
+      at.push(null);
+      if ((!mine.length && starts[i] < until - 1e-6) || (silent && si > 0)) return;
+      const beats = mine.length ? n.holds?.[mine[0]] ?? n.beats : n.beats;
+      const [d, dots] = MINI_DUR[beats] ?? ["q", 0];
+      const vn = mine.length
+        ? new StaveNote({ keys: mine.map((k) => vexKey({ spelled: n.spelled[k] })), duration: d, dots, clef: clefs[si], auto_stem: true })
+        : new StaveNote({ keys: [restKey(clefs[si], d)], duration: d + "r", dots, clef: clefs[si] });
       if (dots) Dot.buildAndAttach([vn], { all: true });
-      if (mine) n.spelled.forEach((x, i) => { if (x.alter) vn.addModifier(new Accidental(ACC[String(x.alter)]), i); });
-      return vn;
+      const headSide = vn.getStemDirection() > 0 ? Modifier.Position.BELOW : Modifier.Position.ABOVE;
+      if (mine.length) {
+        if (marks.fermata?.includes(i)) vn.addModifier(new Articulation("a@a").setPosition(Modifier.Position.ABOVE), 0);
+        if (marks.staccato?.includes(i)) vn.addModifier(new Articulation("a.").setPosition(headSide), 0);
+        if (marks.accent?.includes(i)) vn.addModifier(new Articulation("a>").setPosition(headSide), 0);
+      }
+      mine.forEach((k, ki) => {
+        if (n.spelled[k].alter) vn.addModifier(new Accidental(ACC[String(n.spelled[k].alter)]), ki);
+        const f = fingers?.[i];
+        const number = Array.isArray(f) ? f[k] : k === 0 ? f : null;
+        if (marks.fingers && number) {
+          const left = hand === "L" || (hand === "RL" && n.pitches[k] < 60);
+          vn.addModifier(new FretHandFinger(String(number)).setPosition(left ? Modifier.Position.BELOW : Modifier.Position.ABOVE), ki);
+        }
+      });
+      at[i] = vn;
+      ticks.push(vn);
+      until = starts[i] + beats;
     });
     const v = new Voice({ num_beats: 4, beat_value: 4 }).setMode(Voice.Mode.SOFT);
-    v.addTickables(tick as Tickable[]);
-    return { v, tick };
+    v.addTickables(ticks);
+    return { v, at, heads, drawn: ticks.length > 0 };
   });
-  new Formatter().joinVoices(voices.map((x) => x.v)).format(voices.map((x) => x.v), width - 100);
-  voices.forEach((x, i) => x.v.draw(ctx, staves[i]));
-  // cropped to what was drawn (v0.52): the canvas leaves room for notes far above or below the
-  // staff, which most cards don't have, and the blank space pushed a card's Next off the screen
+  const drawn = voices.filter((x) => x.drawn).map((x) => x.v);
+  const fmt = new Formatter();
+  for (const v of drawn) fmt.joinVoices([v]);   // each staff by itself, so the hands' notes line up
+  fmt.format(drawn, width - before);
+  voices.forEach((x, i) => { if (x.drawn) x.v.draw(ctx, staves[i]); });
+  const noteAt = (i: number) => voices.map((x) => x.at[i]).find((n) => n) ?? null;
+  notes.forEach((n, i) => {
+    const a = noteAt(i), b = noteAt(i + 1);
+    if (!n.tie || !a || !b) return;
+    const all = n.pitches.map((_p, k) => k);
+    new StaveTie({ first_note: a, last_note: b, first_indices: all, last_indices: all }).setContext(ctx).draw();
+  });
+  for (const [from, to] of marks.slurs ?? []) {
+    const a = noteAt(from), b = noteAt(to);
+    if (!a || !b) continue;
+    // under the heads when every stem goes up, otherwise over everything, clear of the stems
+    const over = notes.slice(from, to + 1).some((_n, k) => noteAt(from + k)?.getStemDirection() === -1);
+    const end = (n: StaveNote) => (over && n.getStemDirection() > 0 ? Curve.Position.NEAR_TOP : Curve.Position.NEAR_HEAD);
+    new Curve(a, b, { cps: [{ x: 0, y: 12 }, { x: 0, y: 12 }], position: end(a), position_end: end(b),
+      invert: over && b.getStemDirection() > 0 }).setContext(ctx).draw();
+  }
   const svg = host.querySelector("svg");
   if (svg) {
+    drawMiniText(svg, notes, marks, noteAt);
+    // cropped to what was drawn (v0.52): the canvas leaves room for notes far above or below the
+    // staff, which most cards don't have, and the blank space pushed a card's Next off the screen
     const bb = svg.getBBox(), pad = 8;
     if (bb.height > 0) {
       const top = Math.floor(bb.y - pad), h = Math.ceil(bb.height + 2 * pad);
-      svg.setAttribute("viewBox", `0 ${top} ${width} ${h}`);
+      const left = Math.min(0, Math.floor(bb.x - 2));   // a grand staff's brace is left of the canvas
+      svg.setAttribute("viewBox", `${left} ${top} ${width - left} ${h}`);
+      svg.setAttribute("width", String(width - left));
+      svg.style.width = `${width - left}px`;
       svg.setAttribute("height", String(h));
       svg.style.height = `${h}px`;
     }
   }
-  return notes.map((n, i) => {
-    const vn = voices[staffOf(n)].tick[i];
-    return vn.noteHeads.map((h) => h.getSVGElement()).filter((e): e is SVGElement => !!e);
-  });
+  // a step's own note heads; the rest the other hand has meanwhile doesn't light up with them
+  return notes.map((n, i) => voices.flatMap((x) => (x.heads[i].length || !n.pitches.length ? x.at[i]?.noteHeads ?? [] : []))
+    .map((h) => h.getSVGElement()).filter((e): e is SVGElement => !!e));
+}
+
+/** A lesson staff's words: letter names, the dynamic mark, labels and the pedal line below what is
+ *  drawn so far, one under the other, and the tempo word above it. */
+function drawMiniText(svg: SVGSVGElement, notes: MiniNote[], marks: MiniMarks, noteAt: (i: number) => StaveNote | null): void {
+  const serif = "'Times New Roman', Georgia, serif";
+  const text = (txt: string, x: number, y: number, size: number, cls: string, attrs: Record<string, string> = {}) => {
+    const el = document.createElementNS(SVG_NS, "text");
+    for (const [k, v] of Object.entries({ x: String(x), y: String(y), "font-size": String(size), "font-weight": "bold",
+      "font-family": "-apple-system, 'Segoe UI', Roboto, sans-serif", "text-anchor": "middle", fill: LYRIC_FILL, ...attrs })) el.setAttribute(k, v);
+    el.textContent = txt;
+    el.classList.add(cls);
+    svg.appendChild(el);
+  };
+  const below = () => { const b = svg.getBBox(); return b.y + b.height; };
+  const each = (fn: (vn: StaveNote, n: MiniNote, i: number) => void) => notes.forEach((n, i) => { const vn = noteAt(i); if (vn) fn(vn, n, i); });
+  if (marks.letters) {
+    each((vn, n) => {
+      if (n.pitches.length !== 1 || n.spelled[0].alter) return;
+      text(n.spelled[0].step, centerX(vn) + (vn.getStemDirection() < 0 ? 4 : 0), vn.getYs()[0] + 18, 13, "note-letter", { fill: LETTER_FILL });
+    });
+  }
+  if (marks.dynamic) {
+    const y = below() + 18;
+    for (const [i, mark] of marks.dynamic) {
+      const vn = noteAt(i);
+      if (vn) text(mark, centerX(vn), y, 24, "dynamic", { "font-family": serif, "font-style": "italic" });
+    }
+  }
+  if (marks.labels) {
+    const y = below() + 18;
+    each((vn, _n, i) => { if (marks.labels![i]) text(marks.labels![i], centerX(vn), y, 16, "label", { "font-family": serif }); });
+  }
+  if (marks.pedal) {
+    const first = noteAt(0), y = below() + 18;
+    if (first) {
+      const x1 = centerX(first), x2 = svg.getBBox().x + svg.getBBox().width - 10;
+      text("Ped.", x1, y, 16, "pedal", { "font-family": serif, "font-style": "italic" });
+      const line = document.createElementNS(SVG_NS, "path");
+      for (const [k, v] of Object.entries({ d: `M${x1 + 22},${y - 4} L${x2},${y - 4} L${x2},${y - 16}`, stroke: LYRIC_FILL, "stroke-width": "1.5", fill: "none" })) line.setAttribute(k, v);
+      line.classList.add("pedal");
+      svg.appendChild(line);
+    }
+  }
+  if (marks.words) {
+    const y = svg.getBBox().y - 4;
+    for (const [i, w] of marks.words) {
+      const vn = noteAt(i);
+      if (vn) text(w, centerX(vn) - 6, y, 18, "mark", { "font-family": serif, "font-style": "italic", "text-anchor": "start" });
+    }
+  }
+  if (marks.tempo) text(marks.tempo, 12, svg.getBBox().y - 4, 18, "tempo", { "font-family": serif, "text-anchor": "start" });
 }

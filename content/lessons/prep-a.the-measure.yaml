@@ -8,13 +8,15 @@ cards:
   text: In music the beats are grouped into measures, and each measure has the same number of beats. Bar lines are
     the lines that divide the music into measures.
 - kind: show
-  text: One measure of four quarter notes.
-  notes: C4 D4 E4 F4
+  text: Two measures of four beats, with a bar line between them.
+  notes: C4 D4 E4 F4 | G4:2 G4:2
   fingers:
   - 1
   - 2
   - 3
   - 4
+  - 5
+  - 5
   hand: R
 - kind: hear
   text: 'Two measures: four beats, then four beats. Can you hear where the second one starts?'

@@ -7,6 +7,18 @@ cards:
 - kind: explain
   text: Legato means smooth and connected. Hold each key down until the next one sounds, so the notes join together
     with no gap between them.
+- kind: show
+  text: 'The long curved line joins the notes together. Play them legato, smooth and connected.'
+  notes: C4 D4 E4 F4 G4
+  fingers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  hand: R
+  staff:
+    slurs: [[1, 5]]
 - kind: hear
   text: 'Legato: each note joins the next.'
   play: C4 D4 E4 F4 G4:2
@@ -24,6 +36,8 @@ cards:
   - 4
   - 5
   hand: R
+  staff:
+    slurs: [[1, 5]]
 - kind: try
   text: Now the left hand, legato, from G down to C.
   notes: G3 F3 E3 D3 C3
@@ -35,6 +49,8 @@ cards:
   - 5
   hand: L
   clef: bass
+  staff:
+    slurs: [[1, 5]]
 - kind: check
   questions:
   - text: What does legato mean?

@@ -22,8 +22,8 @@ cards:
   text: Play C and G together with fingers 1 and 5.
   notes: '[C4,G4] [C4,G4]'
   fingers:
-  - 1
-  - 1
+  - [1, 5]
+  - [1, 5]
   hand: R
 - kind: check
   questions:

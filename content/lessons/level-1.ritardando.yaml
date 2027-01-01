@@ -9,6 +9,22 @@ cards:
     coming into the station.
   say: Ritardando, written R I T, means slow down little by little. It's often near the end of a piece, like a train
     coming into the station.
+- kind: show
+  text: The letters rit. are above the music. Start slowing down there, all the way to the last note.
+  say: The letters R I T are above the music. Start slowing down there, all the way to the last note.
+  notes: G4 F4 E4 F4 | E4 D4 C4:2
+  fingers:
+  - 5
+  - 4
+  - 3
+  - 4
+  - 3
+  - 2
+  - 1
+  hand: R
+  staff:
+    time: 4/4
+    words: {5: rit.}
 - kind: hear
   text: Steady, then slowing down.
   play: C4 D4 E4 F4 G4 F4:1.2 E4:1.4 D4:1.7 C4:3

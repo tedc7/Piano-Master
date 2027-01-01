@@ -9,7 +9,7 @@ cards:
     notes' beats added together.
 - kind: show
   text: 'A half note tied to a whole note: play once, hold for six beats.'
-  notes: G4:2 G4:4
+  notes: G4:2- G4:4
   fingers:
   - 5
   - 5
@@ -23,8 +23,9 @@ cards:
     play: C4 D4 E4 F4 G4:2 G4:4 F4 E4 D4 C4:4
 - kind: try
   text: Play G once and hold it while you count six beats.
-  notes: G4:6
+  notes: G4:2- G4:4
   fingers:
+  - 5
   - 5
   hand: R
 - kind: check

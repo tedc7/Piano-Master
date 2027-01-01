@@ -16,6 +16,8 @@ cards:
   - 3
   - 4
   hand: R
+  staff:
+    slurs: [[1, 4]]
 - kind: hear
   text: A slur over each two bars, with a lift at the end of each.
   play: C4 D4 E4 F4 G4:1.6 r:0.4 G4 F4 E4 D4 C4:2
@@ -29,6 +31,8 @@ cards:
   - 5
   - 3
   hand: R
+  staff:
+    slurs: [[1, 4]]
 - kind: check
   questions:
   - text: A slur is a curved line over notes that are...

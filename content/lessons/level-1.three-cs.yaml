@@ -14,7 +14,8 @@ cards:
   - 5
   - 1
   - 1
-  hand: R
+  hand: RL
+  clef: grand
 - kind: hear
   text: Three C's, each an octave higher.
   play: C3:2 C4:2 C5:2

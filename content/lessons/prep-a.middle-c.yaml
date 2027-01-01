@@ -13,6 +13,7 @@ cards:
   fingers:
   - 1
   hand: R
+  clef: grand
 - kind: show
   text: Middle C with the left thumb.
   notes: C4

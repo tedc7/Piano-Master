@@ -19,12 +19,16 @@ cards:
   - 3
   - 5
   hand: R
+  staff:
+    fingers: true
 - kind: try
   text: 'Now cross: left-hand finger 2 on Treble C.'
   notes: C5
   fingers:
   - 2
   hand: L
+  staff:
+    fingers: true
 - kind: check
   questions:
   - text: To cross over, you...

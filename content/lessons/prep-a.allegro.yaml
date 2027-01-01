@@ -6,6 +6,17 @@ title: Allegro
 cards:
 - kind: explain
   text: Allegro is an Italian word written at the start of a piece. It means fast and lively.
+- kind: show
+  text: 'Allegro is written above the start of the music. It tells you to play fast and lively.'
+  notes: C4 E4 F4 G4
+  fingers:
+  - 1
+  - 3
+  - 4
+  - 5
+  hand: R
+  staff:
+    tempo: Allegro
 - kind: hear
   text: 'This tune played allegro: fast and lively!'
   play: C4 E4 F4 G4:3 C4 E4 F4 G4:3
@@ -22,6 +33,8 @@ cards:
   - 4
   - 5
   hand: R
+  staff:
+    tempo: Allegro
 - kind: check
   questions:
   - text: What does allegro mean?

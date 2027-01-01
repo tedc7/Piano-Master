@@ -18,6 +18,8 @@ cards:
   - 2
   - 3
   hand: R
+  staff:
+    fingers: true
 - kind: hear
   text: 'Listen: the same little pattern, one key higher each time.'
   play: C4 D4 E4:2 D4 E4 F4:2 E4 F4 G4:2
@@ -33,6 +35,8 @@ cards:
   - 2
   - 3
   hand: R
+  staff:
+    fingers: true
 - kind: check
   questions:
   - text: When the hand hops, which note tells you the finger?

@@ -7,6 +7,20 @@ cards:
 - kind: explain
   text: 'Some songs start with an upbeat: a note before the first full measure, leading into the strong first beat.
     The last measure is then short by the same number of beats, so the two together make one full measure.'
+- kind: show
+  text: The first G is the upbeat, before the first bar line. The last measure has only three beats.
+  notes: G4 | C4 D4 E4 C4 | D4 C4:2
+  fingers:
+  - 5
+  - 1
+  - 2
+  - 3
+  - 1
+  - 2
+  - 1
+  hand: R
+  staff:
+    time: 4/4
 - kind: hear
   text: Count 1, 2, 3, and the upbeat comes on 4.
   play: r:3 D4 G4 G4 A4 A4 B4:2

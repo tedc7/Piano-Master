@@ -1,6 +1,6 @@
 # Family Piano Tutor — Implemented Features
 
-A summary of what the app does today, as of [architecture](architecture.md) **v0.62** (Dec 7, 2026). The architecture document has the full design; the numbers in brackets, like (§8.1), point to its sections. This page lists only what's built. What's waiting or not started is at the end.
+A summary of what the app does today, as of [architecture](architecture.md) **v0.63** (Jan 1, 2027). The architecture document has the full design; the numbers in brackets, like (§8.1), point to its sections. This page lists only what's built. What's waiting or not started is at the end.
 
 ## At a glance
 
@@ -75,7 +75,7 @@ The hands come in one at a time: the right hand alone first, then the left, then
 
 **Concept lessons:** each skill has a 2 to 4 minute lesson of cards the student taps through:
 - **Explain:** a few sentences of words.
-- **Show:** keys and staff notes light up.
+- **Show:** keys and staff notes light up. The staff draws the mark the lesson teaches, such as a slur or a staccato dot, here and on Try cards (v0.63).
 - **Hear:** the app plays an example and a contrast.
 - **Try:** the student plays it on the piano.
 - **Check:** quick questions.

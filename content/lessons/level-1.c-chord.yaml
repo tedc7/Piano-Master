@@ -11,7 +11,7 @@ cards:
   text: 'C, E and G together: the C chord.'
   notes: '[C4,E4,G4]'
   fingers:
-  - 1
+  - [1, 3, 5]
   hand: R
 - kind: hear
   text: The C chord, blocked.
@@ -21,15 +21,15 @@ cards:
   text: Play the C chord with right-hand fingers 1, 3 and 5.
   notes: '[C4,E4,G4] [C4,E4,G4]'
   fingers:
-  - 1
-  - 1
+  - [1, 3, 5]
+  - [1, 3, 5]
   hand: R
 - kind: try
   text: Now the left hand, fingers 5, 3 and 1.
   notes: '[C3,E3,G3] [C3,E3,G3]'
   fingers:
-  - 5
-  - 5
+  - [5, 3, 1]
+  - [5, 3, 1]
   hand: L
   clef: bass
 - kind: check
