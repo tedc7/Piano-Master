@@ -19,7 +19,7 @@
  },
  "beyondMap": [],
  "composer": "Traditional (German folk tune)",
- "contentVersion": "lib-8d999eeafc",
+ "contentVersion": "lib-0b35e13682",
  "display": {
   "fingers": null,
   "letters": null
@@ -568,6 +568,12 @@
     "syllabic": "single",
     "text": "boat.",
     "verse": 1
+   }
+  ],
+  "marks": [
+   {
+    "beat": 0.0,
+    "text": "Allegro"
    }
   ],
   "measures": [
